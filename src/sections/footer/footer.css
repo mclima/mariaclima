@@ -1,7 +1,7 @@
 footer {
     background: var(--color-lilac);
     padding-top: 2rem;
-    box-shadow: 0 -1rem 1.5rem hsla(var(- --color-lightLilac), 68%, 42%, 20%);
+    box-shadow: 0 -1rem 1.5rem hsla(var(--color-lightLilac), 68%, 42%, 20%);
     transition: var(--transition);
 }
 

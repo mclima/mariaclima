@@ -24,7 +24,7 @@ const Header = () => {
         <div className="container header__container">
           <div className="logo__container">
               <div className="logo">
-              <a href="index.html">
+              <a href="#">
               <span>maria c. lima</span>
               <span className="logo-teaser">Web Technology Studio</span>
               </a>

@@ -1,72 +1,143 @@
-# Getting Started with Create React App
+# Maria C. Lima Studio | Portfolio
 
-mariaclima is our web portolio. Our projects showcase successful and inspired web design and development solutions. We invite you to browse through our portfolio, and feel free to contact us.
+Maria C. Lima's web portfolio showcasing successful and inspired web design and development solutions. This portfolio features modern web development projects, animations, and interactive experiences.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project has been migrated from Create React App to **Next.js** for improved SEO, performance, and modern web standards.
 
-## Available Scripts
+## 🚀 Tech Stack
 
-In the project directory, you can run:
+- **Next.js 14+** - React framework with App Router
+- **React 19** - UI library
+- **GSAP** - Animation library
+- **CSS3** - Styling
+- **Google Fonts** - Typography (Open Sans, Aldrich)
 
-### `npm start`
+## 📦 Installation
 
-Runs the app in the development mode.\
+```bash
+npm install
+```
+
+## 🛠️ Available Scripts
+
+### `npm run dev`
+
+Runs the app in development mode.
 Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+The page will auto-reload when you make changes.
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Builds the app for production to the `out` folder (static export).
+Optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### `npm start`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Starts the production server (requires `npm run build` first).
 
-### `npm run eject`
+### `npm run export`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Alias for `npm run build` - creates a static export.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### `npm run deploy`
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Deploys the static export to GitHub Pages.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 🎯 SEO Features
 
-## Learn More
+This Next.js implementation includes:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- ✅ **Server-side rendering (SSR)** for better SEO
+- ✅ **Static site generation (SSG)** for optimal performance
+- ✅ **Metadata API** with comprehensive meta tags
+- ✅ **Open Graph** tags for social media
+- ✅ **Twitter Card** metadata
+- ✅ **JSON-LD structured data** (Schema.org)
+- ✅ **Automatic sitemap** generation
+- ✅ **Robots.txt** configuration
+- ✅ **Image optimization** with Next.js Image component
+- ✅ **Google Analytics** integration
+- ✅ **Google Search Console** verification
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 📁 Project Structure
 
-### Code Splitting
+```
+mariaclima/
+├── app/                    # Next.js App Router
+│   ├── layout.jsx         # Root layout with metadata
+│   ├── page.jsx           # Home page
+│   ├── jsonld.jsx         # Structured data
+│   ├── sitemap.js         # Sitemap generation
+│   └── robots.js          # Robots.txt
+├── src/
+│   ├── sections/          # Page sections
+│   ├── components/        # Reusable components
+│   ├── assets/            # Images and static files
+│   └── index.css          # Global styles
+├── public/                # Static assets
+└── next.config.js         # Next.js configuration
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 🌐 Deployment
 
-### Analyzing the Bundle Size
+The site is configured for static export and can be deployed to various hosting platforms.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### GitHub Pages (Current Setup)
 
-### Making a Progressive Web App
+```bash
+npm run deploy
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+This automatically builds and deploys to GitHub Pages.
 
-### Advanced Configuration
+### Web Hosting (FTP/cPanel)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+**Step 1: Build the static site**
+```bash
+npm run build
+```
 
-### Deployment
+**Step 2: Locate the output**
+The build creates a `/out` folder containing all static files.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+**Step 3: Upload to web hosting**
 
-### `npm run build` fails to minify
+Upload **all contents** from the `/out` folder to your web hosting's public directory:
+- Common public directories: `public_html`, `www`, or `htdocs`
+- Upload the **contents** of `/out`, not the folder itself
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Your root directory should look like:**
+```
+public_html/
+├── index.html
+├── _next/
+├── sitemap.xml
+├── robots.txt
+└── site.webmanifest
+```
+
+**Upload methods:**
+- **FTP/SFTP**: Use FileZilla, Cyberduck, or similar FTP client
+- **cPanel File Manager**: Upload via web interface
+- **SSH/Command Line**: Use `scp` or `rsync`
+
+**⚠️ Do NOT upload:**
+- `node_modules/`
+- `src/`
+- `.next/`
+- `app/`
+- Development files
+
+### Other Hosting Options
+
+- **Vercel**: Connect GitHub repo for automatic deployments
+- **Netlify**: Drag and drop `/out` folder or connect GitHub
+- **AWS S3**: Upload `/out` contents to S3 bucket
+- **Any static hosting**: Upload `/out` contents
+
+## 📝 Learn More
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [React Documentation](https://react.dev)
+- [GSAP Documentation](https://greensock.com/docs/)

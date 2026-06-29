@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Card from '../../components/Card';
 import { FaDesktop } from "react-icons/fa";
 import { FaMobileAlt } from "react-icons/fa";
@@ -10,7 +11,13 @@ const Project = ({project}) => {
   return (
     <Card className="portfolio__project">
         <div className="portfolio__project-image">
-            <img src={project.image} alt={project.title} />
+            <Image 
+              src={project.image} 
+              alt={project.title} 
+              width={400} 
+              height={300}
+              style={{ width: '100%', height: 'auto', objectFit: 'cover' }}
+            />
         </div>
         <h4>{project.title}</h4>
         <p>{project.desc}</p>

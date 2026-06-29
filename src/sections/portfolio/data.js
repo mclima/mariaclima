@@ -23,7 +23,7 @@ import Image22 from '../../assets/quantumstat.webp'
 //import Image16 from '../../assets/twin-lions-global-health.webp'
 import Image23 from '../../assets/salih-salon.webp'
 import Image24 from '../../assets/armelle-for-kids.webp'
-import Image25 from '../../assets/mclinteractive.webp'
+import Image25 from '../../assets/mcl-interactive.webp'
 // import Image19 from '../../assets/foxbusiness.webp'
 import Image26 from '../../assets/pionline.webp'
 import Image27 from '../../assets/map-leaflet.webp'
@@ -158,24 +158,15 @@ const data = [
     github: 'https://github.com/mclima/mariaclima',
   },
   {
-    id: 13,
+    id: 25,
     category: 'Websites',
-    image: Image13,
-    title: 'Ampyra - Healthcare',
-    desc: 'Rebuilt with WordPress (Timber/Twig), PHP, SASS, JavaScript, CSS, HTML, Vite.',
-    demo: 'https://ampyra.com',
-    github: '',
+    image: Image25,
+    title: 'MCL Interactive - AI-Powered Web Solutions',
+    desc: 'Built with with React, TypeScript, GSAP, CSS, HTML.',
+    demo: 'https://mclinteractive.com',
+    github: 'https://github.com/mclima/mclinteractive',
   },
-  {
-    id: 14,
-    category: 'Websites',
-    image: Image14,
-    title: 'Ampyra HCP - Healthcare',
-    desc: 'Rebuilt with WordPress (Timber/Twig), PHP, SASS, JavaScript, CSS, HTML, Vite.',
-    demo: 'https://ampyra-hcp.com',
-    github: '',
-  },
-  {
+   {
     id: 15,
     category: 'Websites',
     image: Image15,
@@ -185,11 +176,29 @@ const data = [
     github: '',
   },
   {
+    id: 13,
+    category: 'Websites',
+    image: Image13,
+    title: 'Ampyra - Healthcare',
+    desc: 'Rebuilt with WordPress (Timber/Twig), PHP, SASS, Bootstrap, JavaScript, CSS, HTML, Vite.',
+    demo: 'https://ampyra.com',
+    github: '',
+  },
+  {
+    id: 14,
+    category: 'Websites',
+    image: Image14,
+    title: 'Ampyra HCP - Healthcare',
+    desc: 'Rebuilt with WordPress (Timber/Twig), PHP, SASS, Bootstrap, JavaScript, CSS, HTML, Vite.',
+    demo: 'https://ampyra-hcp.com',
+    github: '',
+  },
+  {
     id: 16,
     category: 'Websites',
     image: Image16,
     title: 'Xeomin - Healthcare',
-    desc: 'Maintained and enhanced with WordPress (Timber/Twig), PHP, SASS, JavaScript, CSS, HTML.',
+    desc: 'Maintained and enhanced with WordPress (Timber/Twig), PHP, SASS, Bootstrap, JavaScript, CSS, HTML.',
     demo: 'https://xeomin.com',
     github: '',
   },
@@ -198,7 +207,7 @@ const data = [
     category: 'Websites',
     image: Image17,
     title: 'Merz Aesthetics - Healthcare',
-    desc: 'Mantained and enhanced with WordPress (Timber/Twig), PHP, SASS, JavaScript, CSS, HTML.',
+    desc: 'Mantained and enhanced with WordPress (Timber/Twig), PHP, SASS, Bootstrap, JavaScript, HTML.',
     demo: 'https://merzaesthetics.com',
     github: '',
   },
@@ -207,8 +216,26 @@ const data = [
     category: 'Websites',
     image: Image18,
     title: 'Ultherapy - Healthcare',
-    desc: 'Rebuilt with WordPress (Timber/Twig), PHP, SASS, JavaScript, CSS, HTML, Gulp.',
+    desc: 'Rebuilt with WordPress (Timber/Twig), PHP, JavaScript, SASS, Bootstrap, HTML, Gulp.',
     demo: 'https://ultherapy.com',
+    github: '',
+  },
+  {
+    id: 24,
+    category: 'Websites',
+    image: Image24,
+    title: 'Armelle for Kids - Education',
+    desc: 'Built with WordPress, JavaScript, CSS, HTML.',
+    demo: 'https://armelleforkids.com',
+    github: '',
+  },
+  {
+    id: 23,
+    category: 'Websites',
+    image: Image23,
+    title: 'Salih Salon - Beauty',
+    desc: 'Built with WordPress, JavaScript, CSS, HTML.',
+    demo: 'https://salihsalon.com',
     github: '',
   },
   // {
@@ -256,33 +283,6 @@ const data = [
   //   demo: 'https://twinlionsgh.com/',
   //   github: '',
   // },
-  {
-    id: 23,
-    category: 'Websites',
-    image: Image23,
-    title: 'Salih Salon - Beauty',
-    desc: 'Built with WordPress, JavaScript, CSS, HTML.',
-    demo: 'https://salihsalon.com',
-    github: '',
-  },
-  {
-    id: 24,
-    category: 'Websites',
-    image: Image24,
-    title: 'Armelle for Kids - Education',
-    desc: 'Built with WordPress, JavaScript, CSS, HTML.',
-    demo: 'https://armelleforkids.com',
-    github: '',
-  },
-  {
-    id: 25,
-    category: 'Websites',
-    image: Image25,
-    title: 'MCL Interactive - Web Development',
-    desc: 'Built with WordPress, JavaScript, CSS, HTML.',
-    demo: 'https://mclinteractive.com',
-    github: '',
-  },
   // {
   //   id: 19,
   //   category: 'Websites',

@@ -10,14 +10,15 @@ const Skills = () => {
     <section id="skills" ref={triggerRef}>
       <Scroller triggerRef={triggerRef} />
       <h2>Skills</h2>
-      <h4>WHAT CAN WE DO FOR YOU?</h4>
+      <h4>FULL-STACK WEB DEVELOPMENT EXPERTISE</h4>
       <p className="scrollEl">
-        Maria is proficient in various frontend technologies such as HTML, CSS,
-        Sass, Tailwind, and JavaScript. She's actively enhancing her proficiency
-        in the React library through self-guided learning and practical
-        application, building on her foundation from a class she took at NYU.
-        Additionally, she has demonstrated expertise in responsive design, UI/UX
-        principles, and version control systems.
+        With 15+ years of professional experience, Maria delivers production-ready,
+        scalable web solutions across the full stack. She specializes in WordPress
+        development (35+ sites including healthcare industry clients), modern React
+        applications, and full-stack development with Python and PHP. Her expertise
+        spans responsive frontend design, backend integration, database management,
+        and performance optimization—delivering clean code with fast execution and
+        minimal rework.
       </p>
       <div className="skills skills__container">
         {data.map((item) => (

@@ -8,7 +8,14 @@
     height: fit-content;
     /* max-height: 40rem; */
     border: 1rem solid var(--color-white);
-    transition: var(--transition);    
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.about__portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .about__portrait:hover {
@@ -62,10 +69,6 @@ section .about__right h2 {
 
 /* MEDIA QUERIES (tablets) */
 @media screen and (max-width: 1024px) {
-    .about__left {
-        /* display: none; */
-    }
-
     .about__container {
         grid-template-columns: 1fr;
     }

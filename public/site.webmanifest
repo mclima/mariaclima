@@ -1,0 +1,10 @@
+{
+  "name": "Maria C. Lima Studio",
+  "short_name": "MCL Studio",
+  "description": "Maria C. Lima Web Portfolio - Web Technology Studio",
+  "icons": [],
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/"
+}

@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import Image from 'next/image';
 import data from './data';
 import './nav-bar.css';
 import { gsap } from "gsap";
@@ -37,7 +38,7 @@ const Navbar = () => {
       <div className="container nav__container">
         <ul className="nav__menu">
           {
-            data.map(item => item.id === 2 ? <li key={item.id}><a href={item.link}><img src={item.title} alt='Home' /></a></li> : <li key={item.id}><a href={item.link}>{item.title}</a></li>)
+            data.map(item => item.id === 2 ? <li key={item.id}><a href={item.link}><Image src={item.title} alt='Home' style={{ width: 'auto', height: 'auto' }} /></a></li> : <li key={item.id}><a href={item.link}>{item.title}</a></li>)
           }
         </ul>
       </div>

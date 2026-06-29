@@ -1,4 +1,5 @@
 import { useRef } from 'react'
+import Image from 'next/image'
 import AboutImage from '../../assets/maria-sarya.png'
 import Card from '../../components/Card'
 import Scroller from '../../components/Scroller'
@@ -13,7 +14,7 @@ const About = () => {
       <div className="about about__container">
         <div className="about__left">
           <div className="about__portrait">
-            <img src={AboutImage} alt="Maria Lima" />
+            <Image src={AboutImage} alt="Maria Lima" style={{ width: '100%', height: 'auto', display: 'block' }} />
           </div>
         </div>
         <div className="about__right scrollEl">
@@ -30,13 +31,10 @@ const About = () => {
           <div>
             <p className="scrollEl">
               Maria graduated with a BS in Computer Information Systems from
-              Mercy University in 2007 and obtained a Certification in Web
-              Development from New York University in 2006. She regularly
-              educates herself on the newest technologies to keep up with the
-              latest trends and tools in web development and design.
-            </p>
-            <p className="scrollEl">
-              In her spare time, Maria dedicates herself to her family.
+              Mercy University and obtained certifications in Web
+              Development and Web Front-end II from NYU School of Professional Studies. She regularly educates herself on the newest
+              technologies to keep up with the latest trends and tools in web
+              development and design.
             </p>
           </div>
         </div>
