@@ -1,0 +1,173 @@
+:root{
+
+    --primary:#B58A5A;
+    --primary-dark:#9B734A;
+
+    --background:#ffffff;
+    --background-alt:#F8F8F8;
+
+    --text:#222;
+    --text-light:#666;
+
+    --border:#ECECEC;
+
+    --radius:24px;
+
+    --shadow-sm:0 12px 30px rgba(0,0,0,.06);
+    --shadow-lg:0 30px 70px rgba(0,0,0,.12);
+
+    --transition:.35s ease;
+
+}
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+
+    color:var(--text);
+
+    background:var(--background);
+
+    line-height:1.6;
+
+}
+
+section{
+
+    position:relative;
+
+}
+
+.container{
+
+    width:min(1200px,92%);
+    margin:auto;
+
+}
+
+img{
+
+    display:block;
+    max-width:100%;
+
+}
+
+a{
+
+    color:inherit;
+
+}
+
+button{
+
+    font-family:inherit;
+
+}
+
+.sectionEyebrow{
+
+    display:inline-block;
+
+    color:var(--primary);
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+.sectionHeading{
+
+    text-align:center;
+
+    max-width:760px;
+
+    margin:0 auto 80px;
+
+}
+
+.sectionHeading h2{
+
+    font-size:clamp(2.3rem,4vw,3.8rem);
+
+    line-height:1.2;
+
+    margin:20px 0;
+
+}
+
+.sectionHeading p{
+
+    color:var(--text-light);
+
+    font-size:1.15rem;
+
+    line-height:1.8;
+
+}
+
+.btn{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    padding:18px 34px;
+
+    border-radius:999px;
+
+    background:var(--primary);
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:var(--transition);
+
+}
+
+.btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:var(--shadow-lg);
+
+}
+
+@media(max-width:768px){
+
+.sectionHeading{
+
+margin-bottom:60px;
+
+}
+
+.sectionHeading h2{
+
+font-size:2.2rem;
+
+}
+
+}

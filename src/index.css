@@ -36,32 +36,31 @@ html {
     scroll-behavior: smooth;
 }
 
-body {
-    background: url('assets/white-square.jpg') repeat 0% 0%;
+.homepage {
+    background: url('/images/white-square.jpg') repeat 0% 0%;
     font-family: 'Open Sans', sans-serif;
     font-size:1rem;
     line-height:1.75rem;
     color:var(--color-black);
     font-weight: 400;
-    overflow-x:hidden;
 }
 
 
 /* GENERAL CONTAINER CLASS */
-.container {
+.homepage .container {
     width: var(--container-width-lg);
     margin-inline: auto;
     max-width: 1920px;
 }
 
 /* GENERAL SECTION STYLES */
-section {
+.homepage section {
     padding: 10rem 0;
     background: var(--color-light);
     transition: var(--transition);
 }
 
-section h2 {
+.homepage section h2 {
     color:var(--color-black);
     font-family: 'Aldrich', sans-serif;
     font-size:1.2rem;
@@ -70,7 +69,7 @@ section h2 {
     text-transform: uppercase;
 }
 
-section h2:before {
+.homepage section h2:before {
     content: '';
     display: inline-block;
     width: 8px;
@@ -80,7 +79,7 @@ section h2:before {
     margin: 0 6px 0 0;
 }
 
-section > p {
+.homepage section > p {
     text-align: center;
     margin: 0.5rem auto 4rem;
     width: 40%;
@@ -88,50 +87,50 @@ section > p {
 
 
 /* GENERAL SECTION STYLES */
-a {
+.homepage a {
     color: var(--color-red);
     transition: var(--transition);
 }
 
 /* GENERAL HEADING STYLES */
-h1, h2, h3, h4, h5, h6 {
+.homepage h1, .homepage h2, .homepage h3, .homepage h4, .homepage h5, .homepage h6 {
     line-height: 1.1;
     color: var(--color-black);
 }
 
-h1 {
+.homepage h1 {
     font-size: 3rem;
 }
 
-h2 {
+.homepage h2 {
     font-size: 2rem;
 }
 
-h3 {
+.homepage h3 {
     font-size: 1.6rem;
 }
 
-h4 {
+.homepage h4 {
     font-size: 1.1rem;
 }
 
-h5 {
+.homepage h5 {
     font-size: 0.95rem;
 }
 
-h6 {
+.homepage h6 {
     font-size: 0.8rem;
 }
 
 /* GENERAL IMAGES STYLES */
-img {
+.homepage img {
     display: block;
     width: 100%;
     object-fit: cover;
 }
 
 /* GENERAL BUTTON STYLES */
-.btn {
+.homepage .btn {
     display: inline-block;
     width: fit-content;
     display: flex;
@@ -145,33 +144,33 @@ img {
     cursor: pointer;
 }
 
-.btn:hover {
+.homepage .btn:hover {
     background-color: transparent;
     border-color: var(--color-lilac);
     transform: translateY(-0.5rem);
 }
 
-.btn.white {
+.homepage .btn.white {
     background: var(--color-white);
 }
 
-.btn.white:hover {
+.homepage .btn.white:hover {
     background: transparent;
     border-color: var(--color-white);
 }
 
-.btn.primary {
+.homepage .btn.primary {
     background: var(--color-lilac);
     color: white;
 }
 
-.btn.primary:hover {
+.homepage .btn.primary:hover {
     background:var(--color-light);
     background: linear-gradient(rgba(255,255,255,1), rgba(204, 204, 204, 1) ); 
     border: 1px solid var(--color-gray);
 }
 
-.btn.sm {
+.homepage .btn.sm {
     padding: 0.5rem 1.2rem;
 }
 
@@ -180,24 +179,24 @@ img {
 
 /* MEDIA QUERIES (tablets) */
 @media screen and (max-width: 1024px) {
-    body {
+    .homepage {
         font-size: 1rem;
     }
     
-    .container {
+    .homepage .container {
         width: var(--container-width-md);
     }
 
-    section {
+    .homepage section {
         padding: 8rem 0;
     }
 
-    section > p {
+    .homepage section > p {
         width: 72%;
         margin-bottom: 3rem;
     }
 
-    h1 {
+    .homepage h1 {
         font-size: 2rem;
     }
 }
@@ -208,27 +207,27 @@ img {
 
 /* MEDIA QUERIES (phones) */
 @media screen and (max-width: 600px) {
-    h1 {
+    .homepage h1 {
         font-size: 2.4rem;
     }
 
-    h2 {
+    .homepage h2 {
         font-size: 1.8rem;
     }
 
-    h3 {
+    .homepage h3 {
         font-size: 1.4rem;
     }
 
-    h4 {
+    .homepage h4 {
         font-size: 1rem;
     }
 
-    .btn {
+    .homepage .btn {
         padding: 0.6rem 1.5rem;
     }
 
-    section > p {
+    .homepage section > p {
         width: var(--container-width-md);
     }
 }

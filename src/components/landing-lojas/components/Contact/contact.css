@@ -1,0 +1,260 @@
+.contact{
+
+    padding:140px 0;
+
+    background:#f8f8f8;
+
+}
+
+.contactGrid{
+
+    display:grid;
+
+    grid-template-columns:420px 1fr;
+
+    gap:70px;
+
+    align-items:start;
+
+}
+
+.contactInfo h2{
+
+    font-size:clamp(2.5rem,4vw,3.6rem);
+
+    line-height:1.2;
+
+    margin:20px 0;
+
+    color:#222;
+
+}
+
+.contactInfo p{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:40px;
+
+}
+
+.contactItems{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+.contactItem{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+}
+
+.contactItem svg{
+
+    font-size:28px;
+
+    color:#B58A5A;
+
+    margin-top:3px;
+
+}
+
+.contactItem small{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    color:#999;
+
+}
+
+.contactItem a{
+
+    color:#222;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+.contactForm{
+
+    background:#fff;
+
+    padding:50px;
+
+    border-radius:28px;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.08);
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+}
+
+.formGroup{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.formGroup.full{
+
+    grid-column:1/-1;
+
+}
+
+.formGroup label{
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#444;
+
+}
+
+.formGroup input,
+.formGroup textarea{
+
+    border:1px solid #ddd;
+
+    border-radius:14px;
+
+    padding:16px 18px;
+
+    font-size:1rem;
+
+    font-family:inherit;
+
+    transition:.3s;
+
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus{
+
+    outline:none;
+
+    border-color:#B58A5A;
+
+}
+
+.submitButton{
+
+    grid-column:1/-1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:#B58A5A;
+
+    color:#fff;
+
+    border:none;
+
+    border-radius:999px;
+
+    padding:18px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.submitButton:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+@media(max-width:992px){
+
+.contactGrid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.contact{
+
+padding:100px 0;
+
+}
+
+.contactForm{
+
+grid-template-columns:1fr;
+
+padding:35px;
+
+}
+
+.formGroup.full{
+
+grid-column:auto;
+
+}
+
+.submitButton{
+
+grid-column:auto;
+
+}
+
+}
+
+.formMessage {
+    grid-column: 1/-1;
+    padding: 16px 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.formMessage--success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.formMessage--error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}

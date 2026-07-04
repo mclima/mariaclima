@@ -1,0 +1,63 @@
+.faq{
+
+    padding:140px 0;
+
+    background:#F8F8F8;
+
+}
+
+.faqList{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.faqItem{
+
+    background:white;
+
+    border-radius:20px;
+
+    margin-bottom:18px;
+
+    overflow:hidden;
+
+    border:1px solid #eee;
+
+}
+
+.faqItem button{
+
+    width:100%;
+
+    background:none;
+
+    border:none;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:28px;
+
+    font-size:1.15rem;
+
+    font-weight:600;
+
+}
+
+.faqItem p{
+
+    padding:0 28px 28px;
+
+    line-height:1.8;
+
+    color:#666;
+
+}

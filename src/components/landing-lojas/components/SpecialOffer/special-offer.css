@@ -1,0 +1,167 @@
+.specialOffer{
+
+    padding:140px 0;
+
+    background:#F8F8F8;
+
+}
+
+.offerCard{
+
+    background:linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #f8f4ef 100%
+    );
+
+    border-radius:32px;
+
+    padding:80px;
+
+    box-shadow:0 30px 70px rgba(0,0,0,.08);
+
+}
+
+.offerContent{
+
+    max-width:760px;
+
+}
+
+.offerEyebrow{
+
+    display:inline-block;
+
+    margin-bottom:20px;
+
+    color:#B58A5A;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+
+}
+
+.offerContent h2{
+
+    font-size:clamp(2.4rem,4vw,3.8rem);
+
+    line-height:1.2;
+
+    color:#222;
+
+    margin-bottom:30px;
+
+}
+
+.offerContent p{
+
+    font-size:1.15rem;
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:45px;
+
+}
+
+.offerList{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:18px;
+
+    margin-bottom:50px;
+
+}
+
+.offerItem{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    font-size:1.05rem;
+
+    color:#444;
+
+}
+
+.offerItem svg{
+
+    color:#B58A5A;
+
+    font-size:22px;
+
+}
+
+.offerButton{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:18px 36px;
+
+    background:#B58A5A;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:999px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.offerButton:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+}
+
+@media(max-width:900px){
+
+.offerCard{
+
+padding:50px 35px;
+
+}
+
+.offerList{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.specialOffer{
+
+padding:100px 0;
+
+}
+
+.offerContent h2{
+
+font-size:2.2rem;
+
+}
+
+}

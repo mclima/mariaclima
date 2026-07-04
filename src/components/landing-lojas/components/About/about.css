@@ -1,0 +1,147 @@
+.about-lojas {
+
+    padding:140px 0;
+
+    background:#fff;
+
+}
+
+.about-lojas .aboutGrid{
+
+    display:grid;
+
+    grid-template-columns:480px 1fr;
+
+    gap:80px;
+
+    align-items:center;
+
+}
+
+.about-lojas.aboutImage img{
+
+    width:100%;
+
+    display:block;
+
+    border-radius:28px;
+
+    box-shadow:0 30px 60px rgba(0,0,0,.12);
+
+}
+
+.about-lojas .sectionEyebrow{
+
+    display:inline-block;
+
+    margin-bottom:20px;
+
+    color:#B58A5A;
+
+    text-transform:uppercase;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+
+}
+
+.about-lojas .aboutContent h2{
+
+    font-size:clamp(2.5rem,4vw,3.8rem);
+
+    line-height:1.2;
+
+    color:#222;
+
+    margin-bottom:30px;
+
+}
+
+.about-lojas .aboutContent p{
+
+    color:#666;
+
+    line-height:1.9;
+
+    margin-bottom:25px;
+
+    font-size:1.1rem;
+
+}
+
+.about-lojas .aboutFeatures{
+
+    margin-top:45px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:30px;
+
+}
+
+.about-lojas .feature{
+
+    display:flex;
+
+    gap:25px;
+
+}
+
+.about-lojas .feature svg{
+
+    font-size:34px;
+
+    color:#B58A5A;
+
+    flex-shrink:0;
+
+    margin-top:5px;
+
+}
+
+.about-lojas .feature h4{
+
+    margin-bottom:8px;
+
+    font-size:1.2rem;
+
+    color:#222;
+
+}
+
+.about-lojas .feature p{
+
+    margin:0;
+
+}
+
+@media(max-width:992px){
+
+.about-lojas .aboutGrid{
+
+grid-template-columns:1fr;
+
+}
+
+.about-lojas .aboutImage{
+
+max-width:500px;
+
+margin:auto;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.about-lojas {
+
+padding:100px 0;
+
+}
+
+}
