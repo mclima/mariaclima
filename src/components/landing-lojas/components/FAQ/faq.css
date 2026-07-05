@@ -1,4 +1,4 @@
-.faq{
+.faq-lojas{
 
     padding:140px 0;
 
@@ -6,7 +6,7 @@
 
 }
 
-.faqList{
+.faq-lojas .faqList{
 
     max-width:900px;
 
@@ -14,7 +14,7 @@
 
 }
 
-.faqItem{
+.faq-lojas .faqItem{
 
     background:white;
 
@@ -28,7 +28,7 @@
 
 }
 
-.faqItem button{
+.faq-lojas .faqItem button{
 
     width:100%;
 
@@ -52,12 +52,28 @@
 
 }
 
-.faqItem p{
+.faq-lojas .faqItem p{
 
     padding:0 28px 28px;
 
     line-height:1.8;
 
     color:#666;
+
+}
+
+.faq-lojas .faqItem p a{
+
+    color: inherit;
+
+    text-decoration: underline;
+
+    font-weight: 500;
+
+}
+
+.faq-lojas .faqItem p a:hover{
+
+    text-decoration: underline;
 
 }

@@ -26,7 +26,7 @@ const FAQ = () => {
 
     return (
 
-        <section className="faq">
+        <section className="faq-lojas">
 
             <div className="container">
 

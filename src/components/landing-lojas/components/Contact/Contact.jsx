@@ -192,8 +192,9 @@ const Contact = () => {
                                 name="telefone"
                                 value={formData.telefone}
                                 onChange={handleChange}
-                                placeholder="+351"
-                                required
+                                placeholder="+351 91 234 5678 (opcional)"
+                                pattern="(\+351\s?)?[29]\d[\s\d]{7,11}"
+                                title="Por favor, insira um número de telefone português válido (ex: +351 912345678, 912345678, ou 91 259 4663)"
                             />
 
                         </div>
