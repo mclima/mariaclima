@@ -2,8 +2,21 @@
     min-height: 100vh;
     display: flex;
     align-items: center;
-    padding: 120px 0 80px;
-    background: radial-gradient(circle at top right, #f7f4ef 0%, #ffffff 60%);
+    padding: 100px 0 60px;
+    background: url('/images/lojas/hero-background.webp') center center / cover no-repeat;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(247, 244, 239, 0.2) 100%);
+    z-index: 0;
 }
 
 .hero__container {
@@ -13,6 +26,8 @@
     grid-template-columns: 1fr 1.05fr;
     gap: 80px;
     align-items: center;
+    position: relative;
+    z-index: 1;
 }
 
 .hero__eyebrow {
@@ -30,7 +45,7 @@
     line-height: 1.05;
     font-weight: 700;
     color: #202020;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
 }
 
 .hero p {
@@ -38,7 +53,7 @@
     font-size: 1.25rem;
     line-height: 1.8;
     color: #666;
-    margin-bottom: 45px;
+    margin-bottom: 30px;
 }
 
 .btn-primary {
@@ -47,16 +62,45 @@
     justify-content: center;
     padding: 18px 38px;
     border-radius: 999px;
-    background: #b48b63;
+    background: #9B734A;
     color: #fff;
     text-decoration: none;
     font-weight: 600;
     transition: .3s;
+    box-shadow: 0 8px 20px rgba(155, 115, 74, 0.3);
 }
 
 .btn-primary:hover {
     transform: translateY(-4px);
-    box-shadow: 0 20px 40px rgba(0,0,0,.15);
+    box-shadow: 0 20px 40px rgba(155, 115, 74, 0.4);
+    background: #8A6440;
+}
+
+.hero__contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 32px;
+}
+
+.hero__contact-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #202020;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.hero__contact-item svg {
+    color: #9B734A;
+    flex-shrink: 0;
+}
+
+.hero__contact-item:hover {
+    color: #9B734A;
 }
 
 .hero__benefits {
@@ -178,8 +222,33 @@
 
 @media (max-width: 1200px) {
 
+    .hero {
+        align-items: flex-start;
+        padding: 120px 0 60px;
+        min-height: auto;
+    }
+
+    .hero::before {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.85) 0%, rgba(247, 244, 239, 0.8) 100%);
+    }
+
     .hero__container {
+        grid-template-columns: 1fr;
         gap: 60px;
+        text-align: center;
+    }
+
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero__benefits {
+        justify-content: center;
+    }
+
+    .hero__visual {
+        display: none;
     }
 
     .portfolio-grid {
@@ -193,6 +262,12 @@
     .hero {
         padding: 90px 0 60px;
         min-height: auto;
+        background-position: center center;
+        background-size: cover;
+    }
+
+    .hero::before {
+        background: linear-gradient(135deg, rgba(255, 255, 255, 0.75) 0%, rgba(247, 244, 239, 0.7) 100%);
     }
 
     .hero__container {
@@ -222,6 +297,14 @@
 }
 
 @media (max-width: 768px) {
+
+    .hero {
+        background: radial-gradient(circle at top right, #f7f4ef 0%, #ffffff 60%);
+    }
+
+    .hero::before {
+        display: none;
+    }
 
     .hero h1 {
         font-size: 2.8rem;
