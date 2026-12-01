@@ -1,0 +1,643 @@
+/*Just A Little Something Entry Package - Pkg Desktop CSS by MCL - September 2021*/
+/* Ribbons from https://codepen.io/P233/pen/AtzIw*/
+.ctr-stroke-container {
+  width: 355px;
+  min-height: 25px;
+  position: relative;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 60;
+}
+
+.ctr-stroke {
+  width: 355px;
+  position: absolute;
+  left: 50%;
+  margin-left: -177.5px;
+  color: transparent;
+  -webkit-text-stroke: 10px red;
+}
+
+.ctr-no-stroke {
+  width: 355px;
+  position: absolute;
+  left: 50%;
+  margin-left: -177.5px;
+}
+
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+
+#ally-skip-link-post {
+  display: none;
+}
+
+/* ********* ACCESSIBILITY ********* */
+body {
+  background-color: #0084e5;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  text-align: left;
+  color: #333;
+}
+
+#uni_header {
+  position: relative;
+  z-index: 200;
+}
+
+#registration {
+  z-index: 201;
+}
+
+/*****Package Style Start*******/
+.jls-package-wrapper {
+  width: 100%;
+  position: relative;
+}
+
+#JLS-contest-section {
+  background: url("../images/jls-contest-bg.jpg") no-repeat 0 0;
+  height: 987px;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -50%;
+  background-position: center;
+  top: 0px;
+  font-family: "Lexend", sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-flags-1 {
+  background: url("../images/jls-flags-1.png") no-repeat 0 0;
+  width: 1500px;
+  height: 675px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: scale(1.2);
+  visibility: hidden;
+}
+#JLS-contest-section .jls-flags-2 {
+  background: url("../images/jls-flags-2.png") no-repeat 0 0;
+  width: 958px;
+  height: 559px;
+  position: absolute;
+  top: 0px;
+  right: 0;
+  transform: scale(1.2);
+  visibility: hidden;
+}
+#JLS-contest-section .jls-flags-3 {
+  background: url("../images/jls-flags-3.png") no-repeat 0 0;
+  width: 1223px;
+  height: 808px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: scale(1.2);
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-1 {
+  background: url("../images/jls-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 20px;
+  left: 60px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-2 {
+  background: url("../images/jls-balloon-2.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 250px;
+  left: 20px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-3 {
+  background: url("../images/jls-balloon-3.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 20px;
+  right: 60px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-4 {
+  background: url("../images/jls-balloon-4.png") no-repeat 0 0;
+  width: 232px;
+  height: 485px;
+  position: absolute;
+  top: 250px;
+  right: 60px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-5 {
+  background: url("../images/jls-balloon-4.png") no-repeat 0 0;
+  width: 232px;
+  height: 485px;
+  position: absolute;
+  top: 180px;
+  left: 210px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-6 {
+  background: url("../images/jls-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 360px;
+  left: 210px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-7 {
+  background: url("../images/jls-balloon-4.png") no-repeat 0 0;
+  width: 232px;
+  height: 485px;
+  position: absolute;
+  top: 120px;
+  right: 210px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-8 {
+  background: url("../images/jls-balloon-2.png") no-repeat 0 0;
+  width: 232px;
+  height: 485px;
+  position: absolute;
+  top: 350px;
+  right: 220px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-balloon-9 {
+  background: url("../images/jls-balloon-4.png") no-repeat 0 0;
+  width: 232px;
+  height: 485px;
+  position: absolute;
+  top: 450px;
+  left: 90px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-card {
+  background: url("../images/jls-card.png") no-repeat 0 0;
+  height: 626px;
+  width: 568px;
+  position: absolute;
+  left: 50%;
+  margin-left: -284px;
+  top: 20px;
+  text-align: center;
+}
+#JLS-contest-section .jls-stage-1 {
+  visibility: hidden;
+}
+#JLS-contest-section .jls-txt-1 {
+  color: #151755;
+  font-size: 4.5em;
+  line-height: 1.1em;
+  font-weight: 600;
+  margin-top: 60px;
+}
+#JLS-contest-section .jls-txt-2 {
+  color: #a81204;
+  font-size: 17em;
+  line-height: 1.1em;
+  font-weight: 500;
+  margin-top: -30px;
+}
+#JLS-contest-section .jls-txt-3 {
+  color: #a81204;
+  font-size: 8.25em;
+  line-height: 0.9em;
+  font-weight: 500;
+  margin-top: -30px;
+}
+#JLS-contest-section .jls-txt-4 {
+  color: #a81204;
+  font-size: 11em;
+  line-height: 0.9em;
+  font-weight: 500;
+  margin-top: -5px;
+}
+#JLS-contest-section .jls-txt-5 {
+  color: #151755;
+  font-family: "Lexend", sans-serif;
+  font-size: 3.33em;
+  line-height: 1.1em;
+  font-weight: 600;
+  margin-top: 30px;
+}
+#JLS-contest-section .jls-stage-2 {
+  width: 610px;
+  position: absolute;
+  left: 50%;
+  margin-left: -305px;
+  top: 50px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-txt-6 {
+  color: #151755;
+  font-size: 4.563em;
+  line-height: 1.1em;
+  padding-top: 15px;
+}
+#JLS-contest-section .jls-txt-7 {
+  color: #a81204;
+  font-size: 7.5em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-8 {
+  color: #a81204;
+  font-size: 5.3em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-9 {
+  color: #a81204;
+  font-size: 4.8em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-10 {
+  color: #a81204;
+  font-size: 9.5em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-11 {
+  color: #151755;
+  font-size: 4.2em;
+  line-height: 1.1em;
+}
+#JLS-contest-section .jls-stage-3 {
+  width: 610px;
+  position: absolute;
+  left: 50%;
+  margin-left: -305px;
+  top: 50px;
+  visibility: hidden;
+}
+#JLS-contest-section .jls-txt-12 {
+  color: #151755;
+  font-size: 6em;
+  line-height: 1.1em;
+  padding-top: 10px;
+}
+#JLS-contest-section .jls-txt-13 {
+  color: #a81204;
+  font-size: 7.2em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-14 {
+  color: #a81204;
+  font-size: 5.1em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-15 {
+  color: #151755;
+  font-size: 3.6em;
+  line-height: 1.1em;
+  padding-top: 5px;
+}
+#JLS-contest-section .jls-txt-16 {
+  color: #a81204;
+  font-size: 7.2em;
+  line-height: 1em;
+  font-weight: 600;
+}
+#JLS-contest-section .jls-txt-17 {
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.2em;
+  line-height: 1.2em;
+  padding-top: 15px;
+}
+#JLS-contest-section .jls-button {
+  background: url("../images/jls-button.png") no-repeat 0 0;
+  height: 93px;
+  width: 407px;
+  position: absolute;
+  left: 50%;
+  margin-left: -203.5px;
+  top: 595px;
+  z-index: 10;
+  cursor: pointer;
+  border-radius: 50px;
+}
+#JLS-contest-section .jls-footer {
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.333em;
+  line-height: 1.1em;
+  font-weight: 700;
+  text-align: center;
+  margin-top: 700px;
+  visibility: hidden;
+}
+
+#package-order_section {
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -50%;
+  min-height: 987px;
+  top: 0;
+}
+
+#JLS-ob-section {
+  background: url("../images/jls-ob-bg.jpg") no-repeat 0 0;
+  height: 987px;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -50%;
+  background-position: center;
+  top: 0px;
+  font-family: "Lexend", sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  display: none;
+}
+#JLS-ob-section .jls-ob-flags-1 {
+  background: url("../images/jls-ob-flags-1.png") no-repeat 0 0;
+  width: 1500px;
+  height: 913px;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  transform: scale(1.2);
+}
+#JLS-ob-section .jls-ob-flags-2 {
+  background: url("../images/jls-ob-flags-2.png") no-repeat 0 0;
+  width: 1193px;
+  height: 425px;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  transform: scale(1.2);
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-flags-3 {
+  background: url("../images/jls-ob-flags-3.png") no-repeat 0 0;
+  width: 1374px;
+  height: 948px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  transform: scale(1.2);
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-balloon-1 {
+  background: url("../images/jls-ob-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 50px;
+  left: 120px;
+}
+#JLS-ob-section .jls-ob-balloon-2 {
+  background: url("../images/jls-ob-balloon-2.png") no-repeat 0 0;
+  width: 232px;
+  height: 485px;
+  position: absolute;
+  top: 320px;
+  left: 140px;
+}
+#JLS-ob-section .jls-ob-balloon-3 {
+  background: url("../images/jls-ob-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 420px;
+  right: 120px;
+}
+#JLS-ob-section .jls-ob-balloon-4 {
+  background: url("../images/jls-ob-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: -80px;
+  left: 20px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-balloon-5 {
+  background: url("../images/jls-ob-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 460px;
+  left: 120px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-balloon-6 {
+  background: url("../images/jls-ob-balloon-1.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 120px;
+  right: 120px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-balloon-7 {
+  background: url("../images/jls-ob-balloon-2.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 250px;
+  right: 0px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-balloon-8 {
+  background: url("../images/jls-ob-balloon-2.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: 215px;
+  left: 5px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-balloon-9 {
+  background: url("../images/jls-ob-balloon-2.png") no-repeat 0 0;
+  width: 232px;
+  height: 542px;
+  position: absolute;
+  top: -35px;
+  right: 15px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-banner {
+  background: url("../images/jls-banner.png") no-repeat 0 0;
+  height: 488px;
+  width: 828px;
+  position: absolute;
+  left: 50%;
+  margin-left: -414px;
+  top: 40px;
+  text-align: center;
+}
+#JLS-ob-section .jls-txt-18 {
+  color: #fff;
+  font-size: 5.667em;
+  line-height: 1.2em;
+  font-weight: 700;
+  margin-top: 25px;
+  opacity: 0.8;
+}
+#JLS-ob-section .jls-txt-19 {
+  color: #151755;
+  font-size: 4.833em;
+  line-height: 1.2em;
+  font-weight: 500;
+  margin-top: 55px;
+}
+#JLS-ob-section .jls-ob-stage-2 {
+  width: 828px;
+  position: absolute;
+  left: 50%;
+  margin-left: -414px;
+  top: 50px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-txt-20 {
+  color: #fff;
+  font-size: 6.67em;
+  line-height: 1.2em;
+  font-weight: 700;
+  margin-top: -25px;
+}
+#JLS-ob-section .jls-txt-21 {
+  color: #a81204;
+  font-size: 5.83em;
+  line-height: 1.2em;
+  font-weight: 700;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-txt-22 {
+  color: #a81204;
+  font-size: 11.75em;
+  line-height: 0.7em;
+  font-weight: 700;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-txt-22 span {
+  display: inline-block;
+}
+#JLS-ob-section .jls-txt-23 {
+  color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.417em;
+  line-height: 1.3em;
+  padding-top: 10px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-ob-stage-3 {
+  width: 828px;
+  position: absolute;
+  left: 50%;
+  margin-left: -414px;
+  top: 310px;
+  visibility: hidden;
+}
+#JLS-ob-section .jls-txt-24 {
+  color: #fff;
+  font-size: 6.67em;
+  line-height: 1.2em;
+  font-weight: 700;
+  margin-top: -285px;
+}
+#JLS-ob-section .jls-txt-25 {
+  color: #a81204;
+  font-size: 4.8em;
+  line-height: 1.2em;
+  font-weight: 600;
+  padding-top: 18px;
+}
+#JLS-ob-section .jls-txt-26 {
+  color: #151755;
+  font-size: 4.167em;
+  line-height: 0.9em;
+  font-weight: 500;
+}
+#JLS-ob-section .jls-txt-27 {
+  color: #151755;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 2.5em;
+  line-height: 1.1em;
+  font-weight: 700;
+  padding-top: 10px;
+}
+
+/*****Package Style End*********/
+#multipageWrap {
+  margin: 0 20px;
+  display: none;
+  padding-top: 522px;
+  position: relative;
+  z-index: 30;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  width: 600px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #000;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.disclaimer strong {
+  /*for NPN*/
+  font-size: 12px;
+}
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}/*# sourceMappingURL=package.JLS.css.map */

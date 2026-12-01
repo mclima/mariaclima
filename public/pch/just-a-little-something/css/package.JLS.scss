@@ -1,0 +1,645 @@
+/*Just A Little Something Entry Package - Pkg Desktop CSS by MCL - September 2021*/
+
+$black: #000;
+$blue: #0084e5;
+$blue1: #151755;
+$red: #a81204;
+$red1: #eb2019;
+$white: #fff;
+
+$arial: Arial, Helvetica, sans-serif;
+$lexend: 'Lexend', sans-serif;
+
+@mixin adjustFont() {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+@mixin bgMx($image, $width, $height) {
+  background: url('../images/' + $image) no-repeat 0 0;
+  width: $width;
+  height: $height;
+}
+@mixin justBgMx($image, $height) {
+  background: url('../images/' + $image) no-repeat 0 0;
+  height: $height;
+}
+@mixin aCMx($width) {
+  width: $width;
+  position: absolute;
+  left: 50%;
+  margin-left: -($width/2);
+}
+@mixin aLReg($top, $left) {
+  position: absolute;
+  top: $top;
+  left: $left;
+}
+@mixin aRReg($top, $right) {
+  position: absolute;
+  top: $top;
+  right: $right;
+}
+@mixin fSMx($fontSize, $lineHeight) {
+  font-size: $fontSize;
+  line-height: $lineHeight;
+}
+@mixin stripeGradientLR($color1, $color2) {
+  background-image: repeating-linear-gradient(
+    300deg,
+    $color1,
+    $color1 0.5px,
+    $color2 0.5px,
+    $color2 6px
+  );
+}
+@mixin embossBlack() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.5);
+}
+@mixin embossWhite() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(255, 255, 255, 0.8);
+}
+@mixin emboss() {
+  text-shadow: -1px -1px 1px #fff, 1px 1px 1px #000;
+}
+@mixin engrave() {
+  text-shadow: 0px 1px 0px rgba(255, 255, 255, 0.5);
+}
+@mixin shadow() {
+  text-shadow: 1px 0 10px rgba(0, 0, 0, 0.5);
+}
+@mixin textShadow($color) {
+  text-shadow: 2px 2px 0px $color, -2px -2px 0px $color, 2px -2px 0px $color,
+    -2px 2px 0px $color;
+}
+@mixin boxShadow($color) {
+  box-shadow: 0 0 5px 2px $color;
+}
+@mixin boxShadowBottom($color) {
+  box-shadow: 0 4px 2px -2px $color;
+}
+/* Ribbons from https://codepen.io/P233/pen/AtzIw*/
+@mixin triangle($size, $color, $direction) {
+  height: 0;
+  width: 0;
+
+  $width: nth($size, 1);
+  $height: nth($size, length($size));
+
+  $foreground-color: nth($color, 1);
+  $background-color: transparent !default;
+  @if (length($color) == 2) {
+    $background-color: nth($color, 2);
+  }
+
+  @if ($direction == up) or
+    ($direction == down) or
+    ($direction == right) or
+    ($direction == left)
+  {
+    $width: $width / 2;
+
+    @if $direction == up {
+      border-left: $width solid $background-color;
+      border-right: $width solid $background-color;
+      border-bottom: $height solid $foreground-color;
+    } @else if $direction == right {
+      border-top: $width solid $background-color;
+      border-bottom: $width solid $background-color;
+      border-left: $height solid $foreground-color;
+    } @else if $direction == down {
+      border-left: $width solid $background-color;
+      border-right: $width solid $background-color;
+      border-top: $height solid $foreground-color;
+    } @else if $direction == left {
+      border-top: $width solid $background-color;
+      border-bottom: $width solid $background-color;
+      border-right: $height solid $foreground-color;
+    }
+  } @else if ($direction == up-right) or ($direction == up-left) {
+    border-top: $height solid $foreground-color;
+
+    @if $direction == up-right {
+      border-left: $width solid $background-color;
+    } @else if $direction == up-left {
+      border-right: $width solid $background-color;
+    }
+  } @else if ($direction == down-right) or ($direction == down-left) {
+    border-bottom: $height solid $foreground-color;
+
+    @if $direction == down-right {
+      border-left: $width solid $background-color;
+    } @else if $direction == down-left {
+      border-right: $width solid $background-color;
+    }
+  } @else if ($direction == inset-up) {
+    border-width: $height $width;
+    border-style: solid;
+    border-color: $background-color $background-color $foreground-color;
+  } @else if ($direction == inset-down) {
+    border-width: $height $width;
+    border-style: solid;
+    border-color: $foreground-color $background-color $background-color;
+  } @else if ($direction == inset-right) {
+    border-width: $width $height;
+    border-style: solid;
+    border-color: $background-color
+      $background-color
+      $background-color
+      $foreground-color;
+  } @else if ($direction == inset-left) {
+    border-width: $width $height;
+    border-style: solid;
+    border-color: $background-color
+      $foreground-color
+      $background-color
+      $background-color;
+  }
+}
+
+@mixin stroke($pxl, $color) {
+  // text-shadow: -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color, -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+  text-shadow: $pxl $pxl 0 $color, -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color,
+    -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+}
+@mixin stroke1($pxl, $color, $width) {
+  -webkit-text-stroke: $pxl $color;
+  stroke-width: $width;
+}
+@mixin stroke2($pxl, $color) {
+  text-shadow: $pxl -$pxl 0 $color, 0 -$pxl 0 $color, $pxl -$pxl 0 $color,
+    $pxl 0 0 $color, $pxl $pxl 0 $color, 0 $pxl 0 $color, -$pxl $pxl 0 $color,
+    -$pxl 0 0 $color;
+}
+
+.ctr-stroke-container {
+  width: 355px;
+  min-height: 25px;
+  position: relative;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 60;
+}
+.ctr-stroke {
+  @include aCMx(355px);
+  color: transparent;
+  -webkit-text-stroke: 10px red;
+}
+.ctr-no-stroke {
+  @include aCMx(355px);
+}
+
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+#ally-skip-link-post {
+  display: none;
+}
+/* ********* ACCESSIBILITY ********* */
+
+body {
+  background-color: $blue;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  text-align: left;
+  color: #333;
+}
+
+#uni_header {
+  position: relative;
+  z-index: 200;
+}
+#registration {
+  z-index: 201;
+}
+
+/*****Package Style Start*******/
+.jls-package-wrapper {
+  width: 100%;
+  position: relative;
+}
+#JLS-contest-section {
+  @include justBgMx('jls-contest-bg.jpg', 987px);
+  @include aCMx(100%);
+  background-position: center;
+  top: 0px;
+  font-family: $lexend;
+  @include adjustFont();
+  overflow: hidden;
+  visibility: hidden;
+
+  .jls-flags-1 {
+    @include bgMx('jls-flags-1.png', 1500px, 675px);
+    @include aLReg(0, 0);
+    transform: scale(1.2);
+    visibility: hidden;
+  }
+  .jls-flags-2 {
+    @include bgMx('jls-flags-2.png', 958px, 559px);
+    @include aRReg(0px, 0);
+    transform: scale(1.2);
+    visibility: hidden;
+  }
+  .jls-flags-3 {
+    @include bgMx('jls-flags-3.png', 1223px, 808px);
+    @include aLReg(0, 0);
+    transform: scale(1.2);
+    visibility: hidden;
+  }
+  .jls-balloon-1 {
+    @include bgMx('jls-balloon-1.png', 232px, 542px);
+    @include aLReg(20px, 60px);
+    visibility: hidden;
+  }
+  .jls-balloon-2 {
+    @include bgMx('jls-balloon-2.png', 232px, 542px);
+    @include aLReg(250px, 20px);
+    visibility: hidden;
+  }
+  .jls-balloon-3 {
+    @include bgMx('jls-balloon-3.png', 232px, 542px);
+    @include aRReg(20px, 60px);
+    visibility: hidden;
+  }
+  .jls-balloon-4 {
+    @include bgMx('jls-balloon-4.png', 232px, 485px);
+    @include aRReg(250px, 60px);
+    visibility: hidden;
+  }
+  .jls-balloon-5 {
+    @include bgMx('jls-balloon-4.png', 232px, 485px);
+    @include aLReg(180px, 210px);
+    visibility: hidden;
+  }
+  .jls-balloon-6 {
+    @include bgMx('jls-balloon-1.png', 232px, 542px);
+    @include aLReg(360px, 210px);
+    visibility: hidden;
+  }
+  .jls-balloon-7 {
+    @include bgMx('jls-balloon-4.png', 232px, 485px);
+    @include aRReg(120px, 210px);
+    visibility: hidden;
+  }
+  .jls-balloon-8 {
+    @include bgMx('jls-balloon-2.png', 232px, 485px);
+    @include aRReg(350px, 220px);
+    visibility: hidden;
+  }
+  .jls-balloon-9 {
+    @include bgMx('jls-balloon-4.png', 232px, 485px);
+    @include aLReg(450px, 90px);
+    visibility: hidden;
+  }
+  .jls-card {
+    @include justBgMx('jls-card.png', 626px);
+    @include aCMx(568px);
+    top: 20px;
+    text-align: center;
+  }
+  .jls-stage-1 {
+    visibility: hidden;
+  }
+  .jls-txt-1 {
+    color: $blue1;
+    @include fSMx(4.5em, 1.1em);
+    font-weight: 600;
+    margin-top: 60px;
+  }
+  .jls-txt-2 {
+    color: $red;
+    @include fSMx(17em, 1.1em);
+    font-weight: 500;
+    margin-top: -30px;
+  }
+  .jls-txt-3 {
+    color: $red;
+    @include fSMx(8.25em, 0.9em);
+    font-weight: 500;
+    margin-top: -30px;
+  }
+  .jls-txt-4 {
+    color: $red;
+    @include fSMx(11em, 0.9em);
+    font-weight: 500;
+    margin-top: -5px;
+  }
+  .jls-txt-5 {
+    color: $blue1;
+    font-family: $lexend;
+    @include fSMx(3.33em, 1.1em);
+    font-weight: 600;
+    margin-top: 30px;
+  }
+  .jls-stage-2 {
+    @include aCMx(610px);
+    top: 50px;
+    visibility: hidden;
+  }
+  .jls-txt-6 {
+    color: $blue1;
+    @include fSMx(4.563em, 1.1em);
+    padding-top: 15px;
+  }
+  .jls-txt-7 {
+    color: $red;
+    @include fSMx(7.5em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-8 {
+    color: $red;
+    @include fSMx(5.3em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-9 {
+    color: $red;
+    @include fSMx(4.8em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-10 {
+    color: $red;
+    @include fSMx(9.5em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-11 {
+    color: $blue1;
+    @include fSMx(4.2em, 1.1em);
+  }
+
+  .jls-stage-3 {
+    @include aCMx(610px);
+    top: 50px;
+    visibility: hidden;
+  }
+  .jls-txt-12 {
+    color: $blue1;
+    @include fSMx(6em, 1.1em);
+    padding-top: 10px;
+  }
+  .jls-txt-13 {
+    color: $red;
+    @include fSMx(7.2em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-14 {
+    color: $red;
+    @include fSMx(5.1em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-15 {
+    color: $blue1;
+    @include fSMx(3.6em, 1.1em);
+    padding-top: 5px;
+  }
+  .jls-txt-16 {
+    color: $red;
+    @include fSMx(7.2em, 1em);
+    font-weight: 600;
+  }
+  .jls-txt-17 {
+    color: $black;
+    font-family: $arial;
+    @include fSMx(2.2em, 1.2em);
+    padding-top: 15px;
+  }
+  .jls-button {
+    @include justBgMx('jls-button.png', 93px);
+    @include aCMx(407px);
+    top: 595px;
+    z-index: 10;
+    cursor: pointer;
+    border-radius: 50px;
+  }
+  .jls-footer {
+    color: $black;
+    font-family: $arial;
+    @include fSMx(1.333em, 1.1em);
+    font-weight: 700;
+    text-align: center;
+    margin-top: 700px;
+    visibility: hidden;
+  }
+}
+#package-order_section {
+  // background-color:$red1;
+  @include aCMx(100%);
+  min-height: 987px;
+  top: 0;
+}
+#JLS-ob-section {
+  @include justBgMx('jls-ob-bg.jpg', 987px);
+  @include aCMx(100%);
+  background-position: center;
+  top: 0px;
+  font-family: $lexend;
+  @include adjustFont();
+  overflow: hidden;
+  display: none;
+
+  .jls-ob-flags-1 {
+    @include bgMx('jls-ob-flags-1.png', 1500px, 913px);
+    @include aRReg(0px, 0px);
+    transform: scale(1.2);
+  }
+  .jls-ob-flags-2 {
+    @include bgMx('jls-ob-flags-2.png', 1193px, 425px);
+    @include aRReg(0px, 0px);
+    transform: scale(1.2);
+    visibility: hidden;
+  }
+  .jls-ob-flags-3 {
+    @include bgMx('jls-ob-flags-3.png', 1374px, 948px);
+    @include aLReg(0px, 0px);
+    transform: scale(1.2);
+    visibility: hidden;
+  }
+
+  .jls-ob-balloon-1 {
+    @include bgMx('jls-ob-balloon-1.png', 232px, 542px);
+    @include aLReg(50px, 120px);
+  }
+  .jls-ob-balloon-2 {
+    @include bgMx('jls-ob-balloon-2.png', 232px, 485px);
+    @include aLReg(320px, 140px);
+  }
+  .jls-ob-balloon-3 {
+    @include bgMx('jls-ob-balloon-1.png', 232px, 542px);
+    @include aRReg(420px, 120px);
+  }
+  .jls-ob-balloon-4 {
+    @include bgMx('jls-ob-balloon-1.png', 232px, 542px);
+    @include aLReg(-80px, 20px);
+    visibility: hidden;
+  }
+  .jls-ob-balloon-5 {
+    @include bgMx('jls-ob-balloon-1.png', 232px, 542px);
+    @include aLReg(460px, 120px);
+    visibility: hidden;
+  }
+  .jls-ob-balloon-6 {
+    @include bgMx('jls-ob-balloon-1.png', 232px, 542px);
+    @include aRReg(120px, 120px);
+    visibility: hidden;
+  }
+  .jls-ob-balloon-7 {
+    @include bgMx('jls-ob-balloon-2.png', 232px, 542px);
+    @include aRReg(250px, 0px);
+    visibility: hidden;
+  }
+  .jls-ob-balloon-8 {
+    @include bgMx('jls-ob-balloon-2.png', 232px, 542px);
+    @include aLReg(215px, 5px);
+    visibility: hidden;
+  }
+  .jls-ob-balloon-9 {
+    @include bgMx('jls-ob-balloon-2.png', 232px, 542px);
+    @include aRReg(-35px, 15px);
+    visibility: hidden;
+  }
+
+  .jls-ob-banner {
+    @include justBgMx('jls-banner.png', 488px);
+    @include aCMx(828px);
+    top: 40px;
+    text-align: center;
+  }
+  .jls-txt-18 {
+    color: $white;
+    @include fSMx(5.667em, 1.2em);
+    font-weight: 700;
+    margin-top: 25px;
+    opacity: 0.8;
+  }
+  .jls-txt-19 {
+    color: $blue1;
+    @include fSMx(4.833em, 1.2em);
+    font-weight: 500;
+    margin-top: 55px;
+  }
+  .jls-ob-stage-2 {
+    @include aCMx(828px);
+    top: 50px;
+    visibility: hidden;
+  }
+  .jls-txt-20 {
+    color: $white;
+    @include fSMx(6.67em, 1.2em);
+    font-weight: 700;
+    margin-top: -25px;
+  }
+  .jls-txt-21 {
+    color: $red;
+    @include fSMx(5.83em, 1.2em);
+    font-weight: 700;
+    visibility: hidden;
+  }
+  .jls-txt-22 {
+    color: $red;
+    @include fSMx(11.75em, 0.7em);
+    font-weight: 700;
+    visibility: hidden;
+  }
+  .jls-txt-22 span {
+    display: inline-block;
+  }
+  .jls-txt-23 {
+    color: $black;
+    font-family: $arial;
+    @include fSMx(1.417em, 1.3em);
+    padding-top: 10px;
+    visibility: hidden;
+  }
+  .jls-ob-stage-3 {
+    @include aCMx(828px);
+    top: 310px;
+    visibility: hidden;
+  }
+  .jls-txt-24 {
+    color: $white;
+    @include fSMx(6.67em, 1.2em);
+    font-weight: 700;
+    margin-top: -285px;
+  }
+  .jls-txt-25 {
+    color: $red;
+    @include fSMx(4.8em, 1.2em);
+    font-weight: 600;
+    padding-top: 18px;
+  }
+  .jls-txt-26 {
+    color: $blue1;
+    @include fSMx(4.167em, 0.9em);
+    font-weight: 500;
+  }
+  .jls-txt-27 {
+    color: $blue1;
+    font-family: $arial;
+    @include fSMx(2.5em, 1.1em);
+    font-weight: 700;
+    padding-top: 10px;
+  }
+}
+/*****Package Style End*********/
+#multipageWrap {
+  margin: 0 20px;
+  display: none;
+  padding-top: 522px;
+  position: relative;
+  z-index: 30;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  width: 600px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #000;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.disclaimer strong {
+  /*for NPN*/
+  font-size: 12px;
+}
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

@@ -1,0 +1,556 @@
+/*Entry Thank You Spin of the Wheel - V1.0 - Pkg Mobile CSS by Maria Lima - 06/20/18
+*/
+/******Package Specific Style Start******/
+body {
+  background: #031837 url(../images/mobile/mspw-bg-body.png) repeat-y center top;
+  background-size: 50% 50%;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 12px;
+  text-align: left;
+  color: #ccc;
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+#contestWrap {
+  overflow: hidden;
+}
+
+#mainWrap {
+  width: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+}
+
+#mSPW-contest_section {
+  background: #031837 url(../images/mobile/mspw-bg.jpg) no-repeat 0 0;
+  background-size: contain;
+  width: 320px;
+  height: 330px;
+  color: #fff;
+  margin: 20px auto 0;
+  position: relative;
+  text-align: center;
+  visibility: hidden;
+}
+#mSPW-contest_section .mspw-stage {
+  width: 320px;
+  height: 330px;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#mSPW-contest_section .mspw-ping {
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  position: absolute;
+  z-index: 0;
+}
+#mSPW-contest_section .mspw-ping1 {
+  background-image: url(../images/mobile/mspw-ping.png);
+  background-size: contain;
+  width: 30px;
+  height: 32px;
+  top: 49px;
+  left: 1px;
+}
+#mSPW-contest_section .mspw-ping2 {
+  background-image: url(../images/mobile/mspw-ping.png);
+  background-size: contain;
+  width: 30px;
+  height: 32px;
+  top: 60px;
+  left: 122px;
+}
+#mSPW-contest_section .mspw-ping3 {
+  background-image: url(../images/mobile/mspw-ping.png);
+  background-size: contain;
+  width: 30px;
+  height: 32px;
+  top: 47px;
+  left: 290px;
+}
+#mSPW-contest_section .mspw-star {
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  position: absolute;
+  z-index: 0;
+}
+#mSPW-contest_section .mspw-star0 {
+  background-image: url(../images/mobile/mspw-star0.png);
+  background-size: contain;
+  width: 61px;
+  height: 62px;
+  top: 95px;
+  left: 10px;
+}
+#mSPW-contest_section .mspw-star1 {
+  background-image: url(../images/mobile/mspw-star1.png);
+  background-size: contain;
+  width: 32px;
+  height: 33px;
+  top: 160px;
+  left: 5px;
+}
+#mSPW-contest_section .mspw-star2 {
+  background-image: url(../images/mobile/mspw-star2.png);
+  background-size: contain;
+  width: 49px;
+  height: 49px;
+  top: 230px;
+  left: 35px;
+}
+#mSPW-contest_section .mspw-star3 {
+  background-image: url(../images/mobile/mspw-star3.png);
+  background-size: contain;
+  width: 42px;
+  height: 49px;
+  top: 100px;
+  left: 280px;
+}
+#mSPW-contest_section .mspw-star4 {
+  background-image: url(../images/mobile/mspw-star4.png);
+  background-size: contain;
+  width: 61px;
+  height: 62px;
+  top: 170px;
+  left: 280px;
+}
+#mSPW-contest_section .mspw-dollar {
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  position: absolute;
+  z-index: 0;
+}
+#mSPW-contest_section .mspw-dollar0 {
+  background-image: url(../images/mobile/mspw-dollar0.png);
+  background-size: contain;
+  width: 16px;
+  height: 27px;
+  top: 180px;
+  left: 40px;
+}
+#mSPW-contest_section .mspw-dollar1 {
+  background-image: url(../images/mobile/mspw-dollar1.png);
+  background-size: contain;
+  width: 20px;
+  height: 42px;
+  top: 210px;
+  left: 5px;
+}
+#mSPW-contest_section .mspw-dollar2 {
+  background-image: url(../images/mobile/mspw-dollar2.png);
+  background-size: contain;
+  width: 19px;
+  height: 20px;
+  top: 275px;
+  left: 20px;
+}
+#mSPW-contest_section .mspw-dollar3 {
+  background-image: url(../images/mobile/mspw-dollar3.png);
+  background-size: contain;
+  width: 21px;
+  height: 36px;
+  top: 140px;
+  left: 270px;
+}
+#mSPW-contest_section .mspw-dollar4 {
+  background-image: url(../images/mobile/mspw-dollar4.png);
+  background-size: contain;
+  width: 26px;
+  height: 54px;
+  top: 180px;
+  left: 240px;
+}
+#mSPW-contest_section .mspw-dollar5 {
+  background-image: url(../images/mobile/mspw-dollar5.png);
+  background-size: contain;
+  background-size: 80%;
+  width: 26px;
+  height: 27px;
+  top: 250px;
+  left: 260px;
+}
+#mSPW-contest_section .mspw-wheel-gold {
+  width: 236px;
+  height: 270px;
+  margin: 0px auto 0;
+  padding-top: 100px;
+  position: relative;
+  overflow: hidden;
+}
+#mSPW-contest_section .mspw-wheel-frame {
+  background: url(../images/mobile/mspw-gold-frame.png) no-repeat 0 80px;
+  background-size: contain;
+  width: 236px;
+  height: 330px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 12;
+}
+#mSPW-contest_section .mspw-entry-container {
+  width: 127px;
+  height: 215px;
+  overflow: hidden;
+  position: relative;
+  margin: 0 auto;
+}
+#mSPW-contest_section .mspw-entries {
+  background-color: #fff;
+  width: 127px;
+  height: 215px;
+  text-align: center;
+  list-style: none;
+  margin: 0 auto 0;
+  padding: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#mSPW-contest_section .mspw-cloned {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+.mspw-wheel-gold .mspw-entries-item {
+  background: #fff;
+  color: #51097a;
+  font-family: Impact, Charcoal, sans-serif;
+  font-size: 26px;
+  line-height: 30px;
+  margin: 0 auto;
+  padding: 0 0 3px;
+  border-bottom: 1px solid #350a0d;
+  -webkit-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  -moz-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  -ms-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  -o-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  text-shadow: 0 0 21px #ccc, 0 0 3px #000;
+}
+.mspw-wheel-gold .mspw-entries-item span {
+  font-size: 32px;
+  line-height: 36px;
+}
+.mspw-wheel-gold .mspw-entries-item .mspw-label {
+  color: #0f0217;
+  padding-left: 3px;
+  font-size: 9px;
+  line-height: 13px;
+}
+.mspw-wheel-gold .mspw-arrows-gold {
+  background: url(../images/mobile/mspw-gold-arrows.png) no-repeat 0 0;
+  background-size: contain;
+  width: 180px;
+  height: 51px;
+  position: absolute;
+  top: 180px;
+  left: 50%;
+  margin-left: -90px;
+  z-index: 20;
+}
+.mspw-reveal {
+  background: url(../images/mobile/mspw-bg-reveal.png) no-repeat center top;
+  background-size: contain;
+  width: 320px;
+  height: 353px;
+  position: absolute;
+  top: 10px;
+  right: 0px;
+  z-index: 25;
+  display: none;
+}
+#mSPW-contest_section .mspw-3xEntries,
+#mSPW-contest_section .mspw-5xEntries {
+  display: none;
+}
+#mSPW-contest_section .mspw-3xEntries .mspw-description0,
+#mSPW-contest_section .mspw-5xEntries .mspw-description0 {
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center 12px;
+  width: 240px;
+  height: 116px;
+  margin: 0 auto;
+}
+#mSPW-contest_section .mspw-3xEntries .mspw-description0 {
+  background-image: url(../images/mobile/mspw-3xentries.png);
+}
+#mSPW-contest_section .mspw-5xEntries .mspw-description0 {
+  background-image: url(../images/mobile/mspw-5xentries.png);
+}
+#mSPW-contest_section .mspw-reveal-ping {
+  background-image: url(../images/mobile/mspw-ping.png);
+  background-size: contain;
+  background-position: 0 0;
+  background-repeat: no-repeat;
+  width: 31px;
+  height: 32px;
+  position: absolute;
+  top: 7px;
+  left: 40px;
+}
+#mSPW-contest_section .mspw-description1 {
+  background: url(../images/mobile/mspw-label.png) no-repeat 0 0;
+  background-size: contain;
+  width: 250px;
+  height: 28px;
+  margin: 0 auto;
+}
+#mSPW-contest_section .mspw-description2 {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 16px;
+  color: #38ff46;
+  letter-spacing: 1px;
+  -webkit-text-shadow: 0 0 3px #000, 0 0 5px #ccc;
+  -moz-text-shadow: 0 0 3px #ccc, 0 0 5px #000;
+  -ms-text-shadow: 0 0 3px #ccc, 0 0 5px #000;
+  -o-text-shadow: 0 0 3px #ccc, 0 0 5px #000;
+  text-shadow: 0 0 3px #000, 0 0 5px #ccc;
+  margin-top: 8px;
+}
+#mSPW-contest_section .mspw-description3 {
+  width: 260px;
+  color: #51097a;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  line-height: 19px;
+  text-align: center;
+  margin: 5px auto 0;
+}
+#mSPW-contest_section .mspw-description3 b {
+  font-weight: 700;
+}
+#mSPW-contest_section .mspw-button {
+  background: url(../images/mobile/mspw-button.png) no-repeat 0 0;
+  background-size: contain;
+  width: 203px;
+  height: 49px;
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  margin-left: -101px;
+  cursor: pointer;
+  border: none;
+}
+#mSPW-contest_section .mspw-description4 {
+  background: url(../images/mobile/mspw-bg-continue.png) repeat-x 0 0;
+  width: 320px;
+  height: 71px;
+  font-family: 'Open Sans', sans-serif;
+  color: #38ff46;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 19px;
+  margin-top: -10px;
+  padding-top: 10px;
+  position: relative;
+  z-index: 26;
+  visibility: hidden;
+}
+#mSPW-contest_section .mspw-green-arrow {
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-top: 7px solid #38ff46;
+  margin: -25px auto 0;
+  position: relative;
+  z-index: 26;
+  visibility: hidden;
+}
+
+#mSPW-order_section {
+  min-height: 1000px;
+  display: none;
+  margin-top: 100px;
+}
+
+#mSPW-ob_section {
+  background: url(../images/mobile/mspw-bg-ob.png) no-repeat 0 0;
+  background-size: contain;
+  width: 320px;
+  height: 340px;
+  color: #000;
+  text-align: center;
+  margin: 0 auto;
+  position: relative;
+  padding-bottom: 1px;
+  display: none;
+}
+#mSPW-ob_section .mspw-ob-row {
+  display: flex;
+}
+#mSPW-ob_section .mspw-column-left {
+  flex: 35%;
+}
+#mSPW-ob_section .mspw-column-right {
+  flex: 65%;
+}
+#mSPW-ob_section .mspw-50Perc {
+  background: url(../images/mobile/mspw-bg-50Percent.png) no-repeat 0 60px;
+  background-size: contain;
+  width: 320px;
+  height: 310px;
+  margin: 0 0 0 0px;
+  position: absolute;
+  top: -500px;
+  left: 0;
+  z-index: 30;
+  display: none;
+}
+.mspw-50Perc .mspw-50Perc-description1 {
+  width: 280px;
+  color: #fff;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 19px;
+  margin: 0 auto;
+  padding-top: 150px;
+  visibility: hidden;
+}
+.mspw-50Perc .mspw-50Perc-description1 .mspw-yellow {
+  color: #ffff00;
+  font-weight: 800;
+}
+.mspw-50Perc .mspw-50Perc-description2 {
+  width: 280px;
+  color: #ffff00;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  text-transform: uppercase;
+  line-height: 23px;
+  margin: 5px auto 0;
+  visibility: hidden;
+}
+
+.mspw-savings2 {
+  /* c'mon big savings */
+  background: url(../images/mobile/mspw-savings.png) no-repeat 0 0px;
+  background-size: contain;
+  width: 273px;
+  height: 229px;
+  margin: 60px auto 0;
+  position: absolute;
+  top: 0;
+  right: 0px;
+  z-index: 0;
+}
+#mSPW-ob_section .mspw-wheel-silver {
+  width: 225px;
+  height: 301px;
+  margin: 10px auto 0;
+  padding-top: 60px;
+  position: relative;
+  overflow: hidden;
+}
+#mSPW-ob_section .mspw-wheel-frame-silver {
+  background: url(../images/mobile/mspw-silver-frame.png) no-repeat 0 15px;
+  background-size: contain;
+  width: 215px;
+  height: 321px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 12;
+}
+#mSPW-ob_section .mspw-percentages-container {
+  width: 127px;
+  height: 215px;
+  overflow: hidden;
+  position: relative;
+  margin: 0 0 0 37px;
+}
+#mSPW-ob_section .mspw-percentages {
+  background-color: #fff;
+  width: 127px;
+  height: 215px;
+  text-align: center;
+  list-style: none;
+  margin: 0 auto 0;
+  padding: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 9;
+}
+#mSPW-ob_section .mspw-percentages-cloned {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+}
+.mspw-wheel-silver .mspw-percentages-item {
+  background: #fff;
+  color: #005bea;
+  font-family: Impact, Charcoal, sans-serif;
+  font-size: 32px;
+  text-align: center;
+  line-height: 36px;
+  margin: 0 auto;
+  padding: 8px 0 8px;
+  border-bottom: 1px solid #350a0d;
+  -webkit-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  -moz-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  -ms-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  -o-text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+  text-shadow: 0 0 2px #ccc, 0 0 3px #000;
+}
+.mspw-wheel-silver .mspw-arrows-silver {
+  background: url(../images/mobile/mspw-silver-arrows.png) no-repeat 0 0;
+  background-size: contain;
+  width: 181px;
+  height: 52px;
+  position: absolute;
+  top: 150px;
+  left: 7px;
+  z-index: 20;
+}
+/******Default Package Style Start******/
+#mobileBody p {
+  padding: 10px 0;
+}
+
+#deviceWrap1 {
+  display: none;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.6875em;
+  max-width: 320px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #ccc;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.isUppercase {
+  text-transform: uppercase;
+}
+
+#multipageWrap {
+  background-color: #fff;
+  width: 320px;
+  margin: 0px auto 0;
+  display: none;
+}
+/******Default Package Style End******/

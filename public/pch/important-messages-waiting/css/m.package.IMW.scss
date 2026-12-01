@@ -1,0 +1,759 @@
+/*Important Messages Waiting - Pkg Mobile CSS by MCL - December 2022*/
+
+$bege: #f5f5de;
+$black: #000;
+$orange: #e97232;
+$green: #b3f4c3;
+$lightGreen: #dff3e4;
+$navyBlue: #121b35;
+$pink: #fe9e9c;
+$red: #b91815;
+$red1: #ec0501;
+$white: #fff;
+$gold: #ffcc00;
+
+$arial: Arial, Helvetica, sans-serif;
+$marker: 'Permanent Marker', cursive;
+$merri: 'Merriweather', serif;
+$pro: 'Source Sans Pro', sans-serif;
+$roboto: 'Roboto', sans-serif;
+
+@mixin adjustFont() {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+@mixin bgMx($image, $width, $height) {
+  background: url('../images/mobile/' + $image) no-repeat 0 0;
+  // background-size:contain;
+  width: $width;
+  height: $height;
+}
+@mixin justBgMx($image, $height) {
+  background: url('../images/mobile/' + $image) no-repeat 0 0;
+  // background-size:contain;
+  height: $height;
+}
+@mixin aCMx($width) {
+  width: $width;
+  position: absolute;
+  left: 50%;
+  margin-left: -($width/2);
+}
+@mixin aLReg($top, $left) {
+  position: absolute;
+  top: $top;
+  left: $left;
+}
+@mixin aRReg($top, $right) {
+  position: absolute;
+  top: $top;
+  right: $right;
+}
+@mixin fSMx($fontSize, $lineHeight) {
+  font-size: $fontSize;
+  line-height: $lineHeight;
+}
+@mixin verticalGradient($color1, $color2) {
+  background-image: linear-gradient(0deg, $color2, $color2, $color1);
+}
+@mixin stripeGradientLR($color1, $color2) {
+  background-image: repeating-linear-gradient(
+    300deg,
+    $color1,
+    $color1 0.5px,
+    $color2 0.5px,
+    $color2 6px
+  );
+}
+@mixin textGrad($darkColor, $lightColor) {
+  background: $darkColor;
+  background: linear-gradient(
+    to bottom,
+    $darkColor 0%,
+    $darkColor 25%,
+    $lightColor 50%,
+    $darkColor 75%,
+    $darkColor 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@mixin embossBlack() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.5);
+}
+@mixin embossWhite() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(255, 255, 255, 0.8);
+}
+@mixin emboss() {
+  text-shadow: -1px -1px 1px #fff, 1px 1px 1px #000;
+}
+@mixin engrave() {
+  text-shadow: 0px 1px 0px rgba(255, 255, 255, 0.5);
+}
+@mixin shadow() {
+  text-shadow: 1px 0 10px rgba(0, 0, 0, 0.5);
+}
+@mixin shadow1($color) {
+  text-shadow: 10px 5px 10px $color;
+}
+@mixin shadow2($color) {
+  //shadow all around
+  text-shadow: 1px 1px 2px $color, 0 0 1em $color, 0 0 0.2em $color;
+}
+@mixin textShadow($color) {
+  text-shadow: 2px 2px 0px $color, -2px -2px 0px $color, 2px -2px 0px $color,
+    -2px 2px 0px $color;
+}
+@mixin boxShadow($color) {
+  box-shadow: 0 0 5px 2px $color;
+}
+@mixin boxShadowBottom($color) {
+  box-shadow: 0 4px 2px -2px $color;
+}
+// Ribbons from https://codepen.io/P233/pen/AtzIw
+@mixin triangle($size, $color, $direction) {
+  height: 0;
+  width: 0;
+
+  $width: nth($size, 1);
+  $height: nth($size, length($size));
+
+  $foreground-color: nth($color, 1);
+  $background-color: transparent !default;
+  @if (length($color) == 2) {
+    $background-color: nth($color, 2);
+  }
+
+  @if ($direction == up) or
+    ($direction == down) or
+    ($direction == right) or
+    ($direction == left)
+  {
+    $width: $width / 2;
+
+    @if $direction == up {
+      border-left: $width solid $background-color;
+      border-right: $width solid $background-color;
+      border-bottom: $height solid $foreground-color;
+    } @else if $direction == right {
+      border-top: $width solid $background-color;
+      border-bottom: $width solid $background-color;
+      border-left: $height solid $foreground-color;
+    } @else if $direction == down {
+      border-left: $width solid $background-color;
+      border-right: $width solid $background-color;
+      border-top: $height solid $foreground-color;
+    } @else if $direction == left {
+      border-top: $width solid $background-color;
+      border-bottom: $width solid $background-color;
+      border-right: $height solid $foreground-color;
+    }
+  } @else if ($direction == up-right) or ($direction == up-left) {
+    border-top: $height solid $foreground-color;
+
+    @if $direction == up-right {
+      border-left: $width solid $background-color;
+    } @else if $direction == up-left {
+      border-right: $width solid $background-color;
+    }
+  } @else if ($direction == down-right) or ($direction == down-left) {
+    border-bottom: $height solid $foreground-color;
+
+    @if $direction == down-right {
+      border-left: $width solid $background-color;
+    } @else if $direction == down-left {
+      border-right: $width solid $background-color;
+    }
+  } @else if ($direction == inset-up) {
+    border-width: $height $width;
+    border-style: solid;
+    border-color: $background-color $background-color $foreground-color;
+  } @else if ($direction == inset-down) {
+    border-width: $height $width;
+    border-style: solid;
+    border-color: $foreground-color $background-color $background-color;
+  } @else if ($direction == inset-right) {
+    border-width: $width $height;
+    border-style: solid;
+    border-color: $background-color
+      $background-color
+      $background-color
+      $foreground-color;
+  } @else if ($direction == inset-left) {
+    border-width: $width $height;
+    border-style: solid;
+    border-color: $background-color
+      $foreground-color
+      $background-color
+      $background-color;
+  }
+}
+@mixin stroke($pxl, $color) {
+  // text-shadow: -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color, -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+  text-shadow: $pxl $pxl 0 $color, -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color,
+    -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+}
+@mixin stroke1($pxl, $color, $width) {
+  -webkit-text-stroke: $pxl $color;
+  stroke-width: $width;
+}
+@mixin stroke2($pxl, $color) {
+  text-shadow: $pxl -$pxl 0 $color, 0 -$pxl 0 $color, $pxl -$pxl 0 $color,
+    $pxl 0 0 $color, $pxl $pxl 0 $color, 0 $pxl 0 $color, -$pxl $pxl 0 $color,
+    -$pxl 0 0 $color;
+}
+
+// .text-stroke-container {
+// 	width:320px;
+// 	min-height:30px;
+// 	position:relative;
+// 	margin:0 auto;
+// 	text-align:center;
+// 	z-index:60;
+// }
+// .text-stroke{
+// 	@include aCMx(100%);
+// 	color:transparent;
+// 	-webkit-text-stroke: 5px #a3c7fe;
+// 	letter-spacing: 4px;
+// }
+// .text-no-stroke{
+// 	@include aCMx(100%);
+// 	@include textGrad(#1c4993, #2d71e1);
+// 	letter-spacing: 4px;
+//   }
+
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+#ally-skip-link-post {
+  display: none;
+}
+/* ********* ACCESSIBILITY ********* */
+
+/******Package Specific Style Start******/
+
+body {
+  background: $orange url('../images/mobile/imw-swirl.png') no-repeat center
+    center fixed;
+}
+#IMW-contest-section {
+  @include aCMx(320px);
+  height: 568px;
+  z-index: 10;
+  overflow: hidden;
+  visibility: hidden;
+
+  .imw-yellow-panel {
+    width: 320px;
+    height: 395px;
+    margin: 0px auto 0;
+    position: relative;
+  }
+
+  .imw-yellow-card {
+    @include justBgMx('imw-yellow-card.png', 395px);
+    margin: 0 auto;
+    @include aCMx(320px);
+    top: 0;
+    z-index: 19;
+  }
+
+  .imw-circle-container {
+    position: relative;
+    margin-top: 20px;
+  }
+  .imw-txt-5 {
+    color: $red;
+    font-family: $marker;
+    @include fSMx(1.2rem, 1.3rem);
+    text-align: center;
+  }
+  .imw-txt-6 {
+    text-align: center;
+  }
+  .imw-ellipsis {
+    background-color: $red;
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    opacity: 1;
+    margin: 10px 5px 0;
+  }
+  .imw-prize-panel {
+    padding-top: 130px;
+  }
+  .imw-txt-1 {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(1.125rem, 1.4rem);
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+  }
+  .imw-txt-2 {
+    color: $red;
+    font-family: $pro;
+    @include fSMx(2.15rem, 2rem);
+    font-weight: 900;
+    text-align: center;
+  }
+  sup {
+    position: relative;
+    top: 0.1em;
+    font-size: 50%;
+  }
+  .imw-txt-3 {
+    color: $red;
+    font-family: $pro;
+    @include fSMx(2.15rem, 2rem);
+    font-weight: 900;
+    text-align: center;
+  }
+  .imw-txt-4 {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(1.125rem, 1.5rem);
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    padding-top: 10px;
+  }
+
+  .imw-yellow-screen {
+    @include justBgMx('imw-yellow-screen.png', 435px);
+    margin: 0 auto;
+    @include aCMx(320px);
+    height: 618px;
+    top: 0;
+    z-index: 15;
+    visibility: hidden;
+  }
+
+  .imw-chat {
+    width: 310px;
+    height: 190px;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    position: relative;
+  }
+  .imw-danielle-bubble {
+    @include bgMx('imw-danielle-bubble.png', 64px, 92px);
+    @include aLReg(8px, 7px);
+    visibility: hidden;
+  }
+  .imw-danielle-bublle-text {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(0.75rem, 0.9rem);
+    text-align: center;
+    font-weight: 600;
+    padding-top: 65px;
+  }
+  .imw-messages {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .imw-message {
+    border-radius: 20px;
+    padding: 7px 13px;
+    color: $black;
+    font-family: $pro;
+    @include fSMx(0.9rem, 1.1rem);
+    font-weight: 600;
+    display: inline-block;
+    white-space: nowrap;
+  }
+  .imw-message strong {
+    font-weight: 700;
+  }
+  .imw-yours {
+    align-items: flex-start;
+  }
+
+  .imw-yours .imw-message {
+    // margin-right: 25%;
+    background-color: $lightGreen;
+  }
+  .imw-first {
+    @include aLReg(25px, 83px);
+    visibility: hidden;
+  }
+  .imw-ellipsis-wrapper {
+    position: absolute;
+    top: 17px;
+  }
+  .imw-small-ellipsis {
+    background-color: #999;
+    display: inline-block;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    opacity: 1;
+    margin: 0px 2px 15px;
+  }
+  .imw-first-message {
+    width: 35px;
+    position: relative;
+    top: 0;
+    visibility: hidden;
+  }
+  .imw-second {
+    width: 0;
+    @include aLReg(68px, 79px);
+    visibility: hidden;
+  }
+  .imw-third {
+    width: 0;
+    @include aLReg(200px, 79px);
+    visibility: hidden;
+  }
+
+  .imw-yours .imw-message.imw-last:before {
+    content: '';
+    position: absolute;
+    z-index: 11;
+    bottom: 0;
+    left: -7px;
+    height: 20px;
+    width: 20px;
+    background: $lightGreen;
+    border-bottom-right-radius: 15px;
+  }
+  .imw-yours .imw-message.imw-last:after {
+    content: '';
+    position: absolute;
+    z-index: 12;
+    bottom: 0;
+    left: -10px;
+    width: 10px;
+    height: 20px;
+    background: white;
+    border-bottom-right-radius: 10px;
+  }
+  .imw-button-container {
+    position: relative;
+    margin-top: 75px;
+    text-align: center;
+  }
+  .imw-button-emc1,
+  .imw-button-emc2 {
+    background-image: url(../images/mobile/imw-chat-bar.png);
+    background-position: 0 0;
+    background-repeat: no-repeat;
+    background-color: transparent;
+    width: 319px;
+    height: 45px;
+    margin: 2px auto 0;
+    cursor: pointer;
+    visibility: hidden;
+    border: none;
+  }
+  .imw-button-txt {
+    color: $white;
+    font-family: $pro;
+    @include fSMx(0.835rem, 40px);
+    font-weight: 900;
+    text-transform: uppercase;
+  }
+  .imw-pink {
+    color: $pink !important;
+    font-style: italic;
+  }
+  .imw-footer {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(0.875rem, 1rem);
+    text-align: center;
+    visibility: hidden;
+    padding-top: 5px;
+  }
+}
+
+.IMW_EMC1 {
+  background-color: $green;
+  @include aLReg(275px, 0px);
+  width: 320px;
+  height: 160px;
+  visibility: hidden;
+  display: none;
+
+  .imw-checkmark {
+    @include bgMx('imw-check.png', 68px, 64px);
+    @include aLReg(0, -5px);
+  }
+  .imw-emc1-txt-1 {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(1.0635rem, 1.2rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-top: 15px;
+    margin-left: 50px;
+  }
+  .imw-emc1-txt-2 {
+    color: $red1;
+    font-family: $marker;
+    @include fSMx(1.25rem, 1.5rem);
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 14px;
+    transform: rotate(-3deg);
+    visibility: hidden;
+  }
+  .imw-footer1 {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(0.875rem, 1rem);
+    text-align: center;
+    padding-top: 10px;
+    visibility: hidden;
+  }
+}
+
+.IMW_EMC2 {
+  background-color: $green;
+  @include aLReg(275px, 0px);
+  width: 320px;
+  height: 160px;
+  visibility: hidden;
+  display: none;
+
+  .imw-checkmark {
+    @include bgMx('imw-check.png', 64px, 68px);
+    @include aLReg(0, -5px);
+  }
+  .imw-emc2-txt-1 {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(1.0635rem, 1.2rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-top: 15px;
+    margin-left: 50px;
+  }
+  .imw-emc2-txt-2 {
+    color: $red1;
+    font-family: $marker;
+    @include fSMx(1.25rem, 1.5rem);
+    text-transform: uppercase;
+    text-align: center;
+    margin-top: 14px;
+    transform: rotate(-3deg);
+    visibility: hidden;
+  }
+  .imw-footer2 {
+    color: $black;
+    font-family: $pro;
+    @include fSMx(0.875rem, 1rem);
+    text-align: center;
+    padding-top: 10px;
+    visibility: hidden;
+  }
+}
+
+#package-order_section {
+  width: 100%;
+  min-height: 800px;
+  background-color: $navyBlue;
+  position: relative;
+  z-index: 20;
+  display: none;
+}
+#IMW-ob-section {
+  @include justBgMx('imw-ob-bg.png', 600px);
+  background-position: center top;
+  @include aCMx(320px);
+  overflow: hidden;
+
+  .imw-arrows {
+    @include bgMx('imw-arrows.png', 127px, 32px);
+    margin: 0 auto;
+    visibility: hidden;
+  }
+  .imw-txt-8 {
+    color: $gold;
+    font-family: $merri;
+    @include fSMx(1.188rem, 1.4rem);
+    font-style: italic;
+    text-align: center;
+  }
+  .imw-bege-panel {
+    background: $bege url('../images/mobile/imw-seal.png') no-repeat center
+      center;
+    width: 320px;
+    height: auto;
+    margin: 5px auto 0;
+    position: relative;
+    border-top: 1px solid #c1c08a;
+    border-bottom: 1px solid #c1c08a;
+    padding: 10px 0;
+    visibility: hidden;
+  }
+  h5 {
+    width: 100%;
+    border-style: solid;
+    border-width: 1px;
+    border-color: #c1c08a;
+  }
+  .imw-txt-9 {
+    color: $black;
+    font-family: roboto;
+    @include fSMx(1.125rem, 1.45rem);
+    font-weight: 700;
+    padding-top: 10px;
+    padding-bottom: 15px;
+    text-align: center;
+  }
+  .imw-txt-9.imw-balance {
+    padding-top: 15px;
+    padding-bottom: 20px;
+  }
+  .imw-txt-10 {
+    color: $gold;
+    font-family: $merri;
+    @include fSMx(1.563rem, 1.95rem);
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    padding-top: 15px;
+    visibility: hidden;
+  }
+  .imw-txt-11 {
+    color: $gold;
+    font-family: $merri;
+    @include fSMx(1.063rem, 1.4rem);
+    font-weight: 900;
+    font-style: italic;
+    text-align: center;
+    padding-top: 5px;
+    visibility: hidden;
+  }
+  .imw-txt-11.imw-balance {
+    font-size: 1.25rem;
+    line-height: 1.5rem;
+  }
+}
+
+/******** . ANIMATION ********/
+.slide-in-elliptic-top-fwd {
+  animation: slide-in-elliptic-top-fwd 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94)
+    both;
+}
+
+/* ----------------------------------------------
+ * Generated by Animista on 2022-12-7 11:5:0
+ * Licensed under FreeBSD License.
+ * See http://animista.net/license for more info. 
+ * w: http://animista.net, t: @cssanimista
+ * ---------------------------------------------- */
+
+/**
+ * ----------------------------------------
+ * animation slide-in-elliptic-top-fwd
+ * ----------------------------------------
+ */
+@keyframes slide-in-elliptic-top-fwd {
+  0% {
+    transform: translateY(-600px) rotateX(-30deg) scale(0);
+    transform-origin: 50% 100%;
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) rotateX(0) scale(1);
+    transform-origin: 50% 1400px;
+    opacity: 1;
+  }
+}
+
+#contestWrap {
+  overflow: hidden;
+}
+
+#mainWrap {
+  width: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+}
+
+#mobileBody p {
+  padding: 10px 0;
+}
+
+#deviceWrap1 {
+  display: none;
+}
+/******Package Specific Style Start******/
+
+/******Default Package Style Start******/
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  color: #000;
+  font-size: 100%;
+}
+#multipageWrap {
+  display: none;
+  padding-top: 600px;
+}
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.6875em;
+  max-width: 320px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #fff;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.isUppercase {
+  text-transform: uppercase;
+}
+/******Default Package Style End******/
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

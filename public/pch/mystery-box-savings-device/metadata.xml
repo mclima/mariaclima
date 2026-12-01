@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<contentVariables>
+		<content tag="-- Insert Banners After Ad Units --" >	
+			<attribute tag="Giveaway Number" name="gwy" type="string" tempVal="2021"/>	
+			<attribute tag="Insert After Ad Units" name="AdUnitsToInsertAfter" type="text" value="" required="true"/>
+			<attribute tag="Savings" name="Savings" type="dropdown" >
+				<attributeValue value="5off" />
+				<attributeValue value="5offorder" />
+				<attributeValue value="20perc" />
+				<attributeValue value="25perc" />
+			</attribute>   
+		</content>
+	</contentVariables>
+</metadata>

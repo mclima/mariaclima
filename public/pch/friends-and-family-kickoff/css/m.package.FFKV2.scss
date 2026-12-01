@@ -1,0 +1,882 @@
+/*Friends and Family Kickoff V2 - Pkg Mobile CSS by MCL - Jan 2021 */
+/* 2021.02.25 - added padding to #multipageWrap, so products wouldn't be under contest - MCL */
+
+$black1: #3d3c3c;
+$blue: #0d6eb5;
+$green: #7dba12;
+$green1: #a2ff00;
+$navy: #021356;
+$white: #fff;
+$yellow: #fed126;
+
+$arial: Arial, Helvetica, sans-serif;
+$sans: 'Open Sans', sans-serif;
+$sansCond: 'Open Sans Condensed', sans-serif;
+
+@mixin bgMx($image, $width, $height) {
+  background: url('../images/mobile/' + $image) no-repeat 0 0;
+  background-size: contain;
+  width: $width;
+  height: $height;
+}
+@mixin justBgMx($image, $height) {
+  background: url('../images/mobile/' + $image) no-repeat 0 0;
+  background-size: contain;
+  height: $height;
+}
+@mixin aCMx($width) {
+  width: $width;
+  position: absolute;
+  left: 50%;
+  margin-left: -($width/2);
+}
+@mixin aLReg($top, $left) {
+  position: absolute;
+  top: $top;
+  left: $left;
+}
+@mixin aRReg($top, $right) {
+  position: absolute;
+  top: $top;
+  right: $right;
+}
+@mixin fSMx($fontSize, $lineHeight) {
+  font-size: $fontSize;
+  line-height: $lineHeight;
+}
+@mixin embossBlack() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.5);
+}
+@mixin embossWhite() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(255, 255, 255, 0.8);
+}
+@mixin emboss() {
+  text-shadow: -1px -1px 1px #fff, 1px 1px 1px #000;
+}
+@mixin shadow() {
+  text-shadow: 1px 0 10px rgba(0, 0, 0, 0.5);
+}
+@mixin boxShadow($color) {
+  box-shadow: 0 0 5px 2px $color;
+}
+@mixin stroke($color) {
+  // text-shadow: -1px -1px 0 $color, 1px -1px 0 $color, -1px 1px 0 $color, 1px 1px 0 $color;
+  // -webkit-text-stroke: 3px $color;
+  text-shadow: 5px 5px 0 $color, -5px -5px 0 $color, 5px -5px 0 $color,
+    -5px 5px 0 $color, 5px 5px 0 $color;
+}
+@mixin adjustFont() {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+#ally-skip-link-post {
+  display: none;
+}
+/* ********* ACCESSIBILITY ********* */
+
+/******Package Specific Style Start******/
+#contestWrap {
+  overflow: hidden;
+}
+
+#mainWrap {
+  width: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+}
+
+#mobileBody p {
+  padding: 10px 0;
+}
+
+#deviceWrap1 {
+  display: none;
+}
+#uni-nav-top {
+  position: relative;
+  z-index: 200;
+}
+#registration {
+  z-index: 201;
+}
+/******Package Specific Style Start******/
+#package-wrap {
+  position: relative;
+}
+#FFKV2-contest-section {
+  width: 320px;
+  height: 468px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  visibility: hidden;
+
+  .ffkv2-balloons {
+    @include aCMx(320px);
+    height: 244px;
+    visibility: hidden;
+  }
+  .ffkv2-balloon-orange {
+    @include bgMx('ffkv2-balloon-orange.png', 49px, 70px);
+    @include aLReg(10px, 80px);
+  }
+  .ffkv2-balloon-yellow {
+    @include bgMx('ffkv2-balloon-yellow.png', 49px, 70px);
+    @include aLReg(-10px, 130px);
+  }
+  .ffkv2-balloon-turquoise {
+    @include bgMx('ffkv2-balloon-turquoise.png', 49px, 70px);
+    @include aLReg(-10px, 170px);
+  }
+  .ffkv2-balloon-green {
+    @include bgMx('ffkv2-balloon-green.png', 49px, 70px);
+    @include aLReg(-5px, 10px);
+  }
+  .ffkv2-balloon-red {
+    @include bgMx('ffkv2-balloon-red.png', 49px, 70px);
+    @include aLReg(-15px, 50px);
+  }
+  .ffkv2-balloon-pink {
+    @include bgMx('ffkv2-balloon-pink.png', 49px, 70px);
+    @include aLReg(-5px, -20px);
+  }
+  .ffkv2-balloon-blue {
+    @include bgMx('ffkv2-balloon-blue.png', 49px, 70px);
+    @include aLReg(-30px, 280px);
+  }
+  .ffkv2-balloon-purple {
+    @include bgMx('ffkv2-balloon-purple.png', 49px, 70px);
+    @include aLReg(50px, -10px);
+  }
+  .ffkv2-balloon-red-1 {
+    z-index: 10;
+  }
+  .ffkv2-balloon-red-2 {
+    @include aLReg(50px, 190px);
+  }
+  .ffkv2-balloon-pink-2 {
+    @include aLReg(15px, 100px);
+    z-index: 15;
+  }
+  .ffkv2-balloon-yellow-1 {
+    z-index: 10;
+  }
+  .ffkv2-balloon-green-2 {
+    @include aLReg(55px, 105px);
+  }
+  .ffkv2-balloon-yellow-2 {
+    z-index: 1;
+  }
+  .ffkv2-balloon-turquoise-1 {
+    z-index: 15;
+  }
+  .ffkv2-balloon-green-3 {
+    @include aLReg(-5px, 195px);
+    z-index: 17;
+  }
+  .ffkv2-balloon-orange-2 {
+    @include aLReg(-25px, 235px);
+    z-index: 17;
+  }
+  .ffkv2-balloon-purple-2 {
+    @include aLReg(-5px, 275px);
+    z-index: 17;
+  }
+  .ffkv2-balloon-yellow-2 {
+    @include aLReg(30px, 275px);
+    z-index: 17;
+  }
+  .ffkv2-balloon-pink-3 {
+    @include aLReg(30px, 215px);
+    z-index: 17;
+  }
+  .ffkv2-balloon-turquoise-2 {
+    @include aLReg(10px, 245px);
+    z-index: 17;
+  }
+
+  .ffkv2-row {
+    padding-top: 10px;
+  }
+  .ffkv2-txt-1 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(1.23em, 1em);
+    text-align: center;
+  }
+  .ffkv2-txt-2 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(2em, 1.1em);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .ffkv2-txt-2 div {
+    display: inline-block;
+  }
+  .ffkv2-txt-3 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(2em, 1.1em);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .ffkv2-voucher {
+    @include bgMx('ffkv2-superprize-voucher.png', 312px, 121px);
+    background-size: contain;
+    margin: 0 auto;
+    position: relative;
+    z-index: 30;
+  }
+  .ffkv2-dreamhome-voucher {
+    background-image: url('../images/mobile/ffkv2-dreamhome-voucher.png');
+  }
+  .ffkv2-cash-voucher {
+    background-image: url('../images/mobile/ffkv2-cash-voucher.png');
+  }
+  .ffkv2-text {
+    width: 160px;
+    padding-top: 20px;
+    margin-left: 27px;
+  }
+  .ffkv2-text.ffkv2-dreamhome-text {
+    padding-top: 25px;
+  }
+  .ffkv2-txt-5 {
+    color: $white;
+    font-family: $sansCond;
+    @include fSMx(1.2em, 1.3em);
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+  }
+  .ffkv2-dreamnhome-text .ffkv2-txt-5 {
+    font-size: 1.4em;
+  }
+  .ffkv2-cash-text .ffkv2-txt-5 {
+    font-size: 1.2em;
+  }
+  .ffkv2-txt-6 {
+    color: $white;
+    font-family: $sansCond;
+    @include fSMx(1em, 1em);
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 700;
+  }
+  .ffkv2-txt-7 {
+    color: $white;
+    font-family: $sansCond;
+    @include fSMx(0.7em, 1em);
+    text-transform: uppercase;
+    text-align: center;
+    font-weight: 300;
+  }
+  .ffkv2-dreamhome-text .ffkv2-txt-7 {
+    font-size: 0.9em;
+    font-weight: 700;
+  }
+  .ffkv2-cash-text .ffkv2-txt-7 {
+    font-size: 0.8em;
+    padding-top: 2px;
+  }
+  .ffkv2-gwy {
+    color: $white;
+    font-family: $arial;
+    @include fSMx(0.7em, 1em);
+    text-align: center;
+    padding-top: 80px;
+  }
+  .ffkv2-dreamhome-text .ffkv2-gwy {
+    padding-top: 75px;
+  }
+  // .ffkv2-cash-text .ffkv2-gwy {
+  // 	padding-top:2px;
+  // }
+
+  /* **** PEEL SUPERPRIZE **** */
+  .ffkv2-superprize-peel {
+    @include aRReg(-8px, 17px);
+    width: 125px;
+    height: 125px;
+    margin: 0 auto;
+    backface-visibility: hidden;
+  }
+
+  .ffkv2-superprize-badge-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 125px;
+    height: 125px;
+    transform: rotate(45deg);
+  }
+
+  .ffkv2-superprize-seal .ffkv2-superprize-badge {
+    background: url(../images/mobile/ffkv2-superprize-seal.png) no-repeat 0 0;
+    background-size: contain;
+    box-shadow: 0 1px 0px rgba(0, 0, 0, 0.15);
+    color: $green1;
+    font-family: $sans;
+    text-align: center;
+  }
+  .ffkv2-5x {
+    /* superprize, dreamhome, cash */
+    @include fSMx(3em, 1.2em);
+    font-weight: 700;
+    display: block;
+    margin-top: 10px;
+    @include shadow();
+  }
+  .ffkv2-entries {
+    /* superprize, dreamhome, cash */
+    @include fSMx(1em, 1.2em);
+    text-transform: uppercase;
+    font-weight: 600;
+    display: block;
+    margin-top: -10px;
+    @include shadow();
+  }
+
+  .ffkv2-superprize-badge-wrapper {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+  }
+
+  .ffkv2-superprize-badge {
+    position: absolute;
+    width: 97px;
+    height: 97px;
+    margin: 17px;
+    border-radius: 50%;
+  }
+
+  .ffkv2-superprize-back {
+    height: 7px;
+    top: 21px;
+  }
+
+  .ffkv2-superprize-back .ffkv2-superprize-badge {
+    margin-top: -90px;
+    background-color: #616c71;
+    background-image: -webkit-linear-gradient(
+      bottom,
+      rgba(251, 236, 63, 0),
+      rgba(255, 255, 255, 0.8)
+    );
+  }
+
+  .ffv2-superprize-sticker {
+    height: 104px;
+    bottom: 0;
+    top: auto;
+    box-shadow: 0 -87px 14px -87px rgba(0, 0, 0, 0.3);
+  }
+
+  .ffv2-superprize-sticker .ffkv2-superprize-badge {
+    margin-top: -7px;
+    background: url(../images/mobile/ffkv2-superprize-sticker.png) no-repeat 0 0;
+    background-size: contain;
+  }
+  /* **** */
+  /* **** PEEL DREAMHOME **** */
+  .ffkv2-dreamhome-peel {
+    @include aRReg(-8px, 17px);
+    width: 125px;
+    height: 125px;
+    margin: 0 auto;
+    backface-visibility: hidden;
+  }
+
+  .ffkv2-dreamhome-badge-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 125px;
+    height: 125px;
+    transform: rotate(45deg);
+  }
+
+  .ffkv2-dreamhome-seal .ffkv2-dreamhome-badge {
+    background: url(../images/mobile/ffkv2-dreamhome-seal.png) no-repeat 0 0;
+    background-size: contain;
+    box-shadow: 0 1px 0px rgba(0, 0, 0, 0.15);
+    color: $green1;
+    font-family: $sans;
+    text-align: center;
+  }
+
+  .ffkv2-dreamhome-badge-wrapper {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+  }
+
+  .ffkv2-dreamhome-badge {
+    position: absolute;
+    width: 97px;
+    height: 97px;
+    margin: 17px;
+    border-radius: 50%;
+  }
+
+  .ffkv2-dreamhome-back {
+    height: 7px;
+    top: 21px;
+  }
+
+  .ffkv2-dreamhome-back .ffkv2-dreamhome-badge {
+    margin-top: -90px;
+    background-color: #616c71;
+    background-image: -webkit-linear-gradient(
+      bottom,
+      rgba(251, 236, 63, 0),
+      rgba(255, 255, 255, 0.8)
+    );
+  }
+
+  .ffv2-dreamhome-sticker {
+    height: 104px;
+    bottom: 0;
+    top: auto;
+    box-shadow: 0 -87px 14px -87px rgba(0, 0, 0, 0.3);
+  }
+
+  .ffv2-dreamhome-sticker .ffkv2-dreamhome-badge {
+    margin-top: -7px;
+    background: url(../images/mobile/ffkv2-dreamhome-sticker.png) no-repeat 0 0;
+    background-size: contain;
+  }
+  /* **** */
+  /* **** PEEL CASH **** */
+  .ffkv2-cash-peel {
+    @include aRReg(-8px, 17px);
+    width: 125px;
+    height: 125px;
+    margin: 0 auto;
+    backface-visibility: hidden;
+  }
+
+  .ffkv2-cash-badge-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 125px;
+    height: 125px;
+    transform: rotate(45deg);
+  }
+
+  .ffkv2-cash-seal .ffkv2-cash-badge {
+    background: url(../images/mobile/ffkv2-cash-seal.png) no-repeat 0 0;
+    background-size: contain;
+    box-shadow: 0 1px 0px rgba(0, 0, 0, 0.15);
+    color: $green1;
+    font-family: $sans;
+    text-align: center;
+  }
+
+  .ffkv2-cash-badge-wrapper {
+    position: absolute;
+    width: 125px;
+    height: 125px;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+  }
+
+  .ffkv2-cash-badge {
+    position: absolute;
+    width: 97px;
+    height: 97px;
+    margin: 17px;
+    border-radius: 50%;
+  }
+
+  .ffkv2-cash-back {
+    height: 7px;
+    top: 21px;
+  }
+
+  .ffkv2-cash-back .ffkv2-cash-badge {
+    margin-top: -90px;
+    background-color: #616c71;
+    background-image: -webkit-linear-gradient(
+      bottom,
+      rgba(251, 236, 63, 0),
+      rgba(255, 255, 255, 0.8)
+    );
+  }
+
+  .ffv2-cash-sticker {
+    height: 104px;
+    bottom: 0;
+    top: auto;
+    box-shadow: 0 -87px 14px -87px rgba(0, 0, 0, 0.3);
+  }
+
+  .ffv2-cash-sticker .ffkv2-cash-badge {
+    margin-top: -7px;
+    background: url(../images/mobile/ffkv2-cash-sticker.png) no-repeat 0 0;
+    background-size: contain;
+  }
+  /* **** */
+
+  .ffkv2-stage-2-container {
+    visibility: hidden;
+    @include aCMx(320px);
+    top: 50px;
+    z-index: 40;
+  }
+  .ffkv2-stage-2 {
+    @include bgMx('ffkv2-blur.png', 320px, 158px);
+  }
+  .ffkv2-txt-8 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(5.33em, 1.05em);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 40px;
+  }
+  .ffkv2-txt-9 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(2.3em, 1.2em);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: underline;
+    padding-top: 10px;
+  }
+  .ffkv2-txt-10 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(1em, 1.3em);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 10px;
+  }
+  .ffkv2-center {
+    text-align: center;
+  }
+  .ffkv2-button {
+    @include bgMx('ffkv2-button.png', 200px, 56px);
+    margin: 115px auto 0;
+    cursor: pointer;
+    visibility: hidden;
+    border: none;
+  }
+  .ffkv2-txt-4 {
+    color: $black1;
+    font-family: $arial;
+    @include fSMx(1em, 1.3em);
+    font-style: italic;
+    text-align: center;
+    margin-top: 5px;
+    visibility: hidden;
+  }
+}
+#FFKV2-ob-stage {
+  background: url(../images/mobile/ffkv2-ob-bg.png) repeat 0 0;
+  width: 100%;
+  // height:448px;
+  height: 100vh;
+  @include aLReg(0, 0);
+  z-index: 40;
+  overflow: hidden;
+  display: none;
+
+  #ffkv2-confetti-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    z-index: 41;
+  }
+  .confetti {
+    width: 24px;
+    height: 10px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    background-color: #00ff00;
+    z-index: 41;
+  }
+  .ffkv2-balance,
+  .ffkv2-lapsed,
+  .ffkv2-offline,
+  .ffkv2-preferred,
+  .ffkv2-preferred-plus,
+  .ffkv2-presidential,
+  .ffkv2-prospects {
+    display: none;
+  }
+
+  .ffkv2-ff-stage-container {
+    @include aCMx(320px);
+    height: 480px;
+    top: 0;
+    z-index: 42;
+  }
+  .ffkv2-ff-stage-1 {
+    background-color: green;
+    @include justBgMx('ffkv2-ff-stage-1.png', 222px);
+    margin: 50px auto 0;
+    position: relative;
+    width: 284px;
+    z-index: 44;
+  }
+  .ffkv2-txt-11 {
+    color: $yellow;
+    font-family: $arial;
+    @include fSMx(2em, 1em);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 5px;
+  }
+  .ffkv2-txt-12 {
+    color: $white;
+    font-family: $arial;
+    @include fSMx(1em, 1em);
+    text-align: center;
+  }
+  .ffkv2-txt-13 {
+    color: $white;
+    font-family: $arial;
+    @include fSMx(0.9em, 1.2em);
+    text-align: center;
+    font-weight: 700;
+    font-style: italic;
+    padding-top: 83px;
+  }
+  .ffkv2-ff-stage-2 {
+    width: 320px;
+    height: 650px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 43;
+    padding-top: 10px;
+    display: none;
+  }
+  .ffkv2-savings-pass,
+  .ffkv2-gift-pass {
+    @include bgMx('ffkv2-ob-savings-pass.png', 304px, 111px);
+    margin: 0 auto;
+    padding-top: 5px;
+    position: relative;
+    z-index: 50;
+    display: block;
+  }
+  .ffkv2-gift-pass {
+    background-image: url('../images/mobile/ffkv2-ob-gift-pass.png');
+    margin-top: 10px;
+  }
+  .ffkv2-gift-pass.ffkv2-prospects {
+    background-image: url('../images/mobile/ffkv2-ob-gift-pass-prospects.png');
+  }
+  .ffkv2-savings-wrapper,
+  .ffkv2-gift-wrapper {
+    width: 250px;
+    margin-left: 18px;
+    text-align: center;
+    position: relative;
+  }
+  .ffkv2-txt-14 {
+    color: $white;
+    font-family: $arial;
+    @include fSMx(0.9em, 1.2em);
+    padding-top: 1px;
+    padding-bottom: 4px;
+  }
+  .ffkv2-savings-seal,
+  .ffkv2-gift-seal {
+    @include bgMx('ffkv2-ob-seal.png', 182px, 74px);
+    margin: 0px 0 0 12px;
+  }
+  .ffkv2-txt-15 {
+    color: $navy;
+    font-family: $arial;
+    @include fSMx(2.4em, 1em);
+    font-weight: 700;
+    padding-top: 5px;
+  }
+  .ffkv2-txt-15-a {
+    font-size: 0.85em;
+    text-transform: uppercase;
+  }
+  .ffkv2-gift-wrapper .ffkv2-txt-15 {
+    font-size: 1.7em;
+    padding-top: 3px;
+  }
+  .ffkv2-txt-16 {
+    color: $navy;
+    font-family: $arial;
+    @include fSMx(0.3em, 1em);
+    font-weight: 700;
+  }
+  .ffkv2-gift-wrapper .ffkv2-txt-16 {
+    font-size: 1.2em;
+    margin-top: -3px;
+  }
+  .ffkv2-prospects .ffkv2-txt-15 {
+    font-size: 2.2em;
+    line-height: 1.2em;
+    padding-top: 0;
+  }
+  .ffkv2-prospects .ffkv2-txt-16,
+  .ffkv2-prospects .ffkv2-txt-16-a {
+    font-size: 1.1em;
+    line-height: 1em;
+    text-transform: uppercase;
+    margin-top: -3px;
+  }
+  .ffkv2-prospects .ffkv2-txt-16-a {
+    margin-top: 0px;
+    font-weight: 700;
+  }
+  .ffkv2-txt-17,
+  .ffkv2-txt-18 {
+    color: $navy;
+    font-family: $arial;
+    @include fSMx(0.8em, 1em);
+    font-weight: 700;
+  }
+  .ffkv2-txt-19 {
+    color: $navy;
+    font-family: $arial;
+    @include fSMx(0.8em, 1.2em);
+    text-align: center;
+  }
+  .ffkv2-savings-sticker,
+  .ffkv2-gift-sticker {
+    @include bgMx('ffkv2-ob-savings-sticker.png', 182px, 78px);
+    @include aLReg(25px, 13px);
+    z-index: 45;
+  }
+  .ffkv2-gift-sticker {
+    background-image: url('../images/mobile/ffkv2-ob-gift-sticker.png');
+    width: 180px;
+    height: 72px;
+  }
+  .ffkv2-prospects .ffkv2-gift-sticker {
+    background-image: url('../images/mobile/ffkv2-ob-gift-sticker-prospects.png');
+  }
+  .ffkv2-segments {
+    position: relative;
+  }
+  .ffkv2-txt-20 {
+    color: $navy;
+    font-family: $arial;
+    @include fSMx(1em, 1.2em);
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    visibility: hidden;
+  }
+  .ffkv2-txt-21-container {
+    width: 280px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .ffkv2-txt-21 {
+    color: $blue;
+    font-family: $arial;
+    @include fSMx(1.1em, 1.2em);
+    text-transform: uppercase;
+    font-weight: 700;
+    text-align: left;
+    margin-left: 55px;
+    visibility: hidden;
+  }
+  .ffkv2-ob-arrow-left {
+    @include bgMx('ffkv2-arrow-left.png', 42px, 42px);
+    @include aLReg(0px, 0px);
+    visibility: hidden;
+  }
+}
+/******Default Package Style Start******/
+body {
+  background: url('../images/mobile/ffkv2-contest-bg.png') repeat 0 0;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  color: #000;
+  font-size: 100%;
+}
+#multipageWrap {
+  padding-top: 450px;
+  overflow: hidden;
+  display: none;
+}
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.6875em;
+  max-width: 320px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #000;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.isUppercase {
+  text-transform: uppercase;
+}
+/******Default Package Style End******/
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

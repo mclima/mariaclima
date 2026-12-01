@@ -1,0 +1,593 @@
+/*Presidential Preferred Extra - Pkg Mobile CSS by MCL - June 2022*/
+
+$black: #000;
+$black1: #252a2f;
+$darkBlue: #111417;
+$lightBlue: #cddfeb;
+$purple: #3a0046;
+$purple1: #61016d;
+$yellow: #f2da90;
+$white: #fff;
+
+$play: 'Playfair Display', serif;
+$raleway: 'Raleway', sans-serif;
+$roboto: 'Roboto', sans-serif;
+
+@mixin adjustFont() {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+@mixin bgMx($image, $width, $height) {
+  background: url('../images/mobile/' + $image) no-repeat 0 0;
+  // background-size:contain;
+  width: $width;
+  height: $height;
+}
+@mixin justBgMx($image, $height) {
+  background: url('../images/mobile/' + $image) no-repeat 0 0;
+  // background-size:contain;
+  height: $height;
+}
+@mixin aCMx($width) {
+  width: $width;
+  position: absolute;
+  left: 50%;
+  margin-left: -($width/2);
+}
+@mixin aLReg($top, $left) {
+  position: absolute;
+  top: $top;
+  left: $left;
+}
+@mixin aRReg($top, $right) {
+  position: absolute;
+  top: $top;
+  right: $right;
+}
+@mixin fSMx($fontSize, $lineHeight) {
+  font-size: $fontSize;
+  line-height: $lineHeight;
+}
+@mixin embossBlack() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.5);
+}
+@mixin embossWhite() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(255, 255, 255, 0.8);
+}
+@mixin emboss() {
+  text-shadow: -1px -1px 1px #fff, 1px 1px 1px #000;
+}
+@mixin engrave() {
+  text-shadow: 0px 1px 0px rgba(255, 255, 255, 0.5);
+}
+@mixin shadow() {
+  text-shadow: 1px 0 10px rgba(0, 0, 0, 0.5);
+}
+@mixin boxShadow($color) {
+  box-shadow: 0 0 5px 2px $color;
+}
+@mixin stroke($pxl, $color) {
+  // text-shadow: -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color, -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+  text-shadow: $pxl $pxl 0 $color, -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color,
+    -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+}
+@mixin stroke1($pxl, $color, $width) {
+  -webkit-text-stroke: $pxl $color;
+  stroke-width: $width;
+}
+@mixin stroke2($pxl, $color) {
+  text-shadow: $pxl -$pxl 0 $color, 0 -$pxl 0 $color, $pxl -$pxl 0 $color,
+    $pxl 0 0 $color, $pxl $pxl 0 $color, 0 $pxl 0 $color, -$pxl $pxl 0 $color,
+    -$pxl 0 0 $color;
+}
+
+.ctr-stroke-container {
+  width: 320px;
+  min-height: 30px;
+  position: relative;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 60;
+}
+.ctr-stroke {
+  @include aCMx(320px);
+  color: transparent;
+  -webkit-text-stroke: 5px red;
+}
+.ctr-no-stroke {
+  @include aCMx(320px);
+}
+
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+#ally-skip-link-post {
+  display: none;
+}
+/* ********* ACCESSIBILITY ********* */
+
+/******Package Specific Style Start******/
+#contestWrap {
+  overflow: hidden;
+}
+
+#mainWrap {
+  width: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+}
+
+#mobileBody p {
+  padding: 10px 0;
+}
+
+#deviceWrap1 {
+  display: none;
+}
+/******Package Specific Style Start******/
+
+#PPE-contest-section {
+  width: 320px;
+  margin: 0 auto;
+  position: relative;
+  visibility: hidden;
+  overflow: hidden;
+
+  .ppe-logo {
+    @include bgMx('ppe-logo.png', 110px, 91px);
+    margin: 0 auto;
+  }
+  .ppe-txt-1 {
+    color: $yellow;
+    font-family: $raleway;
+    @include fSMx(1.3em, 1.2em);
+    text-align: center;
+    font-weight: 700;
+    font-style: italic;
+    margin-top: -35px;
+  }
+  .ppe-white {
+    color: $white;
+  }
+  div {
+    &.ppe-white {
+      @include fSMx(1.4em, 1.3em);
+      margin-top: 5px;
+    }
+  }
+  .ppe-check-container {
+    width: 320px;
+    height: 300px;
+    margin: 15px auto 0;
+    position: relative;
+  }
+  .ppe-check {
+    @include justBgMx('ppe-check.png', 221px);
+    @include aCMx(275px);
+    background-size: contain;
+    top: 0;
+    visibility: hidden;
+  }
+
+  .ppe-check-2 {
+    transform: rotate(2deg);
+  }
+  .ppe-check-3 {
+    transform: rotate(-2deg);
+  }
+  .ppe-check-4 {
+    transform: rotate(1deg);
+  }
+  .ppe-check-5 {
+    transform: rotate(-1deg);
+  }
+  .ppe-txt-3 {
+    color: $black;
+    font-family: $play;
+    @include fSMx(1.9em, 1.4em);
+    font-weight: 900;
+    text-align: center;
+    margin-top: 70px;
+  }
+
+  .ppe-txt-2 {
+    color: $black;
+    font-family: $play;
+    @include fSMx(1.3em, 1.1em);
+    font-weight: 900;
+    text-align: center;
+    margin-top: 2px;
+  }
+  .ppe-bottom-panel {
+    text-align: center;
+    margin-top: 30px;
+  }
+  .ppe-txt-7 {
+    color: $yellow;
+    font-family: $raleway;
+    @include fSMx(1.3em, 1.2em);
+    font-weight: 700;
+    font-style: italic;
+  }
+  .ppe-bottom-panel-row {
+    width: 320px;
+    margin: 10px auto 0;
+  }
+
+  .ppe-2nd-prize-container {
+    position: relative;
+  }
+  .ppe-3rd-prize-container {
+    position: relative;
+  }
+  .ppe-2nd-prize-back {
+    @include bgMx('ppe-car-badge.png', 307px, 101px);
+    text-align: center;
+    backface-visibility: hidden;
+    margin: 0 auto;
+  }
+  .ppe-2nd-prize-front {
+    @include justBgMx('ppe-car-badge-front.png', 101px);
+    @include aCMx(307px);
+    top: 0;
+    backface-visibility: hidden;
+  }
+  .ppe-3rd-prize-back {
+    @include bgMx('ppe-cash-badge.png', 307px, 101px);
+    text-align: center;
+    backface-visibility: hidden;
+    margin: 0 auto;
+  }
+  .ppe-3rd-prize-front {
+    @include justBgMx('ppe-cash-badge-front.png', 101px);
+    @include aCMx(307px);
+    top: 0;
+    backface-visibility: hidden;
+  }
+
+  .ppe-plus {
+    @include bgMx('ppe-plus.png', 33px, 35px);
+    margin: 0 auto;
+  }
+  .ppe-txt-8 {
+    color: $darkBlue;
+    font-family: $play;
+    @include fSMx(1.8em, 1.1em);
+    padding-top: 5px;
+  }
+  .ppe-txt-9 {
+    color: $darkBlue;
+    font-family: $play;
+    font-weight: 700;
+    @include fSMx(2.5em, 1.1em);
+    margin-top: -10px;
+  }
+  .ppe-txt-10 {
+    color: $darkBlue;
+    font-family: $play;
+    @include fSMx(1.5em, 1.1em);
+    padding-top: -10px;
+  }
+  .ppe-txt-11 {
+    color: $darkBlue;
+    font-family: $play;
+    @include fSMx(1.1em, 1.2em);
+    padding-top: 5px;
+  }
+  .ppe-gwy {
+    color: $white;
+    font-family: $raleway;
+    font-weight: 300;
+    @include fSMx(0.9em, 1.1em);
+    text-align: right;
+    padding-top: 5px;
+    padding-right: 10px;
+  }
+
+  .ppe-button {
+    @include bgMx('ppe-button.png', 214px, 49px);
+    margin: 10px auto 210px;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+}
+
+.ppe-blue-bar {
+  background: url('../images/mobile/ppe-blue-bar.png') repeat-x 0 0;
+  @include aCMx(100%);
+  height: 67px;
+  top: 470px;
+  visibility: hidden;
+
+  .ppe-blue-bar-row {
+    width: 320px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+  }
+  .ppe-blue-arrows-left,
+  .ppe-blue-arrows-right {
+    @include bgMx('ppe-blue-arrows.png', 28px, 31px);
+    margin-top: 10px;
+    opacity: 0.5;
+  }
+  .ppe-blue-arrows-left {
+    padding-left: 5px;
+  }
+  .ppe-blue-arrows-right {
+    // padding-right:7px;
+  }
+  .ppe-txt-5 {
+    width: 245px;
+    color: $darkBlue;
+    font-family: $raleway;
+    @include fSMx(1.1em, 1.3em);
+    font-weight: 700;
+    text-align: center;
+    padding-top: 10px;
+  }
+}
+
+#package-wrap {
+  position: relative;
+}
+#package-order_section {
+  background-color: $purple;
+  background-image: linear-gradient(to right, $purple, $purple1, $purple);
+  @include aCMx(100%);
+  top: 0;
+  display: none;
+}
+
+#PPE-ob-section {
+  width: 320px;
+  margin: 0 auto;
+  padding-top: 15px;
+
+  .ppe-pp-logo {
+    @include bgMx('ppe-pp-logo.png', 179px, 93px);
+    margin: 0 auto;
+  }
+  .ppe-txt-12 {
+    color: $yellow;
+    font-family: $roboto;
+    @include fSMx(1em, 1.1em);
+    font-weight: 500;
+    text-align: center;
+    padding-top: 5px;
+  }
+  .ppe-ob-row {
+    width: 320px;
+    margin: 202px auto 0;
+  }
+  .ppe-txt-15 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(1.25em, 1.2em);
+    font-weight: 500;
+    text-align: center;
+  }
+  .ppe-slider-wrapper {
+    width: 260px;
+    height: 89px;
+    margin: 15px auto 0;
+  }
+  .ppe-slider-container {
+    width: 260px;
+    height: 89px;
+    position: relative;
+  }
+  .ppe-slide {
+    @include aLReg(0, 0);
+  }
+  .ppe-slide-1 {
+    @include bgMx('ppe-message-1.png', 260px, 89px);
+    background-size: contain;
+  }
+  .ppe-slide-2 {
+    @include bgMx('ppe-message-2.png', 260px, 89px);
+    background-size: contain;
+  }
+  .ppe-slide-3 {
+    @include bgMx('ppe-message-3.png', 260px, 89px);
+    background-size: contain;
+  }
+  .ppe-slide-4 {
+    @include bgMx('ppe-message-4.png', 260px, 89px);
+    background-size: contain;
+  }
+  .ppe-slide-5 {
+    @include bgMx('ppe-message-5.png', 260px, 89px);
+    background-size: contain;
+  }
+  .ppe-txt-16 {
+    color: $yellow;
+    font-family: $roboto;
+    @include fSMx(1.1em, 1.2em);
+    text-align: center;
+    padding-top: 14px;
+  }
+  .ppe-disclosure {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(0.8em, 1.2em);
+    font-weight: 400;
+    text-align: center;
+    padding-top: 10px;
+    padding-bottom: 20px;
+  }
+}
+
+.ppe-white-bar-container {
+  background: url('../images/mobile/ppe-white-bar.png') repeat-x 0 0;
+  @include aCMx(100%);
+  height: 179px;
+  top: 175px;
+  display: none;
+
+  .ppe-white-bar {
+    width: 320px;
+    margin: 0px auto 0;
+    position: relative;
+  }
+  .ppe-gray-arrow {
+    @include justBgMx('ppe-gray-arrow.png', 16px);
+    @include aCMx(40px);
+    top: 175px;
+  }
+  .ppe-txt-13 {
+    color: $black;
+    font-family: $play;
+    @include fSMx(3.5em, 1.1em);
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+  .ppe-txt-13-a {
+    color: $black;
+    font-family: $play;
+    @include fSMx(3.5em, 1.1em);
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-top: -35px;
+  }
+  .ppe-savings {
+    color: $black;
+    font-family: $play;
+    @include fSMx(90px, 1.1em);
+    font-weight: 700;
+    display: inline;
+  }
+  .ppe-txt-14 {
+    color: $black;
+    font-family: $play;
+    @include fSMx(1em, 1.1em);
+    font-weight: 700;
+    text-align: center;
+  }
+  .ppe-txt-15 {
+    color: $black;
+    font-family: $play;
+    @include fSMx(72px, 76px);
+    font-weight: 700;
+    text-align: center;
+    position: relative;
+    letter-spacing: 1px;
+    margin-top: 10px;
+  }
+
+  .ppe-txt-15-a {
+    color: $black;
+    font-family: $play;
+    @include fSMx(66px, 69px);
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 1px;
+    margin-top: -20px;
+  }
+  .ppe-txt-15-b {
+    color: $black;
+    font-family: $play;
+    @include fSMx(66px, 69px);
+    font-weight: 700;
+    position: relative;
+    letter-spacing: 1px;
+  }
+  .ppe-savings-a {
+    color: $black;
+    font-family: $play;
+    @include fSMx(80px, 1.1em);
+    font-weight: 700;
+    display: inline;
+    padding-left: 48px;
+    letter-spacing: -5px;
+  }
+  .ppe-up {
+    @include fSMx(26px, 32px);
+    @include aLReg(30px, 5px);
+  }
+  .ppe-to {
+    @include fSMx(26px, 32px);
+    @include aLReg(55px, 5px);
+  }
+  .ppe-off-font {
+    font-size: 52px;
+    @include aLReg(20px, 190px);
+  }
+}
+
+/******Default Package Style Start******/
+body {
+  background-color: $black;
+  background-image: linear-gradient(to right, $black, $black1, $black);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  color: #000;
+  font-size: 100%;
+}
+
+#multipageWrap {
+  display: none;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.6875em;
+  max-width: 320px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #fff;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.isUppercase {
+  text-transform: uppercase;
+}
+/******Default Package Style End******/
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

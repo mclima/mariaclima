@@ -1,0 +1,563 @@
+/*Presidential Preferred Extra - Pkg Desktop CSS by MCL - June 2022*/
+.ctr-stroke-container {
+  width: 355px;
+  min-height: 25px;
+  position: relative;
+  margin: 0 auto;
+  text-align: center;
+  z-index: 60;
+}
+
+.ctr-stroke {
+  width: 355px;
+  position: absolute;
+  left: 50%;
+  margin-left: -177.5px;
+  color: transparent;
+  -webkit-text-stroke: 10px red;
+}
+
+.ctr-no-stroke {
+  width: 355px;
+  position: absolute;
+  left: 50%;
+  margin-left: -177.5px;
+}
+
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+
+#ally-skip-link-post {
+  display: none;
+}
+
+/* ********* ACCESSIBILITY ********* */
+body {
+  background-color: #000;
+  background-image: linear-gradient(to right, #000, #252a2f, #000);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  text-align: left;
+  color: #333;
+}
+
+/*****Package Style Start*******/
+#PPE-contest-section {
+  width: 950px;
+  margin: 0 auto;
+  position: relative;
+  visibility: hidden;
+}
+#PPE-contest-section .ppe-logo {
+  background: url("../images/ppe-logo.png") no-repeat 0 0;
+  width: 181px;
+  height: 155px;
+  margin: 0 auto;
+}
+#PPE-contest-section .ppe-txt-1 {
+  color: #f2da90;
+  font-family: "Raleway", sans-serif;
+  font-size: 2.833em;
+  line-height: 1.1em;
+  text-align: center;
+  font-weight: 700;
+  font-style: italic;
+  margin-top: -70px;
+}
+#PPE-contest-section .ppe-white {
+  color: #fff;
+}
+#PPE-contest-section .ppe-check-container {
+  width: 800px;
+  height: 300px;
+  margin: 45px auto 0;
+  position: relative;
+}
+#PPE-contest-section .ppe-check {
+  background: url("../images/ppe-check.png") no-repeat 0 0;
+  height: 252px;
+  width: 735px;
+  position: absolute;
+  left: 50%;
+  margin-left: -367.5px;
+  top: 0;
+  visibility: hidden;
+}
+#PPE-contest-section .ppe-check-2 {
+  transform: rotate(2deg);
+}
+#PPE-contest-section .ppe-check-3 {
+  transform: rotate(-2deg);
+}
+#PPE-contest-section .ppe-check-4 {
+  transform: rotate(1deg);
+}
+#PPE-contest-section .ppe-check-5 {
+  transform: rotate(-1deg);
+}
+#PPE-contest-section .ppe-row {
+  display: flex;
+  padding-top: 80px;
+}
+#PPE-contest-section .ppe-column-left {
+  width: calc(65% - 25px);
+  padding-left: 25px;
+}
+#PPE-contest-section .ppe-column-right {
+  width: 35%;
+  padding-top: 5px;
+}
+#PPE-contest-section .ppe-txt-2 {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-size: 2.883em;
+  line-height: 1.4em;
+  font-weight: 900;
+}
+#PPE-contest-section .ppe-txt-3 {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-size: 2.883em;
+  line-height: 1.1em;
+  font-weight: 900;
+}
+#PPE-contest-section .ppe-txt-4 {
+  color: #cddfeb;
+  font-family: "Playfair Display", serif;
+  font-size: 1.644em;
+  line-height: 1.1em;
+  font-weight: 700;
+  padding-top: 25px;
+}
+#PPE-contest-section .ppe-bottom-panel {
+  text-align: center;
+  margin-top: 120px;
+}
+#PPE-contest-section .ppe-txt-6 {
+  color: #fff;
+  font-family: "Raleway", sans-serif;
+  font-size: 3em;
+  line-height: 1.1em;
+  font-style: italic;
+}
+#PPE-contest-section .ppe-txt-7 {
+  color: #f2da90;
+  font-family: "Raleway", sans-serif;
+  font-size: 4.2em;
+  line-height: 1.2em;
+  font-weight: 700;
+  font-style: italic;
+  padding-top: 10px;
+}
+#PPE-contest-section .ppe-bottom-panel-row {
+  width: 775px;
+  margin: 25px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#PPE-contest-section .ppe-2nd-prize-container {
+  position: relative;
+}
+#PPE-contest-section .ppe-3rd-prize-container {
+  position: relative;
+}
+#PPE-contest-section .ppe-2nd-prize-back {
+  background: url("../images/ppe-car-badge.png") no-repeat 0 0;
+  width: 331px;
+  height: 331px;
+  text-align: center;
+  backface-visibility: hidden;
+}
+#PPE-contest-section .ppe-2nd-prize-front {
+  background: url("../images/ppe-car-badge-front.png") no-repeat 0 0;
+  height: 331px;
+  width: 331px;
+  position: absolute;
+  left: 50%;
+  margin-left: -165.5px;
+  top: 0;
+  backface-visibility: hidden;
+}
+#PPE-contest-section .ppe-3rd-prize-front {
+  background: url("../images/ppe-cash-badge-front.png") no-repeat 0 0;
+  height: 331px;
+  width: 331px;
+  position: absolute;
+  left: 50%;
+  margin-left: -165.5px;
+  backface-visibility: hidden;
+  top: 0;
+}
+#PPE-contest-section .ppe-3rd-prize-back {
+  background: url("../images/ppe-cash-badge.png") no-repeat 0 0;
+  width: 331px;
+  height: 331px;
+  text-align: center;
+  backface-visibility: hidden;
+}
+#PPE-contest-section .ppe-plus {
+  background: url("../images/ppe-plus.png") no-repeat 0 0;
+  width: 33px;
+  height: 35px;
+  margin: 0 40px;
+}
+#PPE-contest-section .ppe-txt-8 {
+  color: #111417;
+  font-family: "Playfair Display", serif;
+  font-size: 4em;
+  line-height: 1.1em;
+  padding-top: 70px;
+}
+#PPE-contest-section .ppe-txt-9 {
+  color: #111417;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  font-size: 4.5em;
+  line-height: 1.1em;
+  margin-top: -10px;
+}
+#PPE-contest-section .ppe-txt-10 {
+  color: #111417;
+  font-family: "Playfair Display", serif;
+  font-size: 3em;
+  line-height: 1.1em;
+  padding-top: 5px;
+}
+#PPE-contest-section .ppe-txt-11 {
+  color: #111417;
+  font-family: "Playfair Display", serif;
+  font-size: 2.4em;
+  line-height: 1.2em;
+  padding-top: 5px;
+}
+#PPE-contest-section .ppe-gwy {
+  color: #111417;
+  font-family: "Raleway", sans-serif;
+  font-weight: 300;
+  font-size: 1.8em;
+  line-height: 1.1em;
+  padding-top: 27px;
+}
+#PPE-contest-section .ppe-gwy-2 {
+  padding-top: 0px;
+}
+#PPE-contest-section .ppe-button {
+  background: url("../images/ppe-button.png") no-repeat 0 0;
+  width: 431px;
+  height: 99px;
+  margin: 50px auto 150px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.ppe-blue-bar {
+  background: url("../images/ppe-blue-bar.png") repeat-x 0 0;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -50%;
+  height: 88px;
+  top: 550px;
+  visibility: hidden;
+}
+.ppe-blue-bar .ppe-blue-bar-row {
+  width: 950px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+.ppe-blue-bar .ppe-blue-arrows-left,
+.ppe-blue-bar .ppe-blue-arrows-right {
+  background: url("../images/ppe-blue-arrows.png") no-repeat 0 0;
+  width: 53px;
+  height: 59px;
+  margin-top: 5px;
+  opacity: 0.5;
+}
+.ppe-blue-bar .ppe-txt-5 {
+  width: 800px;
+  color: #111417;
+  font-family: "Raleway", sans-serif;
+  font-size: 2.68em;
+  line-height: 1.1em;
+  font-weight: 700;
+  text-align: center;
+  padding-top: 5px;
+}
+
+#package-wrap {
+  position: relative;
+}
+
+#package-order_section {
+  background-color: #3a0046;
+  background-image: linear-gradient(to right, #3a0046, #61016d, #3a0046);
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -50%;
+  top: 0;
+  display: none;
+}
+
+#PPE-ob-section {
+  width: 950px;
+  margin: 0 auto;
+  padding-top: 25px;
+}
+#PPE-ob-section .ppe-pp-logo {
+  background: url("../images/ppe-pp-logo.png") no-repeat 0 0;
+  width: 450px;
+  height: 225px;
+  margin: 0 auto;
+}
+#PPE-ob-section .ppe-txt-12 {
+  color: #f2da90;
+  font-family: "Roboto", sans-serif;
+  font-size: 2.8em;
+  line-height: 1.1em;
+  font-weight: 500;
+  text-align: center;
+  padding-top: 5px;
+}
+#PPE-ob-section .ppe-ob-row {
+  width: 805px;
+  margin: 250px auto 0;
+  display: flex;
+}
+#PPE-ob-section .ppe-txt-15 {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 2.5em;
+  line-height: 1.2em;
+  font-weight: 500;
+  padding-top: 35px;
+  padding-left: 25px;
+}
+#PPE-ob-section .ppe-slider-wrapper {
+  width: 401px;
+  height: 138px;
+  padding-left: 20px;
+}
+#PPE-ob-section .ppe-slider-container {
+  width: 401px;
+  height: 138px;
+  position: relative;
+}
+#PPE-ob-section .ppe-slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+#PPE-ob-section .ppe-slide-1 {
+  background: url("../images/ppe-message-1.png") no-repeat 0 0;
+  width: 401px;
+  height: 138px;
+}
+#PPE-ob-section .ppe-slide-2 {
+  background: url("../images/ppe-message-2.png") no-repeat 0 0;
+  width: 401px;
+  height: 138px;
+}
+#PPE-ob-section .ppe-slide-3 {
+  background: url("../images/ppe-message-3.png") no-repeat 0 0;
+  width: 401px;
+  height: 138px;
+}
+#PPE-ob-section .ppe-slide-4 {
+  background: url("../images/ppe-message-4.png") no-repeat 0 0;
+  width: 401px;
+  height: 138px;
+}
+#PPE-ob-section .ppe-slide-5 {
+  background: url("../images/ppe-message-5.png") no-repeat 0 0;
+  width: 401px;
+  height: 138px;
+}
+#PPE-ob-section .ppe-txt-16 {
+  color: #f2da90;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.9em;
+  line-height: 1.2em;
+  text-align: center;
+  padding-top: 35px;
+}
+#PPE-ob-section .ppe-disclosure {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 1.4em;
+  line-height: 1.2em;
+  font-weight: 400;
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.ppe-white-bar-container {
+  background: url("../images/ppe-white-bar.png") repeat-x 0 0;
+  width: 100%;
+  position: absolute;
+  left: 50%;
+  margin-left: -50%;
+  height: 190px;
+  top: 350px;
+  display: none;
+}
+.ppe-white-bar-container .ppe-white-bar {
+  width: 950px;
+  margin: 0px auto 0;
+  position: relative;
+}
+.ppe-white-bar-container .ppe-gray-arrow {
+  background: url("../images/ppe-gray-arrow.png") no-repeat 0 0;
+  width: 64px;
+  height: 24px;
+  position: absolute;
+  top: 245px;
+  left: 100px;
+}
+.ppe-white-bar-container .ppe-txt-13 {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-size: 8.2em;
+  line-height: 1.1em;
+  font-weight: 700;
+  position: relative;
+  letter-spacing: 1px;
+  text-align: center;
+  margin-top: -30px;
+}
+.ppe-white-bar-container .ppe-savings {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-size: 145px;
+  line-height: 1.1em;
+  font-weight: 700;
+  display: inline;
+}
+.ppe-white-bar-container .ppe-txt-14 {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-size: 1.7em;
+  line-height: 1.1em;
+  font-weight: 700;
+  text-align: center;
+}
+.ppe-white-bar-container .ppe-txt-15 {
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-size: 85px;
+  line-height: 114px;
+  font-weight: 700;
+  position: relative;
+  letter-spacing: 1px;
+  margin-top: 30px;
+  margin-left: 40px;
+}
+.ppe-white-bar-container .ppe-up {
+  font-size: 35px;
+  line-height: 20px;
+  position: absolute;
+  top: 35px;
+  left: 375px;
+}
+.ppe-white-bar-container .ppe-to {
+  font-size: 35px;
+  line-height: 20px;
+  position: absolute;
+  top: 65px;
+  left: 375px;
+}
+.ppe-white-bar-container .ppe-txt-15-a {
+  width: 550px;
+  color: #000;
+  font-family: "Playfair Display", serif;
+  font-weight: 700;
+  letter-spacing: 1px;
+  position: absolute;
+  top: -40px;
+  left: 440px;
+}
+.ppe-white-bar-container .ppe-off-font {
+  font-size: 90px;
+  position: absolute;
+  top: 40px;
+  left: 230px;
+}
+.ppe-white-bar-container .ppe-shine-container {
+  width: 950px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+.ppe-white-bar-container .ppe-shine {
+  background: url("../images/ppe-shine.png") no-repeat 0 0;
+  width: 138px;
+  height: 190px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/*****Package Style End*********/
+#multipageWrap {
+  margin: 0 20px;
+  display: none;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  width: 600px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #fff;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.disclaimer strong {
+  /*for NPN*/
+  font-size: 12px;
+}
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}/*# sourceMappingURL=package.PPE.css.map */

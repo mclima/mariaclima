@@ -1,0 +1,617 @@
+/*Youd Look Good - Pkg Mobile CSS by MCL -  Aug 2020 */
+/* ********* ACCESSIBILITY ********* */
+#skip-link a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+#skip-link a:focus {
+  position: static;
+  width: auto;
+  height: auto;
+}
+
+/* ********* ACCESSIBILITY ********* */
+/******Package Specific Style Start******/
+#contestWrap {
+  overflow: hidden;
+}
+
+#mainWrap {
+  width: 320px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: #fff;
+}
+
+#mobileBody p {
+  padding: 10px 0;
+}
+
+#deviceWrap1 {
+  display: none;
+}
+
+/******Package Specific Style Start******/
+.ylg-overlay {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.ylg-package-wrapper {
+  position: relative;
+}
+
+.ylg-contest-section-container {
+  background: url(../images/mobile/ylg-contest-bg.jpg) repeat-x 0 0;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  visibility: hidden;
+  z-index: 2;
+}
+
+.ylg-road {
+  background: url(../images/mobile/ylg-road.png) repeat-x 0 0;
+  background-size: cover;
+  width: 100%;
+  height: 191px;
+  position: absolute;
+  top: 182px;
+  left: 0;
+  z-index: 3;
+}
+
+#YLG-contest-section {
+  width: 320px;
+  height: 536px;
+  margin: 0 auto;
+  position: relative;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  z-index: 5;
+}
+
+#YLG-contest-section .ylg-step-1 {
+  position: relative;
+}
+
+#YLG-contest-section .ylg-txt-1-wrapper {
+  padding-top: 25px;
+  width: 302px;
+  position: absolute;
+  left: 50%;
+  margin-left: -151px;
+}
+
+#YLG-contest-section .ylg-txt-1-a {
+  background: url("../images/mobile/ylg-txt-1-a.png") no-repeat 0 0;
+  background-size: contain;
+  width: 198px;
+  height: 57px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-txt-1-b {
+  background: url("../images/mobile/ylg-txt-1-b.png") no-repeat 0 0;
+  background-size: contain;
+  width: 81px;
+  height: 57px;
+  margin-left: 15px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-txt-1-c {
+  background: url("../images/mobile/ylg-txt-1-c.png") no-repeat 0 0;
+  background-size: contain;
+  width: 272px;
+  height: 57px;
+  display: block;
+  margin: 0 auto;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-ping {
+  background: url("../images/mobile/ylg-ping.png") no-repeat 0 0;
+  background-size: contain;
+  width: 60px;
+  height: 59px;
+  background-size: contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-ping-2 {
+  top: 80px;
+  left: 50px;
+}
+
+#YLG-contest-section .ylg-ping-3 {
+  top: 110px;
+  left: 170px;
+}
+
+#YLG-contest-section .ylg-truck {
+  width: 550px;
+  height: 197px;
+  visibility: hidden;
+  position: relative;
+  top: 125px;
+  left: -120px;
+}
+
+#YLG-contest-section .ylg-ford-truck {
+  background: url("../images/mobile/ylg-ford-truck.png") no-repeat 0 0;
+  background-size: contain;
+  width: 550px;
+  height: 197px;
+  position: absolute;
+  top: 0px;
+  left: 0;
+  overflow: hidden;
+}
+
+#YLG-contest-section .ylg-money-flying {
+  background: url(../images/mobile/ylg-money-flying.png) no-repeat 0 0;
+  width: 200px;
+  height: 155px;
+  position: absolute;
+  top: 0px;
+  left: -200px;
+}
+
+#YLG-contest-section .ylg-money {
+  background: url("../images/mobile/ylg-money_pile.png") no-repeat 0 0;
+  background-size: contain;
+  width: 200px;
+  height: 65px;
+  position: absolute;
+  top: 30px;
+  left: 20px;
+}
+
+#YLG-contest-section .ylg-ford-truck-black-area {
+  background: url("../images/mobile/ylg-ford-truck-black-area.png") no-repeat 0 0;
+  background-size: contain;
+  width: 187px;
+  height: 65px;
+  position: absolute;
+  top: 27px;
+  left: 205px;
+}
+
+#YLG-contest-section .ylg-howie {
+  background: url("../images/mobile/ylg-howie.png") no-repeat 0 0;
+  background-size: contain;
+  width: 44px;
+  height: 72px;
+  position: absolute;
+  top: 30px;
+  left: 190px;
+}
+
+#YLG-contest-section .ylg-money-flying-1 {
+  background: url(../images/mobile/ylg-money-flying.png) no-repeat 0 0;
+  width: 200px;
+  height: 155px;
+  position: absolute;
+  top: 100px;
+  left: -60px;
+}
+
+#YLG-contest-section .ylg-danielle {
+  background: url("../images/mobile/ylg-danielle.png") no-repeat 0 0;
+  background-size: contain;
+  width: 44px;
+  height: 92px;
+  position: absolute;
+  top: 39px;
+  left: 295px;
+}
+
+#YLG-contest-section .ylg-window-back {
+  background: url("../images/mobile/ylg-window-back.png") no-repeat 0 0;
+  background-size: contain;
+  width: 71px;
+  height: 46px;
+  position: absolute;
+  top: 35px;
+  left: 205px;
+}
+
+#YLG-contest-section .ylg-window-front {
+  background: url("../images/mobile/ylg-window-front.png") no-repeat 0 0;
+  background-size: contain;
+  width: 94px;
+  height: 52px;
+  position: absolute;
+  top: 35px;
+  left: 280px;
+}
+
+#YLG-contest-section .ylg-tire-front {
+  background: url("../images/mobile/ylg-tire.png") no-repeat 0 0;
+  background-size: contain;
+  width: 100px;
+  height: 100px;
+  background-size: contain;
+  position: absolute;
+  top: 110px;
+  left: 415px;
+}
+
+#YLG-contest-section .ylg-tire-back {
+  background: url("../images/mobile/ylg-tire.png") no-repeat 0 0;
+  background-size: contain;
+  width: 100px;
+  height: 100px;
+  background-size: contain;
+  position: absolute;
+  top: 110px;
+  left: 60px;
+}
+
+#YLG-contest-section .ylg-wheel-back {
+  background: url("../images/mobile/ylg-wheel.png") no-repeat 0 0;
+  background-size: contain;
+  width: 71px;
+  height: 71px;
+  background-size: contain;
+  position: absolute;
+  top: 125px;
+  left: 75px;
+}
+
+#YLG-contest-section .ylg-wheel-front {
+  background: url("../images/mobile/ylg-wheel.png") no-repeat 0 0;
+  background-size: contain;
+  width: 71px;
+  height: 71px;
+  background-size: contain;
+  position: absolute;
+  top: 125px;
+  left: 432px;
+}
+
+#YLG-contest-section .ylg-step-2 {
+  width: 313px;
+  position: absolute;
+  left: 50%;
+  margin-left: -156.5px;
+  top: 0;
+  display: none;
+}
+
+#YLG-contest-section .ylg-blue-panel {
+  background: url("../images/mobile/ylg-blue-panel.png") no-repeat 0 0;
+  background-size: contain;
+  height: 128px;
+  width: 313px;
+  position: absolute;
+  left: 50%;
+  margin-left: -156.5px;
+  top: 10px;
+  display: none;
+}
+
+#YLG-contest-section .ylg-txt-3 {
+  color: #fff;
+  font-family: "Russo One", sans-serif;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  padding-top: 15px;
+}
+
+#YLG-contest-section .ylg-txt-4 {
+  width: 305px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#YLG-contest-section .ylg-txt-4 div {
+  color: #fff;
+  font-family: "Russo One", sans-serif;
+  font-size: 22px;
+  line-height: 26px;
+  text-align: center;
+  text-shadow: -1px -1px 0 #091b2e, 1px -1px 0 #091b2e, -1px 1px 0 #091b2e, 1px 1px 0 #091b2e;
+  padding-top: 5px;
+  margin-right: 5px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-step-3 {
+  width: 313px;
+  position: absolute;
+  left: 50%;
+  margin-left: -156.5px;
+  top: 0px;
+  visibility: hidden;
+  display: none;
+}
+
+#YLG-contest-section .ylg-txt-5 {
+  width: 310px;
+  margin-left: 8px;
+  text-align: center;
+}
+
+#YLG-contest-section .ylg-txt-5 div {
+  color: #fff;
+  font-family: "Russo One", sans-serif;
+  font-size: 26px;
+  line-height: 30px;
+  text-align: center;
+  text-shadow: -1px -1px 0 #091b2e, 1px -1px 0 #091b2e, -1px 1px 0 #091b2e, 1px 1px 0 #091b2e;
+  padding-top: 10px;
+  margin-right: 10px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-green {
+  color: #0af340 !important;
+}
+
+.ylg-blue-area {
+  width: 100%;
+  height: calc(100vh - 300px);
+  background-color: #0262cf;
+  border-top: 4px solid #84bee6;
+  position: absolute;
+  top: 300px;
+  left: 0;
+  z-index: 10;
+}
+
+.ylg-blue-area .ylg-button {
+  background: url("../images/mobile/ylg-button.png") no-repeat 0 0;
+  background-size: contain;
+  width: 260px;
+  height: 48px;
+  margin: 20px auto;
+  position: relative;
+  cursor: pointer;
+  visibility: hidden;
+}
+
+.ylg-blue-area .ylg-txt-2 {
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  line-height: 15px;
+  text-align: center;
+}
+
+.ylg-ob-section-container {
+  height: 850px;
+  overflow: hidden;
+  width: 320px;
+  position: absolute;
+  left: 50%;
+  margin-left: -160px;
+  top: 0;
+  visibility: hidden;
+  display: none;
+  z-index: 100;
+}
+
+.ylg-homes {
+  background: url(../images/mobile/ylg-homes.jpg) no-repeat center top;
+  /*background-size:cover;*/
+  width: 1200px;
+  height: 477px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.ylg-pch-truck {
+  background: url(../images/mobile/ylg-delivery-truck.png) no-repeat 0 0;
+  background-position: 0px 30px;
+  width: 1022px;
+  height: 477px;
+  position: absolute;
+  top: 30px;
+  left: 0;
+  z-index: 50;
+  visibility: hidden;
+}
+
+#YLG-ob-section {
+  width: 320px;
+  position: absolute;
+  left: 50%;
+  margin-left: -160px;
+  z-index: 60;
+}
+
+#YLG-ob-section .ylg-salutation {
+  color: #122a48;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  line-height: 22px;
+  text-shadow: -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff, 1px 1px 0 #fff;
+  text-align: center;
+  padding-top: 10px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-6 {
+  width: 305px;
+  margin: 0px auto 0;
+  padding-top: 25px;
+}
+
+#YLG-ob-section .ylg-txt-6-a {
+  background: url("../images/mobile/ylg-txt-its.png") no-repeat 0 0;
+  background-size: contain;
+  width: 89px;
+  height: 45px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-6-b {
+  background: url("../images/mobile/ylg-txt-time.png") no-repeat 0 0;
+  background-size: contain;
+  width: 131px;
+  height: 45px;
+  display: inline-block;
+  margin-left: 5px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-6-c {
+  background: url("../images/mobile/ylg-txt-to.png") no-repeat 0 0;
+  background-size: contain;
+  width: 71px;
+  height: 45px;
+  display: inline-block;
+  margin-left: 5px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-7 {
+  width: 320px;
+  margin: 0px auto 0;
+}
+
+#YLG-ob-section .ylg-txt-7-a {
+  background: url("../images/mobile/ylg-txt-treat.png") no-repeat 0 0;
+  background-size: contain;
+  width: 159px;
+  height: 43px;
+  margin: 0 auto;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-7-b {
+  background: url("../images/mobile/ylg-txt-yourself.png") no-repeat 0 0;
+  background-size: contain;
+  width: 243px;
+  height: 43px;
+  margin: 5px auto 0;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-8 {
+  background: url("../images/mobile/ylg-txt-fantastic-deal.png") no-repeat 0 0;
+  background-size: contain;
+  width: 305px;
+  height: 27px;
+  margin: 10px auto 0;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-9 {
+  color: #122a48;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 17px;
+  line-height: 21px;
+  text-align: center;
+  margin-top: 7px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-10 {
+  color: #122a48;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 17px;
+  text-align: center;
+  margin-top: 5px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-down-arrows {
+  background: url("../images/mobile/ylg-down-arrows.png") no-repeat 0 0;
+  background-size: contain;
+  width: 258px;
+  height: 34px;
+  margin: 25px auto 0;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-balance,
+#YLG-ob-section .ylg-lapsed,
+#YLG-ob-section .ylg-offline,
+#YLG-ob-section .ylg-preferred,
+#YLG-ob-section .ylg-preferred-plus,
+#YLG-ob-section .ylg-presidential,
+#YLG-ob-section .ylg-pro {
+  display: none;
+}
+
+/******Default Package Style Start******/
+body {
+  background-color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  color: #000;
+  font-size: 100%;
+}
+
+#package-order_section {
+  margin-top: 60px;
+}
+
+#multipageWrap {
+  display: none;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.6875em;
+  max-width: 320px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p, .disclaimer a {
+  color: #fff;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.isUppercase {
+  text-transform: uppercase;
+}
+
+/******Default Package Style End******/
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 260px;
+  height: 48px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

@@ -1,0 +1,820 @@
+/*Limited Access Prize Package  - Pkg Desktop CSS by MCL - Jan 2023*/
+
+$black: #000;
+$white: #fff;
+$gray: #676767;
+$green: #00f803;
+$red: #ff0000;
+
+$oswald: 'Oswald', sans-serif;
+$roboto: 'Roboto', sans-serif;
+$robotoCond: 'Roboto Condensed', sans-serif;
+
+@mixin adjustFont() {
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+@mixin bgMx($image, $width, $height) {
+  background: url('../images/' + $image) no-repeat 0 0;
+  width: $width;
+  height: $height;
+}
+@mixin justBgMx($image, $height) {
+  background: url('../images/' + $image) no-repeat 0 0;
+  height: $height;
+}
+@mixin aCMx($width) {
+  width: $width;
+  position: absolute;
+  left: 50%;
+  margin-left: -($width/2);
+}
+@mixin aLReg($top, $left) {
+  position: absolute;
+  top: $top;
+  left: $left;
+}
+@mixin aRReg($top, $right) {
+  position: absolute;
+  top: $top;
+  right: $right;
+}
+@mixin fSMx($fontSize, $lineHeight) {
+  font-size: $fontSize;
+  line-height: $lineHeight;
+}
+@mixin verticalGradient($color1, $color2) {
+  background-image: linear-gradient(0deg, $color2, $color2, $color1);
+}
+@mixin stripeGradientLR($color1, $color2) {
+  background-image: repeating-linear-gradient(
+    300deg,
+    $color1,
+    $color1 0.5px,
+    $color2 0.5px,
+    $color2 6px
+  );
+}
+@mixin textGrad($darkColor, $lightColor) {
+  background: $darkColor;
+  background: linear-gradient(
+    to bottom,
+    $darkColor 0%,
+    $darkColor 25%,
+    $lightColor 50%,
+    $darkColor 75%,
+    $darkColor 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@mixin embossBlack() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(0, 0, 0, 0.5);
+}
+@mixin embossWhite() {
+  /* emboss */
+  text-shadow: 1px 2px 1px rgba(255, 255, 255, 0.8);
+}
+@mixin emboss() {
+  text-shadow: -1px -1px 1px #fff, 1px 1px 1px #000;
+}
+@mixin engrave() {
+  text-shadow: 0px 1px 0px rgba(255, 255, 255, 0.5);
+}
+@mixin shadow() {
+  text-shadow: 1px 0 10px rgba(0, 0, 0, 0.5);
+}
+@mixin shadow1($color) {
+  text-shadow: 10px 5px 10px $color;
+}
+@mixin shadow2($color) {
+  //shadow all around
+  text-shadow: 1px 1px 2px $color, 0 0 1em $color, 0 0 0.2em $color;
+}
+//stroke:
+@mixin textShadow($color) {
+  text-shadow: 2px 2px 0px $color, -2px -2px 0px $color, 2px -2px 0px $color,
+    -2px 2px 0px $color;
+}
+@mixin boxShadow($color) {
+  box-shadow: 0 0 5px 2px $color;
+}
+@mixin boxShadowBottom($color) {
+  box-shadow: 0 4px 2px -2px $color;
+}
+// Ribbons from https://codepen.io/P233/pen/AtzI
+@mixin triangle($size, $color, $direction) {
+  height: 0;
+  width: 0;
+
+  $width: nth($size, 1);
+  $height: nth($size, length($size));
+
+  $foreground-color: nth($color, 1);
+  $background-color: transparent !default;
+  @if (length($color) == 2) {
+    $background-color: nth($color, 2);
+  }
+
+  @if ($direction == up) or
+    ($direction == down) or
+    ($direction == right) or
+    ($direction == left)
+  {
+    $width: $width / 2;
+
+    @if $direction == up {
+      border-left: $width solid $background-color;
+      border-right: $width solid $background-color;
+      border-bottom: $height solid $foreground-color;
+    } @else if $direction == right {
+      border-top: $width solid $background-color;
+      border-bottom: $width solid $background-color;
+      border-left: $height solid $foreground-color;
+    } @else if $direction == down {
+      border-left: $width solid $background-color;
+      border-right: $width solid $background-color;
+      border-top: $height solid $foreground-color;
+    } @else if $direction == left {
+      border-top: $width solid $background-color;
+      border-bottom: $width solid $background-color;
+      border-right: $height solid $foreground-color;
+    }
+  } @else if ($direction == up-right) or ($direction == up-left) {
+    border-top: $height solid $foreground-color;
+
+    @if $direction == up-right {
+      border-left: $width solid $background-color;
+    } @else if $direction == up-left {
+      border-right: $width solid $background-color;
+    }
+  } @else if ($direction == down-right) or ($direction == down-left) {
+    border-bottom: $height solid $foreground-color;
+
+    @if $direction == down-right {
+      border-left: $width solid $background-color;
+    } @else if $direction == down-left {
+      border-right: $width solid $background-color;
+    }
+  } @else if ($direction == inset-up) {
+    border-width: $height $width;
+    border-style: solid;
+    border-color: $background-color $background-color $foreground-color;
+  } @else if ($direction == inset-down) {
+    border-width: $height $width;
+    border-style: solid;
+    border-color: $foreground-color $background-color $background-color;
+  } @else if ($direction == inset-right) {
+    border-width: $width $height;
+    border-style: solid;
+    border-color: $background-color
+      $background-color
+      $background-color
+      $foreground-color;
+  } @else if ($direction == inset-left) {
+    border-width: $width $height;
+    border-style: solid;
+    border-color: $background-color
+      $foreground-color
+      $background-color
+      $background-color;
+  }
+}
+
+@mixin stroke($pxl, $color) {
+  // text-shadow: -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color, -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+  text-shadow: $pxl $pxl 0 $color, -$pxl -$pxl 0 $color, $pxl -$pxl 0 $color,
+    -$pxl $pxl 0 $color, $pxl $pxl 0 $color;
+}
+@mixin stroke1($pxl, $color, $width) {
+  -webkit-text-stroke: $pxl $color;
+  stroke-width: $width;
+}
+@mixin stroke2($pxl, $color) {
+  text-shadow: $pxl -$pxl 0 $color, 0 -$pxl 0 $color, $pxl -$pxl 0 $color,
+    $pxl 0 0 $color, $pxl $pxl 0 $color, 0 $pxl 0 $color, -$pxl $pxl 0 $color,
+    -$pxl 0 0 $color;
+}
+
+// .text-stroke-container {
+// 	width:100%;
+// 	min-height:25px;
+// 	position:relative;
+// 	margin:0 auto;
+// 	text-align:center;
+// 	z-index:60;
+// }
+// .text-stroke{
+// 	@include aCMx(100%);
+// 	color:transparent;
+// 	-webkit-text-stroke: 10px #a3c7fe;
+// 	letter-spacing: 10px;
+// }
+// .text-no-stroke{
+// 	@include aCMx(100%);
+// 	@include textGrad(#1c4993, #2d71e1);
+// 	letter-spacing: 10px;
+//   }
+
+/* ********* ACCESSIBILITY ********* */
+.ally-content,
+.ally-skip-links a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.ally-skip-links a:focus,
+.ally-skip-links a:visited {
+  position: static;
+  width: auto;
+  height: auto;
+}
+#ally-skip-link-post {
+  display: none;
+}
+/* ********* ACCESSIBILITY ********* */
+body {
+  background-color: $black;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  text-align: left;
+  color: #333;
+}
+
+// #uni_header {
+// 	width:100%;
+// 	position: fixed;
+// 	z-index: 300;
+//   }
+
+//   #registration {
+// 	z-index: 301;
+//   }
+
+/*****Package Style Start*******/
+#LAP-contest-section {
+  width: 950px;
+  height: 1297px;
+  top: 0px;
+  margin: 0 auto;
+  position: relative;
+  visibility: hidden;
+  z-index: 9;
+
+  video {
+    @include aCMx(950px);
+    top: 20px;
+    z-index: 10;
+  }
+  .lap-left-shadow {
+    @include bgMx('lap-left-shadow.png', 267px, 870px);
+    @include aLReg(0, 0);
+    z-index: 15;
+  }
+  .lap-right-shadow {
+    @include bgMx('lap-right-shadow.png', 267px, 870px);
+    @include aRReg(0, 0);
+    z-index: 15;
+  }
+  .lap-bottom-shadow {
+    @include justBgMx('lap-bottom-shadow.png', 267px);
+    @include aCMx(950px);
+    top: 500px;
+    z-index: 15;
+  }
+  .lap-content {
+    @include aCMx(950px);
+    top: 20px;
+    z-index: 20;
+  }
+  .lap-txt-1 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(2.125rem, 2.3rem);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 25px;
+    visibility: hidden;
+  }
+  #lap-countdown {
+    visibility: hidden;
+  }
+  .lap-hours,
+  .lap-minutes,
+  .lap-seconds {
+    display: flex;
+  }
+  .lap-hours.lap-hours-2-digits {
+    margin: 0 25px;
+  }
+  .lap-minutes,
+  .lap-seconds {
+    margin: 0px 25px;
+  }
+  .lap-hours span,
+  .lap-minutes span,
+  .lap-seconds span {
+    width: 50px;
+    height: 84px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: 0 0;
+    text-indent: -10000px;
+    margin: 0px auto;
+  }
+
+  @for $x from 0 through 9 {
+    .lap-hours span[data-hours-#{$x}='#{$x}'] {
+      background-image: url('../images/lap-#{$x}.png');
+    }
+  }
+  @for $y from 0 through 9 {
+    .lap-minutes span[data-minutes-#{$y}='#{$y}'] {
+      background-image: url('../images/lap-#{$y}.png');
+    }
+  }
+  @for $z from 0 through 9 {
+    .lap-seconds span[data-seconds-#{$z}='#{$z}'] {
+      background-image: url('../images/lap-#{$z}.png');
+    }
+  }
+
+  .lap-countdown-digits {
+    width: 480px;
+    color: $red;
+    @include fSMx(8rem, 7rem);
+    text-align: center;
+    margin: 5px auto 0;
+    display: flex;
+
+    div {
+      width: 160px;
+    }
+  }
+  .lap-countdown-description {
+    width: 480px;
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(1rem, 0.8rem);
+    font-weight: 700;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+
+    div {
+      width: 160px;
+    }
+  }
+  .lap-txt-2-wrapper {
+    overflow: hidden;
+  }
+  .lap-txt-2 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(2.313rem, 2.4rem);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 25px;
+    visibility: hidden;
+  }
+  .lap-txt-3 {
+    color: $white;
+    font-family: $oswald;
+    @include fSMx(7.125rem, 7rem);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    padding-top: 20px;
+    text-shadow: 1px 0px 1px $gray, 0px -1px 1px $gray, 2px -1px 1px $gray,
+      1px -2px 1px $gray, 3px -2px 1px $gray, 2px -3px 1px $gray,
+      4px -3px 1px $gray, 3px -4px 1px $gray, 5px -4px 1px $gray,
+      4px -5px 1px $gray, 6px -5px 1px $gray, 5px -6px 1px $gray,
+      7px -6px 1px $gray;
+    visibility: hidden;
+  }
+  .lap-txt-4 {
+    color: $white;
+    font-family: $oswald;
+    @include fSMx(9rem, 9rem);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    text-shadow: 1px 0px 1px $gray, 0px -1px 1px $gray, 2px -1px 1px $gray,
+      1px -2px 1px $gray, 3px -2px 1px $gray, 2px -3px 1px $gray,
+      4px -3px 1px $gray, 3px -4px 1px $gray, 5px -4px 1px $gray,
+      4px -5px 1px $gray, 6px -5px 1px $gray, 5px -6px 1px $gray,
+      7px -6px 1px $gray;
+    visibility: hidden;
+  }
+  .lap-txt-5 {
+    color: $white;
+    font-family: $oswald;
+    @include fSMx(4.375rem, 7rem);
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    text-shadow: 1px 0px 1px $gray, 0px -1px 1px $gray, 2px -1px 1px $gray,
+      1px -2px 1px $gray, 3px -2px 1px $gray, 2px -3px 1px $gray,
+      4px -3px 1px $gray, 3px -4px 1px $gray, 5px -4px 1px $gray,
+      4px -5px 1px $gray, 6px -5px 1px $gray, 5px -6px 1px $gray,
+      7px -6px 1px $gray;
+    visibility: hidden;
+  }
+  .lap-center {
+    text-align: center;
+  }
+  .lap-button {
+    width: 461px;
+    height: 88px;
+    border-radius: 50px;
+    margin: 0 auto;
+    visibility: hidden;
+    position: relative;
+  }
+  .lap-button-background {
+    background-color: $red;
+    @include aCMx(461px);
+    height: 88px;
+    top: 0;
+    border-radius: 50px;
+    border: 1px solid #3f0000;
+  }
+  .lap-button-content {
+    @include aCMx(461px);
+    height: 88px;
+    top: 0px;
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(2.313rem, 88px);
+    font-weight: 700;
+    text-align: center;
+    border-radius: 50px;
+    cursor: pointer;
+  }
+  .lap-heartBeat {
+    animation-name: lapHeartBeat;
+    animation-duration: 3s;
+  }
+  @keyframes lapHeartBeat {
+    0% {
+      transform: scale(1);
+    }
+    14% {
+      transform: scale(0.8);
+    }
+    28% {
+      transform: scale(1);
+    }
+    42% {
+      transform: scale(0.8);
+    }
+    70% {
+      transform: scale(1);
+    }
+  }
+  .lap-txt-6 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(1.5rem, 2rem);
+    font-weight: 500;
+    text-align: center;
+    margin-top: 30px;
+    visibility: hidden;
+  }
+  .lap-border-panel {
+    margin-top: 20px;
+    position: relative;
+  }
+  .lap-left-frame {
+    position: absolute;
+    top: 0px;
+    left: 100px;
+    visibility: hidden;
+  }
+  .lap-right-frame {
+    position: absolute;
+    top: 0px;
+    right: 100px;
+    visibility: hidden;
+  }
+
+  .lap-txt-7 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(1.938rem, 2.2rem);
+    font-weight: 700;
+    text-align: center;
+    padding: 15px 15px 0 15px;
+    visibility: hidden;
+  }
+  .lap-txt-8 {
+    color: $red;
+    font-family: $roboto;
+    @include fSMx(1.938rem, 2.2rem);
+    font-weight: 700;
+    text-align: center;
+    padding: 0 15px 15px 15px;
+    visibility: hidden;
+  }
+}
+
+#lap-fixed-banner-container {
+  background-color: $black;
+  width: 100%;
+  margin: 0 auto 50px;
+  overflow: hidden;
+
+  &.lapActive {
+    z-index: 1000005;
+  }
+
+  .lap-fixed-banner {
+    background-color: $black;
+    width: 100%;
+    border-top: 1px solid $red;
+    border-bottom: 1px solid $red;
+    padding: 10px 0;
+    visibility: hidden;
+  }
+
+  .lap-fixed-banner-content {
+    width: 950px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .lap-exclamation-point {
+    @include bgMx('lap-exclamation-points.png', 66px, 97px);
+  }
+  .lap-exclamation-point-left {
+    @include aLReg(10px, 0);
+  }
+  .lap-exclamation-point-right {
+    @include aRReg(10px, 0);
+  }
+  .lap-txt-9 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(1.563rem, 1.8rem);
+    font-weight: 700;
+    text-align: center;
+  }
+  .lap-txt-10 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(3.188rem, 3.2rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+  }
+  .lap-txt-11 {
+    color: $white;
+    font-family: $roboto;
+    @include fSMx(1.938rem, 2rem);
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+  }
+}
+
+.pin-spacer-lapFixedBanner {
+  z-index: 1000005;
+}
+#package-order_section {
+  background-color: $black;
+  margin: 0 auto;
+  @include aCMx(100%);
+  top: 0px;
+  overflow: hidden;
+  visibility: hidden;
+  display: none;
+  z-index: 30;
+}
+#LAP-ob-section {
+  width: 950px;
+  margin: 0 auto;
+  // padding-bottom:100px;
+
+  .lap-txt-12 {
+    color: $white;
+    font-family: $oswald;
+    @include fSMx(3rem, 3.2rem);
+    font-weight: 700;
+    text-align: center;
+    padding-top: 20px;
+    visibility: hidden;
+  }
+  .lap-txt-12.lap-offline {
+    font-size: 2.625rem;
+  }
+  .lap-options-panel {
+    width: 640px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0px auto 0;
+    visibility: hidden;
+
+    p {
+      text-align: center;
+    }
+  }
+
+  .lap-no-option {
+    margin-right: 100px;
+    position: relative;
+    transform: scale(0.5);
+  }
+  .lap-no-option-circles {
+    @include justBgMx('lap-no-circles.png', 291px);
+    background-position: center center;
+    @include aCMx(260px);
+    top: 0;
+  }
+  .lap-no-option-circles-outer {
+    @include justBgMx('lap-no-circles-outer.png', 291px);
+    background-position: center center;
+    @include aCMx(260px);
+    top: 0;
+  }
+  .lap-no-option-circles-inner {
+    @include justBgMx('lap-no-circles-inner.png', 291px);
+    background-position: center center;
+    @include aCMx(260px);
+    top: 0;
+  }
+  .lap-yes-option {
+    position: relative;
+    margin-left: 100px;
+  }
+  .lap-yes-option-circles {
+    @include justBgMx('lap-yes-circles.png', 291px);
+    background-position: center center;
+    @include aCMx(260px);
+    top: 0;
+  }
+  .lap-yes-option-circles-outer {
+    @include justBgMx('lap-yes-circles-outer.png', 291px);
+    background-position: center center;
+    @include aCMx(260px);
+    top: 0;
+  }
+  .lap-yes-option-circles-inner {
+    @include justBgMx('lap-yes-circles-inner.png', 291px);
+    background-position: center center;
+    @include aCMx(260px);
+    top: 0;
+  }
+
+  .lap-txt-13 {
+    color: #5f5f5f;
+    font-family: $robotoCond;
+    @include fSMx(3.875rem, 3.4rem);
+    font-weight: 700;
+    text-align: center;
+    padding-top: 120px;
+  }
+  .lap-txt-14 {
+    color: $green;
+    font-family: $robotoCond;
+    @include fSMx(3.875rem, 3.4rem);
+    font-weight: 700;
+    text-align: center;
+    padding-top: 120px;
+  }
+  .lap-txt-15-wrapper {
+    overflow: hidden;
+  }
+  .lap-txt-15 {
+    color: $white;
+    font-family: $robotoCond;
+    @include fSMx(1.875rem, 2.3rem);
+    font-weight: 700;
+    text-align: center;
+    padding-top: 120px;
+    visibility: hidden;
+  }
+  .lap-list {
+    margin-left: 90px;
+    position: relative;
+  }
+  .lap-left-ob-frame {
+    position: absolute;
+    top: 10px;
+    left: -50px;
+    visibility: hidden;
+  }
+  .lap-right-ob-frame {
+    position: absolute;
+    top: 10px;
+    right: 0px;
+    visibility: hidden;
+  }
+
+  .lap-item {
+    padding-top: 30px;
+    position: relative;
+    visibility: hidden;
+  }
+  .lap-checkmark {
+    @include bgMx('lap-checkmark.png', 59px, 76px);
+    @include aLReg(20px, 0);
+    transform: scale(0);
+  }
+  .lap-preferred .lap-checkmark {
+    top: 30px;
+  }
+  .lap-txt-16 {
+    color: $white;
+    font-family: $robotoCond;
+    @include fSMx(1.75rem, 2.3rem);
+    font-weight: 700;
+    padding-left: 75px;
+  }
+  .lap-preferred .lap-txt-16 {
+    padding-top: 10px;
+  }
+
+  .lap-last-paragraph {
+    overflow: hidden;
+    margin-top: 20px;
+  }
+  .lap-txt-17 {
+    color: $white;
+    font-family: $robotoCond;
+    @include fSMx(2.125rem, 3.2rem);
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    visibility: hidden;
+  }
+  .lap-green {
+    color: $green;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+  }
+}
+/*****Package Style End*********/
+#multipageWrap {
+  width: 880px;
+  background-color: red;
+  color: white;
+  font-size: 14px;
+  line-height: 20px;
+  text-align: center;
+  margin: 0 auto;
+  padding: 50px;
+  display: none;
+}
+#multipageWrap h1 {
+  font-size: 30px;
+  line-height: 34px;
+}
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  width: 600px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p,
+.disclaimer a {
+  color: #fff;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.disclaimer strong {
+  /*for NPN*/
+  font-size: 12px;
+}
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 251px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

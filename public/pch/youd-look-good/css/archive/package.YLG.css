@@ -1,0 +1,580 @@
+/*Youd Look Good - Pkg Desktop CSS by MCL - August 2020 */
+/* ********* ACCESSIBILITY ********* */
+#skip-link a {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+#skip-link a:focus {
+  position: static;
+  width: auto;
+  height: auto;
+}
+
+/* ********* ACCESSIBILITY ********* */
+body {
+  background-color: #000;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  text-align: left;
+  color: #333;
+}
+
+/*****Package Style Start*******/
+.ylg-overlay {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: 100;
+}
+
+.ylg-package-wrapper {
+  position: relative;
+}
+
+.ylg-contest-section-container {
+  background: url(../images/ylg-contest-bg.jpg) repeat-x 0 0;
+  background-size: cover;
+  width: 100%;
+  position: relative;
+  visibility: hidden;
+  z-index: 2;
+}
+
+.ylg-road {
+  background: url(../images/ylg-road.png) repeat-x 0 0;
+  background-size: cover;
+  width: 100%;
+  height: 191px;
+  position: absolute;
+  top: 312px;
+  left: 0;
+  z-index: 3;
+}
+
+.ylg-mustang {
+  background: url(../images/ylg-mustang.png) no-repeat 0 0;
+  width: 714px;
+  height: 210px;
+  position: absolute;
+  top: 240px;
+  right: -714px;
+  z-index: 4;
+  visibility: hidden;
+}
+
+#YLG-contest-section {
+  width: 1200px;
+  height: 470px;
+  margin: 0 auto;
+  position: relative;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+  -webkit-font-smoothing: antialiased;
+  z-index: 5;
+}
+
+#YLG-contest-section .ylg-step-1 {
+  position: relative;
+}
+
+#YLG-contest-section .ylg-txt-1-wrapper {
+  padding-top: 50px;
+  width: 812px;
+  position: absolute;
+  left: 50%;
+  margin-left: -406px;
+}
+
+#YLG-contest-section .ylg-txt-1-wrapper div {
+  display: inline-block;
+}
+
+#YLG-contest-section .ylg-txt-1-a {
+  background: url("../images/ylg-txt-1-a.png") no-repeat 0 0;
+  width: 258px;
+  height: 71px;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-txt-1-b {
+  background: url("../images/ylg-txt-1-b.png") no-repeat 0 0;
+  width: 102px;
+  height: 71px;
+  margin-left: 30px;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-txt-1-c {
+  background: url("../images/ylg-txt-1-c.png") no-repeat 0 0;
+  width: 327px;
+  height: 73px;
+  margin-left: 30px;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-ping {
+  background: url("../images/ylg-ping.png") no-repeat 0 0;
+  width: 120px;
+  height: 118px;
+  background-size: contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-ping-2 {
+  left: 600px;
+}
+
+#YLG-contest-section .ylg-ping-3 {
+  left: 500px;
+  top: 50px;
+}
+
+#YLG-contest-section .ylg-truck {
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-ford-truck {
+  background: url("../images/ylg-ford-truck.png") no-repeat 0 0;
+  width: 1103px;
+  height: 396px;
+  position: absolute;
+  top: 140px;
+  left: 40px;
+}
+
+#YLG-contest-section .ylg-money-flying {
+  background: url("../images/ylg-money-flying.png") no-repeat 0 0;
+  width: 560px;
+  height: 310px;
+  position: absolute;
+  top: 90px;
+  left: -310px;
+}
+
+#YLG-contest-section .ylg-money {
+  background: url("../images/ylg-money_pile.png") no-repeat 0 0;
+  width: 401px;
+  height: 131px;
+  position: absolute;
+  top: 230px;
+  left: 60px;
+}
+
+#YLG-contest-section .ylg-ford-truck-black-area {
+  background: url("../images/ylg-ford-truck-black-area.png") no-repeat 0 0;
+  width: 373px;
+  height: 108px;
+  position: absolute;
+  top: 210px;
+  left: 452px;
+}
+
+#YLG-contest-section .ylg-howie {
+  background: url("../images/ylg-howie.png") no-repeat 0 0;
+  width: 88px;
+  height: 144px;
+  position: absolute;
+  top: 205px;
+  left: 420px;
+}
+
+#YLG-contest-section .ylg-money-flying-1 {
+  background: url("../images/ylg-money-flying.png") no-repeat 0 0;
+  width: 560px;
+  height: 310px;
+  position: absolute;
+  top: 80px;
+  left: 0px;
+}
+
+#YLG-contest-section .ylg-danielle {
+  background: url("../images/ylg-danielle.png") no-repeat 0 0;
+  width: 88px;
+  height: 184px;
+  position: absolute;
+  top: 220px;
+  left: 630px;
+}
+
+#YLG-contest-section .ylg-window-back {
+  background: url("../images/ylg-window-back.png") no-repeat 0 0;
+  width: 142px;
+  height: 91px;
+  position: absolute;
+  top: 210px;
+  left: 450px;
+}
+
+#YLG-contest-section .ylg-window-front {
+  background: url("../images/ylg-window-front.png") no-repeat 0 0;
+  width: 186px;
+  height: 103px;
+  position: absolute;
+  top: 215px;
+  left: 630px;
+}
+
+#YLG-contest-section .ylg-tire-back {
+  background: url("../images/ylg-tire.png") no-repeat 0 0;
+  width: 151px;
+  height: 151px;
+  background-size: contain;
+  position: absolute;
+  top: 385px;
+  left: 197px;
+}
+
+#YLG-contest-section .ylg-tire-front {
+  background: url("../images/ylg-tire.png") no-repeat 0 0;
+  width: 151px;
+  height: 151px;
+  background-size: contain;
+  position: absolute;
+  top: 385px;
+  left: 903px;
+}
+
+#YLG-contest-section .ylg-wheel-back {
+  background: url("../images/ylg-wheel.png") no-repeat 0 0;
+  width: 110px;
+  height: 109px;
+  background-size: contain;
+  position: absolute;
+  top: 405px;
+  left: 220px;
+}
+
+#YLG-contest-section .ylg-wheel-front {
+  background: url("../images/ylg-wheel.png") no-repeat 0 0;
+  width: 110px;
+  height: 109px;
+  background-size: contain;
+  position: absolute;
+  top: 405px;
+  left: 925px;
+}
+
+#YLG-contest-section .ylg-step-2 {
+  width: 759px;
+  position: absolute;
+  left: 50%;
+  margin-left: -379.5px;
+  top: 0;
+  display: none;
+}
+
+#YLG-contest-section .ylg-blue-panel {
+  background: url("../images/ylg-blue-panel.png") no-repeat 0 0;
+  height: 167px;
+  width: 759px;
+  position: absolute;
+  left: 50%;
+  margin-left: -379.5px;
+  top: 10px;
+  display: none;
+}
+
+#YLG-contest-section .ylg-txt-3 {
+  color: #fff;
+  font-family: "Russo One", sans-serif;
+  font-size: 21px;
+  line-height: 25px;
+  text-align: center;
+  padding-top: 15px;
+}
+
+#YLG-contest-section .ylg-txt-4 {
+  width: 660px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#YLG-contest-section .ylg-txt-4 div {
+  color: #fff;
+  font-family: "Russo One", sans-serif;
+  font-size: 50px;
+  line-height: 54px;
+  text-align: center;
+  text-shadow: -2px -2px 0 #091b2e, 2px -2px 0 #091b2e, -2px 2px 0 #091b2e, 2px 2px 0 #091b2e;
+  padding-top: 10px;
+  margin-right: 10px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-step-3 {
+  width: 750px;
+  position: absolute;
+  left: 50%;
+  margin-left: -375px;
+  top: 10px;
+  visibility: hidden;
+  display: none;
+}
+
+#YLG-contest-section .ylg-txt-5 {
+  width: 680px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+#YLG-contest-section .ylg-txt-5 div {
+  color: #fff;
+  font-family: "Russo One", sans-serif;
+  font-size: 62px;
+  line-height: 66px;
+  text-align: center;
+  text-shadow: -2px -2px 0 #091b2e, 2px -2px 0 #091b2e, -2px 2px 0 #091b2e, 2px 2px 0 #091b2e;
+  padding-top: 10px;
+  margin-right: 10px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-contest-section .ylg-green {
+  color: #0af340 !important;
+}
+
+.ylg-blue-area {
+  width: 100%;
+  height: calc(100vh - 475px);
+  background-color: #0262cf;
+  border-top: 8px solid #84bee6;
+  position: absolute;
+  top: 475px;
+  left: 0;
+  z-index: 10;
+}
+
+.ylg-blue-area .ylg-button {
+  background: url("../images/ylg-button.png") no-repeat 0 0;
+  width: 373px;
+  height: 74px;
+  margin: 20px auto;
+  position: relative;
+  cursor: pointer;
+}
+
+.ylg-blue-area .ylg-txt-2 {
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 21px;
+  line-height: 25px;
+  text-align: center;
+}
+
+.ylg-ob-section-container {
+  width: 100%;
+  /*height:100vh;*/
+  min-height: 1050px;
+  overflow: hidden;
+  position: absolute;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+}
+
+.ylg-homes {
+  background: url(../images/ylg-homes.jpg) no-repeat center center;
+  background-size: cover;
+  width: 100%;
+  /*height:100vh;*/
+  height: 1050px;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.ylg-pch-truck {
+  background: url(../images/ylg-delivery-truck.png) no-repeat 0 0;
+  background-position: 0 60px;
+  width: 2054px;
+  height: 1013px;
+  position: absolute;
+  top: 30px;
+  z-index: 50;
+  visibility: hidden;
+}
+
+#YLG-ob-section {
+  width: 1000px;
+  position: absolute;
+  left: 50%;
+  margin-left: -500px;
+  height: 1013px;
+  overflow: hidden;
+  z-index: 60;
+}
+
+#YLG-ob-section .ylg-salutation {
+  color: #122a48;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 37px;
+  line-height: 41px;
+  text-shadow: -2px -2px 0 #fff, 2px -2px 0 #fff, -2px 2px 0 #fff, 2px 2px 0 #fff;
+  text-align: center;
+  padding-top: 25px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-6 {
+  width: 585px;
+  margin: 0px auto 0;
+  padding-top: 90px;
+}
+
+#YLG-ob-section .ylg-txt-6-a {
+  background: url("../images/ylg-txt-its.png") no-repeat 0 0;
+  width: 177px;
+  height: 90px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-6-b {
+  background: url("../images/ylg-txt-time.png") no-repeat 0 0;
+  width: 250px;
+  height: 86px;
+  display: inline-block;
+  margin-left: 10px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-6-c {
+  background: url("../images/ylg-txt-to.png") no-repeat 0 0;
+  width: 138px;
+  height: 88px;
+  display: inline-block;
+  margin-left: 10px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-7 {
+  width: 839px;
+  margin: 10px auto 0;
+}
+
+#YLG-ob-section .ylg-txt-7-a {
+  background: url("../images/ylg-txt-treat.png") no-repeat 0 0;
+  width: 319px;
+  height: 86px;
+  display: inline-block;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-7-b {
+  background: url("../images/ylg-txt-yourself.png") no-repeat 0 0;
+  width: 509px;
+  height: 88px;
+  display: inline-block;
+  margin-left: 10px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-8 {
+  background: url("../images/ylg-txt-fantastic-deal.png") no-repeat 0 0;
+  width: 804px;
+  height: 68px;
+  margin: 20px auto 0;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-9 {
+  color: #122a48;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 36px;
+  line-height: 40px;
+  text-align: center;
+  margin-top: 15px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-txt-10 {
+  color: #122a48;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 25px;
+  line-height: 29px;
+  text-align: center;
+  margin-top: 10px;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-down-arrows {
+  background: url("../images/ylg-down-arrows.png") no-repeat 0 0;
+  width: 516px;
+  height: 68px;
+  margin: 45px auto 0;
+  visibility: hidden;
+}
+
+#YLG-ob-section .ylg-balance,
+#YLG-ob-section .ylg-lapsed,
+#YLG-ob-section .ylg-offline,
+#YLG-ob-section .ylg-preferred,
+#YLG-ob-section .ylg-preferred-plus,
+#YLG-ob-section .ylg-presidential,
+#YLG-ob-section .ylg-pro {
+  display: none;
+}
+
+/*****Package Style End*********/
+#package-order_section {
+  margin-top: 650px;
+  display: none;
+}
+
+#multipageWrap {
+  margin: 0 20px 0;
+  display: none;
+}
+
+.disclaimer {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  width: 600px;
+  padding: 20px 0;
+  margin: 0 auto;
+  text-align: center;
+  display: none;
+}
+
+.disclaimer p, .disclaimer a {
+  color: #fff;
+}
+
+.disclaimer p {
+  margin-bottom: 14px;
+}
+
+.disclaimer strong {
+  /*for NPN*/
+  font-size: 12px;
+}
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton {
+  width: 373px;
+  height: 74px;
+  border: 0;
+  text-indent: -999px;
+  overflow: hidden;
+  font-size: 0;
+  background: none;
+  cursor: pointer;
+  display: none;
+  position: absolute;
+  top: 0;
+  z-index: 10;
+}

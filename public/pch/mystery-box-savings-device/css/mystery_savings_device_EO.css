@@ -1,0 +1,18 @@
+/* EO SUPPORT Example */
+#eoDeviceContestLabels li.addOnDevice, .XXX_AddOn_Stamp_Pre{
+	background: url("../images/eo_contestLabel_loading.png") center center no-repeat;	
+	width: 229px;
+	height: 155px;
+}
+
+#eoDeviceContestLabels .addOnDevice a{/* backwards compat */
+	display: block;
+	width: 236px;
+	height: 155px;
+	/*margin-left: 13px;*/
+}
+
+#eoDeviceContestLabels .addOnDevice a.XXX_AddOn_Stamp1{
+	background: url("../images/addOn_stampDevice_stamp.png") 0 0 no-repeat;		
+}
+/* EO SUPPORT Example */

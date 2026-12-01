@@ -1,0 +1,620 @@
+/*GameshowBP_CC - V1.0 - Pkg Desktop CSS by MCL - 03/06/19
+font-family: 'Roboto', sans-serif;
+font-family: 'Oswald', sans-serif;
+*/
+body{
+	background-color:#100f0d;
+	background-repeat: repeat-x;
+	background-position:center top;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	text-align: left;
+	color: #333;
+	-webkit-text-size-adjust: 100%;
+	-ms-text-size-adjust: 100%;
+	-webkit-font-smoothing: antialiased;
+}
+
+/*****Package Style Start*******/
+#GS-container {
+	width:100%;
+	font-family: 'Roboto', sans-serif;
+	font-size:39px;
+	text-align:center;
+	position:relative;
+}
+#GS-contest-section {
+	width:1154px;
+	height:814px;
+	margin:25px auto 0;
+	position:absolute;
+	top:0;
+	left:50%;
+	margin-left:-577px;
+	visibility:hidden;
+}
+.gs-overlay {
+	background-color:#fff;
+	width:100%;
+	height:100%;
+	position:absolute;
+	top:0;
+	left:0;
+	z-index:50;
+	display:none;
+}
+#GS-contest-section .gs-stage-wrapper {
+	visibility:hidden;
+}
+#GS-contest-section .gs-header0 {
+	background:url(../images/gs-header-0.png) no-repeat 0 0;
+	width:696px;
+	height:185px;	
+	margin:0 auto;
+	position:relative;
+}
+#GS-contest-section .gs-header1 {
+	background:url(../images/gs-header-1.png) no-repeat 12px 16px;
+	width:681px;
+	height:150px;
+	position:absolute;
+	top:-18px;
+	left:0;
+}
+#GS-contest-section .gs-copy4 {
+	color:#fff;
+	font-size:24px;
+	line-height:28px;
+	text-align:center;
+	font-weight:700;
+	font-style:italic;
+	text-shadow: 2px 2px #000;
+	padding-top:135px;
+}
+#GS-contest-section .gs-copy4 span.gs-yellow{
+	color:#fcfa00;	
+}
+#GS-contest-section .gs-stage {
+	width:640px;
+	background-color:#40005f;
+	border:3px solid #ffff00;
+	margin:0px auto 0;
+	padding:15px 10px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+	-ms-border-radius:10px;
+	-o-border-radius:10px;
+	border-radius:10px;
+	position:relative;
+}
+#GS-contest-section .gs-row {
+	display:flex;
+}
+#GS-contest-section .gs-box {
+	background-color:#1e002c;
+	flex:120px;
+	height:90px;
+	color:#40005f;
+	font-family: 'Oswald', sans-serif;
+	font-size:76px;
+	font-weight:700;
+	line-height:85px;
+	text-align:center;
+	margin:5px;
+	-webkit-border-radius:5px;
+	-moz-border-radius:5px;
+	-ms-border-radius:5px;
+	-o-border-radius:5px;
+	border-radius:5px;
+	text-shadow: 2px 2px #000;
+}
+#GS-contest-section .gs-big-box {
+	flex:380px;
+	height:85px;
+}
+#GS-contest-section .gs-box.gs-box-highlight {
+	background-color:#ce6afb;
+	color:#ffff00;
+}
+#GS-contest-section .gs-button {
+	background:url(../images/gs-button.png) no-repeat 0 0;
+	width:267px;
+	height:74px;
+	position:absolute;
+	top:360px;
+	left:50%;
+	margin-left:-133px;
+	cursor:pointer;
+	z-index:15;
+}
+#GS-contest-section .gs-curtains-purple2 {
+	background:url(../images/gs-panel-purple.png) no-repeat 0 0;
+	width:368px;
+	height:277px;
+	position:absolute;
+	top:130px;
+	left:50%;
+	margin-left:-184px;
+	z-index:13;
+}
+#GS-contest-section .gs-danielle {
+	background:url(../images/gs-danielle.png) no-repeat 0 0;
+	width:252px;
+	height:277px;
+	position:absolute;
+	top:130px;
+	left:50%;
+	margin-left:-126px;
+	z-index:14;
+}
+#GS-contest-section .gs-entries10x,
+#GS-contest-section .gs-entries7x,
+#GS-contest-section .gs-entries5x {
+	display:none;
+}
+#GS-contest-section .gs-entries10x-1,
+#GS-contest-section .gs-entries7x-1,
+#GS-contest-section .gs-entries5x-1 {
+	width:350px;
+	height:277px;
+	position:absolute;
+	top:120px;
+	left:50%;
+	text-align:center;
+	margin-left:-175px;
+	z-index:14;
+	visibility:hidden;
+}
+#GS-contest-section .gs-entriesx-copy1 {
+	color:#fff;
+	font-size:24px;
+	font-weight:700;
+	line-height:28px;
+	margin-top:50px;
+}
+#GS-contest-section .gs-entriesx-copy2 {
+	color:#fcfa00;
+	font-size:50px;
+	font-weight:900;
+	line-height:50px;
+	margin-top:10px;
+}
+#GS-contest-section .gs-entriesx-copy3 {
+	color:#fff;
+	font-size:24px;
+	font-weight:700;
+	line-height:28px;
+	margin-top:10px;
+}
+#GS-contest-section .gs-entries10x-2,
+#GS-contest-section .gs-entries7x-2,
+#GS-contest-section .gs-entries5x-2 {
+	width:350px;
+	height:277px;
+	position:absolute;
+	top:130px;
+	left:50%;
+	text-align:center;
+	margin-left:-175px;
+	z-index:15;
+	visibility:hidden;
+}
+#GS-contest-section .gs-entriesx-copy4 {
+	color:#fff;
+	font-size:24px;
+	font-weight:700;
+	line-height:30px;
+	margin-top:50px;
+}
+#GS-contest-section .gs-most,
+#GS-contest-section .gs-most-win {
+	color:#fcfa00;
+	font-size:54px;
+	font-weight:900;
+	text-shadow: 2px 2px #000;
+}
+#GS-contest-section .gs-most-win {
+	padding-bottom:10px;
+}
+#GS-contest-section .gs-most {
+	display:inline-block;
+}
+#GS-contest-section .gs-entries7x .gs-entriesx-copy4,
+#GS-contest-section .gs-entries5x .gs-entriesx-copy4 {
+	font-size:55px;
+	line-height:59px;
+	text-shadow: 2px 2px #000;
+}
+#GS-contest-section .gs-entriesx-copy5 {
+	color:#fcfa00;
+	font-size:22px;
+	font-weight:700;
+	font-style:italic;
+	line-height:32px;
+	margin-top:20px;
+}
+#GS-contest-section .gs-entriesx-copy5 a {
+	color:#fcfa00;
+}
+#GS-contest-section .gs-contest-details {
+	width:200px;
+	text-align:center;
+	position:absolute;
+	top:484px;
+	left:50%;
+	margin-left:-100px;
+	visibility:hidden;
+}
+#GS-contest-section .gs-contest-details a {
+	color:#fcfa00;
+	font-size:13px;
+	line-height:17px;
+	font-style:italic;
+	font-weight:700;
+}
+#GS-contest-section .gs-contest-details-header {
+	background-color:#3a0a5f;
+	height:25px;
+	color:#fff;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size:20px;
+	font-weight:700;
+	line-height:24px;
+	text-transform:uppercase;
+	text-align:center;
+	text-decoration:underline;
+	padding:10px 0;
+	-webkit-border-top-left-radius: 10px;
+	-moz-border-top-left-radius: 10px;
+	-ms-border-top-left-radius: 10px;
+	-o-border-top-left-radius: 10px;
+	border-top-left-radius: 10px;
+	-webkit-border-top-right-radius: 10px;
+	-moz-border-top-right-radius: 10px;
+	-ms-border-top-right-radius: 10px;
+	-o-border-top-right-radius: 10px;
+	border-top-right-radius: 10px;
+}
+#GS-contest-section .gs-disclosure {
+    background-color:#fff;
+    width:300px;
+    height:535px;
+    position:absolute;
+    top:50%;
+	left:50%;
+	margin-top: -340px;	
+	margin-left:-150px;
+	-webkit-border-radius:10px;
+	-moz-border-radius:10px;
+	-ms-border-radius:10px;
+	-o-border-radius:10px;
+	border-radius:10px;
+	border:5px solid #fff;
+	display:none;
+	z-index:20
+}
+#GS-contest-section .gs-disclosure-title {
+	width:280px;
+	color:#4f4f4f;
+	font-size:18px;
+	font-weight:700;
+	line-height:22px;
+	margin:0 auto;
+	text-align:center;
+	padding:5px;
+}
+#GS-contest-section .gs-disclosure-description {
+	width:280px;
+	color:#4f4f4f;
+    font-size:13px;
+	line-height:20px;
+	margin:0 auto;
+	text-align:left;
+}
+#GS-contest-section iframe {
+	border:none;
+}
+#GS-contest-section .gs-close {
+	background:url(../images/gs-button-close.png) no-repeat 0 0;
+    width:32px;
+	height:32px;
+    position:absolute;
+    top:5px;
+	right:10px;
+	cursor:pointer;
+	border-radius:50%;
+    z-index:10;
+}
+#GS-contest-section .gs-panel-curtains-purple1 {
+	background:url(../images/gs-curtains-purple.png) no-repeat 0 0;
+	width:750px;
+	height:610px;
+	position:absolute;
+	top:0;
+	left:0;
+	margin-left:100px;
+	z-index:5;
+}
+#GS-contest-section .gs-section-tv {
+	background:url(../images/gs-tv.png) no-repeat 0 0;
+	width:978px;
+	height:625px;
+	margin: auto;
+	position:absolute;
+	top:0;
+	left:50%;
+	margin-left:-489px;
+	z-index:10;
+}
+#GS-contest-section .gs-ropes {
+	background:url(../images/gs-ropes.png) no-repeat 0 0;
+	width:115px;
+	height:164px;
+	position:absolute;
+	top:0;
+	left:-5px;
+	margin-left:440px;
+	z-index:9;
+	visibility:hidden;
+}
+#GS-contest-section .gs-pch-logo {
+	background:url(../images/gs-pch-logo.png) no-repeat 0 0;
+	width:115px;
+	height:131px;
+	position:absolute;
+	top:50px;
+	left:0;
+	margin-left:440px;
+	z-index:9;
+	visibility:hidden;
+}
+#GS-contest-section .gs-logo-big-bucks {
+	background:url(../images/gs-logo-big-bucks.png) no-repeat 0 0;
+	width:412px;
+	height:409px;
+	position:absolute;
+	top:90px;
+	left:0;
+	margin-left:280px;
+	z-index:7;
+	visibility:hidden;
+
+}
+#GS-contest-section .gs-pink-bar {
+	background:url(../images/gs-bar-pink.png) no-repeat 0 0;
+	width:909px;
+	height:120px;
+	position:absolute;
+	top:270px;
+	left:0;
+	margin-left:120px;
+	z-index:8;
+	visibility:hidden;
+}
+#GS-contest-section .gs-copy2 {
+	color:#fff;
+	font-size:23px;
+	font-weight:700;
+	font-style:italic;
+	text-align:center;
+	text-shadow: 2px 2px #000;
+	margin-top:6px;
+	margin-left:-180px;
+}
+#GS-contest-section .gs-copy3 {
+	color:#f6f900;
+	font-size:32px;
+	font-weight:700;
+	font-style:italic;
+	text-align:center;
+	text-shadow: 2px 2px #000;
+	margin-top:0px;
+	margin-left:-180px;
+}
+#GS-contest-section .gs-yellow-bar {
+	background:url(../images/gs-bar-yellow.png) no-repeat 0 0;
+	width:909px;
+	height:120px;
+	position:absolute;
+	top:270px;
+	left:0;
+	margin-left:120px;
+	z-index:9;
+	visibility:hidden;
+}
+#GS-contest-section .gs-copy1 {
+	color:#4b0b4d;
+	font-weight:700;
+	text-transform:uppercase;
+	text-align:center;
+	margin-top:15px;
+	margin-left:-180px;
+}
+#GS-ob-section {
+	background-color:#0e0c11;
+	background-image:url(../images/gs-curtains-blue.jpg);
+	background-repeat: repeat-x;
+	background-position:center top;
+	margin:25px auto 0;
+	text-align:center;
+	position:relative;
+	z-index:20;
+	visibility:hidden;
+}
+#GS-ob-section .gs-ob-header {
+	background-image:url(../images/gs-copy-shop-till-drop.png), url(../images/gs-copy-bg1.png);
+	background-repeat: no-repeat, repeat-x;
+	background-position: center top, 0 0;
+	width:100%;
+	text-align:center;
+	height:118px;
+	margin:0 auto;
+	position:relative;
+}
+#GS-ob-section .gs-stage-wheel {
+	background:url(../images/gs-wheel.png) no-repeat 0 0;
+	width:100%;
+	max-width:769px;
+	height:680px;
+	position:relative;
+	margin:0 auto;
+}
+#GS-ob-section .gs-benefits-x1 {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	width:292px;
+	height:267px;
+	position:absolute;
+	top:375px;
+	left:375px;
+}
+#GS-ob-section .gs-highlight-gs-benefits-x1 {
+	background-image:url(../images/gs-wheel-risk-free.png);
+}
+#GS-ob-section .gs-benefits-x2 {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	width:302px;
+	height:268px;
+	position:absolute;
+	top:378px;
+	left:108px;
+}
+#GS-ob-section .gs-highlight-gs-benefits-x2 {
+	background-image:url(../images/gs-wheel-hassle-free.png);
+}
+#GS-ob-section .gs-benefits-x3 {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	width:230px;
+	height:247px;
+	position:absolute;
+	top:215px;
+	left:80px;
+}
+#GS-ob-section .gs-highlight-gs-benefits-x3 {
+	background-image:url(../images/gs-wheel-amazing-deals.png);
+}
+#GS-ob-section .gs-benefits-x4 {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	width:550px;
+	height:277px;
+	position:absolute;
+	top:30px;
+	left:115px;
+}
+#GS-ob-section .gs-highlight-gs-benefits-x4 {
+	background-image:url(../images/gs-wheel-satisfaction.png);
+}
+#GS-ob-section .gs-benefits-x5 {
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	width:230px;
+	height:247px;
+	position:absolute;
+	top:215px;
+	left:465px;
+}
+#GS-ob-section .gs-highlight-gs-benefits-x5 {
+	background-image:url(../images/gs-wheel-low-prices.png);
+}
+#GS-ob-section .gs-button-reveal {
+	background:url(../images/gs-button-reveal.png) no-repeat 0 0;
+	width:235px;
+	height:66px;
+	position:absolute;
+	top:405px;
+	left:50%;
+	margin-left:-117px;
+	cursor:pointer;
+	z-index:25;
+}
+#GS-ob-section .gs-segments-wrapper {
+	width:700px;
+	position:absolute;
+	top:120px;
+	left:50%;
+	margin-left:-250px;
+}
+.gs-balance,
+.gs-lapsed,
+.gs-offline,
+.gs-onetime,
+.gs-preferred,
+.gs-preferred-plus,
+.gs-presidential,
+.gs-prospects {
+	display:none;
+}
+#GS-ob-section .gs-segments {
+	width:450px;
+	color:#fff;
+	font-family: 'Oswald', sans-serif;
+	text-shadow: 2px 2px #000;
+	margin-top:100px;
+	margin-left:175px;
+	visibility:hidden;
+}
+#GS-ob-section .gs-ob-copy1 {
+	font-size:61px;
+	font-weight:700;
+	line-height:75px;
+}
+#GS-ob-section .gs-ob-copy2 {
+	font-size:25px;
+	font-weight:400;
+	line-height:35px;
+	margin-top:20px;
+}
+#GS-ob-section .gs-arrows {
+	background:url(../images/gs-arrows-yellow.png) no-repeat 0 0;
+	width:337px;
+	height:39px;
+	margin: 25px auto 0;
+}
+/*****Package Style End*********/
+#multipageWrap{
+	margin: 0 20px;
+	display:none;
+}
+
+.disclaimer{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 11px;
+	width: 600px;
+	padding: 20px 0;
+	margin: 0 auto;
+	text-align: center;
+	display:none;
+}
+
+.disclaimer p, .disclaimer a{
+	color: #f4f4f4;
+}
+
+.disclaimer p {
+	margin-bottom: 14px;
+}
+
+.disclaimer strong {
+	/*for NPN*/
+	font-size: 12px;
+}
+
+/*****Merch Ineligible button.. place over package button (Absoulute positioning)*****/
+/*Refer to merch INELLIGABLE inelligable doc: http://creativedept.classic.pchad.com/Libraries/Packages/Spectrum/_docs/MERCH%20INELLIGABLE.TXT*/
+.contestOnlySubmitButton{
+	width:267px;
+	height:74px;
+	border: 0;
+	text-indent: -999px;
+	overflow: hidden;
+	font-size: 0;
+	background: none;
+	cursor: pointer;
+	display: none;
+	position: absolute;
+	top: 0;
+	z-index: 10;
+}

@@ -1,0 +1,258 @@
+/* 
+Supercharger Mistery Prize Reveal - Feb 2023- MCL
+font-family: 'Cardo', serif;
+font-family: 'Roboto', sans-serif;
+*/
+
+
+#SC_Mistery_Prize_Reveal_2 {
+  background:url(../images/sc2-mpr-bg.jpg) no-repeat 0 0;
+  width: 722px;
+  height: 600px;
+  margin: 0 auto;
+  position: relative;
+  overflow:hidden;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-eagle{
+  width:381px;
+  height:290px;
+  background:url(../images/sc2-eagle.png) no-repeat -30px 0;
+  position:absolute;
+  top:0;
+  left:0;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-1 {
+  color:#000;
+  font-family: 'Cardo', serif;
+  font-size: 32px;
+  line-height:36px;
+  text-align: center;
+  text-transform: uppercase;
+  padding: 20px 0 0;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-2 {
+  color:#000;
+  font-family: 'Cardo', serif;
+  font-size: 34px;
+  line-height:37px;
+  text-align: center;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-fold-container {
+  margin-top:0px;
+}
+#sc2-mpr-peel-container{
+    position: relative;
+    width: 605px;
+    height: 605px;
+    margin: 0 auto;  
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    margin-top:-60px;
+    transform: rotate(90deg);
+  }
+  
+  #sc2-mpr-peel-container .sc2-mpr-font-container{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 605px;
+    height: 605px;
+    
+  }
+  #sc2-mpr-peel-container .sc2-mpr-badge-wrapper{
+    position: absolute;
+    width: 605px;
+    height: 605px;
+    left: 0px;
+    top: 0px;
+    overflow: hidden;
+  }
+  #sc2-mpr-peel-container .sc2-mpr-badge{
+    position: absolute;
+    width: 470px;
+    height:  470px;
+    margin: 67px;   
+    border-radius: 50%;
+  }
+  #sc2-mpr-peel-container .sc2-mpr-seal .sc2-mpr-badge{
+    background: url(../images/sc2-mpr-seal.png) no-repeat 0 0;
+    background-size:contain;
+    transform:rotate(-90deg);
+    
+  }
+  #sc2-mpr-peel-container .sc2-mpr-back{
+     height:34px; 
+    top:101px;
+  }
+  #sc2-mpr-peel-container .sc2-mpr-back .sc2-mpr-badge{
+    margin-top:-445px;
+    background-color: #ccc;  
+    background-image: -webkit-linear-gradient(bottom, rgba(214,226,215,.0), rgba(255,255,255,.8));
+    box-shadow: inset 0 0 30px 0px rgba(0,0,0,.3);
+  }
+  #sc2-mpr-peel-container .sc2-mpr-front{
+    height: 504px;
+    bottom: 0;
+    top: auto;
+    box-shadow: 0 -470px 67px -470px rgba(0,0,0,.3);
+  }
+  #sc2-mpr-peel-container .sc2-mpr-front .sc2-mpr-badge{
+    margin-top: -34px;
+    background: url(../images/sc2-mpr-front.png) no-repeat 0 0;
+    background-size:contain;
+  }
+ /* content for back*/ 
+ #SC_Mistery_Prize_Reveal_2 .sc2-mpr-prize-description {
+  width:320px;
+  height:303px;
+  position:absolute;
+  top:60px;
+  left:70px;
+  text-align:center;
+  transform:rotate(-90deg);
+  transform-origin: center;
+ 
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-prize-description-inner {
+  width:320px;
+  height:303px;
+  transform-origin: center;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-wrapper {
+  position:relative;
+  width:320px;
+  height:80px;
+ }
+ #SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-6-wrapper {
+  height:70px;
+ }
+ /*#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-7-wrapper {
+  height:55px;
+ }
+ #SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-8-wrapper {
+  height:50px;
+ }*/
+ #SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-shadow {
+  width:100%;
+  color:transparent;
+  font-family: 'Roboto', serif;
+  font-size: 62px;
+  font-weight:900;
+  line-height:66px;
+  text-align: center;
+  text-shadow: -5px 4px 4px #999;
+  position:absolute;
+  top:0;
+  left:0;
+  -webkit-transform: scale(1, 1.3);
+  transform: scale(1, 1.3);
+}
+ #SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-stroke {
+  width:100%;
+  color:transparent;
+  font-family: 'Roboto', serif;
+  font-size: 62px;
+  font-weight:900;
+  line-height:66px;
+  text-align: center;
+  text-shadow: 0px 0 #fff, -2px 0 #fff,
+  0px 0 #fff, 2px 0 0 #fff,
+  2px 2px 0 #fff, 0 2px 0 #fff;
+  letter-spacing:2;
+  position:absolute;
+  top:0;
+  left:0;
+  -webkit-transform: scale(1, 1.3);
+  transform: scale(1, 1.3);
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-color {
+  width:100%;
+  color:#a20000;
+  background: -webkit-linear-gradient(#a20000, #f90000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: 'Roboto', serif;
+  font-size: 62px;
+  font-weight:900;
+  line-height:66px;
+  text-align: center;
+  letter-spacing:2;
+  position:absolute;
+  top:0;
+  left:0;
+  -webkit-transform: scale(1, 1.3);
+  transform: scale(1, 1.3);
+}
+/* sup { position: relative; top: 0em; font-size: 50%; color:transparent; }
+sup.sc2-mpr-sup {
+  color:#a20000;
+  background: -webkit-linear-gradient(#a20000, #f90000);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+} */
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-9 {
+  color:#000;
+  font-family: 'Roboto', serif;
+  font-size:42px;
+  font-weight:700;
+  line-height:48px;
+  text-transform: capitalize;
+  text-align: center;
+  padding-top:10px;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-9>span {
+  font-style:italic;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-10 {
+  color:#000;
+  font-family: 'Roboto', serif;
+  font-size: 18px;
+  font-weight:400;
+  line-height:22px;
+  text-transform: capitalize;
+  text-align: center;
+  padding-top:5px;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-bottom-panel {
+  width:660px;
+  margin:-20px auto 0;
+  visibility:hidden;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-3 {
+  color:#000;
+  font-family: 'Roboto', serif;
+  font-size: 23px;
+  font-weight:500;
+  line-height:27px;
+  text-align: center;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-4-wrapper {
+  position:relative;
+  margin-top:7px;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-yellow-bar-wrapper {
+  width:695px;
+  height:35px;
+  position:absolute;
+  top:0;
+  left:-20px;
+  z-index:10;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-yellow-bar {
+  background: url('../images/sc2-highlight.png') no-repeat 0 0;
+  width:0;
+  height:35px;
+}
+#SC_Mistery_Prize_Reveal_2 .sc2-mpr-txt-4 {
+  color:#000;
+  font-family: 'Roboto', serif;
+  font-size: 23px;
+  font-weight:900;
+  font-style:italic;
+  line-height:27px;
+  text-align: center;
+  padding-top:5px;
+  position:relative;
+  z-index:11;
+}

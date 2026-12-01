@@ -1,0 +1,29 @@
+/*
+
+*** EO-LABEL CSS IS ONLY NEEDED FOR CONTEST CHOCIE PACKAGES!!! ***
+
+20180501 - template update - change .eoContestLabels li to #eoContestLabels li, remove body.eo, .eoDisclaimer and #eoContestCopy, markm
+
+*/
+
+
+/***
+Custom EO Label container
+ - DO NOT SET A BACKGROUND LABEL!
+ - USE a MIN-HEIGHT on the LI to allow for GWY NO
+***/
+
+/*Contest choice big label css*/
+#eoContestLabels #contestLabel_eligibility0{
+    background: url("../images/eo_contestLabel_1_hero.png") 0 0/contain no-repeat;
+    width: 100% !important;
+    padding-top: 86.26%;
+}
+
+
+/*
+.eo #eoContestLabels li {
+    width: 240px;
+}
+
+*/
