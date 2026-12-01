@@ -380,7 +380,7 @@ const data = [
     image: Image34,
     title: 'Rate Calculator',
     desc: 'Built with JavaScript.',
-    demo: 'https://websystemsview.com/sv/webdevelopment/javascript/javascript.html#rateForm',
+    demo: '',
     github: 'https://github.com/mclima/rate-calculator',
   },
   {
