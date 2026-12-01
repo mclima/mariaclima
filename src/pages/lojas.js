@@ -7,18 +7,6 @@ export default function LojasPage() {
       <Head>
         <title>Websites Profissionais para o Seu Negócio | Maria C. Lima</title>
         <meta name="description" content="Websites modernos para lojas, cafés, restaurantes e empresas. Atraia mais clientes e cresça online com uma presença digital profissional." />
-        
-        <script async src="https://www.googletagmanager.com/gtag/js?id=G-QK2DM6Z20M"></script>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              gtag('config', 'G-QK2DM6Z20M');
-            `,
-          }}
-        />
         <meta name="keywords" content="websites para negócios, web design portugal, websites para lojas, websites para restaurantes, websites profissionais, desenvolvimento web" />
         <meta name="author" content="Maria C. Lima" />
         <meta name="robots" content="index, follow" />

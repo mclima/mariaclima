@@ -31,7 +31,7 @@ const SpecialOffer = () => {
                         </h2>
 
                         <p>
-                            Se já tem um website, analiso os pontos que podem ser melhorados. Se ainda não tem, mostro-lhe como um website profissional pode ajudar a atrair mais clientes.
+                            Se já tem um website, analisamos os pontos que podem ser melhorados. Se ainda não tem, mostramos-lhe como um website profissional pode ajudar a atrair mais clientes.
                         </p>
 
                         <div className="offerList">

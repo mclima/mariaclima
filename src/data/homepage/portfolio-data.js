@@ -22,7 +22,7 @@ const Image21 = '/images/imperium-platform.webp'
 const Image22 = '/images/quantumstat.webp'
 //const Image16 = '/images/twin-lions-global-health.webp'
 const Image23 = '/images/salih-salon.webp'
-const Image24 = '/images/armelle-for-kids.webp'
+//const Image24 = '/images/armelle-for-kids.webp'
 const Image25 = '/images/mcl-interactive.webp'
 // const Image19 = '/images/foxbusiness.webp'
 const Image26 = '/images/pionline.webp'
@@ -42,6 +42,7 @@ const Image39 = '/images/currency-converter-app.webp'
 const Image40 = '/images/wordle.webp'
 const Image41 = '/images/accordion-app.webp'
 const Image42 = '/images/show-more-app.webp'
+const Image43 = '/images/cloud-and-crunch.webp'
 
 
 const data = [
@@ -149,11 +150,20 @@ const data = [
     github: 'https://mariaclima.com/pch/spin-wheel/m_page1.html',
   },
   {
+    id: 43,
+    category: 'Websites',
+    image: Image43,
+    title: 'Cloud & Crunch - Food',
+    desc: 'Built with Next.js, React, TypeScript, GSAP, CSS, HTML.',
+    demo: 'https://cloudandcrunch.com',
+    github: 'https://github.com/mclima/cloud-and-crunch'
+  },
+  {
     id: 12,
     category: 'Websites',
     image: Image12,
     title: 'Maria C. Lima - Web Technology Studio',
-    desc: 'Built with React, JavaScript, GSAP, CSS, HTML.',
+    desc: 'Built with Next.js, React, JavaScript, GSAP, CSS, HTML.',
     demo: 'https://mariaclima.com',
     github: 'https://github.com/mclima/mariaclima',
   },
@@ -162,7 +172,7 @@ const data = [
     category: 'Websites',
     image: Image25,
     title: 'MCL Interactive - AI-Powered Web Solutions',
-    desc: 'Built with with React, TypeScript, GSAP, CSS, HTML.',
+    desc: 'Built with with Next.js, React, TypeScript, GSAP, CSS, HTML.',
     demo: 'https://mclinteractive.com',
     github: 'https://github.com/mclima/mclinteractive',
   },
@@ -220,15 +230,15 @@ const data = [
     demo: 'https://ultherapy.com',
     github: '',
   },
-  {
-    id: 24,
-    category: 'Websites',
-    image: Image24,
-    title: 'Armelle for Kids - Education',
-    desc: 'Built with WordPress, JavaScript, CSS, HTML.',
-    demo: 'https://armelleforkids.com',
-    github: '',
-  },
+  // {
+  //   id: 24,
+  //   category: 'Websites',
+  //   image: Image24,
+  //   title: 'Armelle for Kids - Education',
+  //   desc: 'Built with WordPress, JavaScript, CSS, HTML.',
+  //   demo: 'https://armelleforkids.com',
+  //   github: '',
+  // },
   {
     id: 23,
     category: 'Websites',

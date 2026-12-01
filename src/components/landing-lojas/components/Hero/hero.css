@@ -319,6 +319,10 @@
         max-width: 340px;
     }
 
+    .hero__contact {
+        justify-content: center;
+    }
+
     .hero__benefits {
         flex-direction: column;
         gap: 14px;

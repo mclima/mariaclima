@@ -1,15 +1,21 @@
 const projects = [
     {
-        title: "Xeomin",
-        url: "https://xeomin.com",
-        category: "Saúde",
-        image: "/images/xeomin.webp"
+        title: "Cloud & Crunch",
+        url: "https://cloudandcrunch.com",
+        category: "Alimentação",
+        image: "/images/cloud-and-crunch.webp"
     },
     {
         title: "Ampyra",
         url: "https://ampyra.com",
         category: "Saúde",
         image: "/images/ampyra.webp"
+    },
+    {
+        title: "Inbrija",
+        url: "https://inbrija.com",
+        category: "Saúde",
+        image: "/images/inbrija.webp"
     },
     {
         title: "MCL Interactive",
@@ -28,12 +34,6 @@ const projects = [
         url: "https://armelleforkids.com",
         category: "Educação",
         image: "/images/armelle-for-kids.webp"
-    },
-    {
-        title: "Inbrija",
-        url: "https://inbrija.com",
-        category: "Saúde",
-        image: "/images/inbrija.webp"
     }
 ];
 
@@ -48,7 +48,7 @@ const Projects = () => {
                     <span>Projetos Recentes</span>
 
                     <h2>
-                        Websites desenvolvidos para empresas  internacionais.
+                        Websites desenvolvidos para empresas nacionais e internacionais.
                     </h2>
 
                     <p>

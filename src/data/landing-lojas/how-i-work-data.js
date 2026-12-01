@@ -7,17 +7,17 @@ const data = [
     {
         id: 2,
         title: "Design e Desenvolvimento",
-        description: "Crio um design moderno e desenvolvo o website com as melhores práticas técnicas."
+        description: "Criamos um design moderno e desenvolvemos o website com as melhores práticas técnicas."
     },
     {
         id: 3,
         title: "Revisão e Ajustes",
-        description: "Revemos juntos o website e faço os ajustes necessários até ficar perfeito."
+        description: "Revemos juntos o website e fazemos os ajustes necessários até ficar perfeito."
     },
     {
         id: 4,
         title: "Publicação e Suporte",
-        description: "Publico o website e fico disponível para qualquer questão ou atualização."
+        description: "Publicamos o website e ficamos disponíveis para qualquer questão ou atualização."
     }
 ];
 

@@ -48,7 +48,7 @@ export default function Results() {
 
                     <p>
 
-                        Desenvolvo websites rápidos, intuitivos e focados em ajudar
+                        Desenvolvemos websites rápidos, intuitivos e focados em ajudar
                         negócios locais a transmitir confiança e conquistar novos clientes.
 
                     </p>

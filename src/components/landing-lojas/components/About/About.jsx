@@ -32,7 +32,7 @@ const About = () => {
                         </h2>
 
                         <p>
-                            Sou Web Developer e ajudo negócios locais a criar websites
+                            Sou Web Developer e ajudamos negócios locais a criar websites
                             modernos, rápidos e profissionais que inspiram confiança e
                             ajudam a conquistar novos clientes.
                         </p>

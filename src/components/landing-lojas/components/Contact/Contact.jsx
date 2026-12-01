@@ -74,7 +74,7 @@ const Contact = () => {
 
                         <p>
                             Preencha o formulário ou entre em contacto diretamente.
-                            Terei todo o gosto em analisar o seu negócio e apresentar
+                            Teremos todo o gosto em analisar o seu negócio e apresentar
                             uma solução adequada às suas necessidades.
                         </p>
 

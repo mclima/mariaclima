@@ -55,7 +55,7 @@ const Hero = () => {
                         </h1>
 
                         <p>
-                            Crio websites modernos, rápidos e profissionais que ajudam negócios locais a transmitir confiança, destacar-se da concorrência e conquistar mais clientes.
+                            Criamos websites modernos, rápidos e profissionais que ajudam negócios locais a transmitir confiança, destacar-se da concorrência e conquistar mais clientes.
                         </p>
 
                         <a

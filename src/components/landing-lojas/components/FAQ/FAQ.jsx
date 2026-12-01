@@ -12,7 +12,7 @@ const questions = [
     },
     {
         q: "Também faz manutenção?",
-        a: "Sim. Posso acompanhar o website após a publicação."
+        a: "Sim. Podemos acompanhar o website após a publicação."
     },
     {
         q: "Posso atualizar os conteúdos?",

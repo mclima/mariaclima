@@ -4,7 +4,7 @@ const HowIWork = () => {
   return (
     <section className="how-i-work">
       <div className="container how-i-work__container">
-          <h2 className="animate-on-scroll">Como Trabalho</h2>
+          <h2 className="animate-on-scroll">Como Trabalhamos</h2>
           <p className="section-subtitle animate-on-scroll">
             Um processo simples e transparente, do início ao fim.
           </p>

@@ -17,7 +17,7 @@ const CTA = () => {
                     </h2>
 
                     <p>
-                        Vamos conversar sobre o seu negócio. Terei todo o gosto em analisar
+                        Vamos conversar sobre o seu negócio. Teremos todo o gosto em analisar
                         gratuitamente o seu website ou a sua presença online e apresentar
                         sugestões para melhorar os seus resultados.
                     </p>
